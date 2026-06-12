@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Page</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background: #0a0a0e; color: #fff; }
+        .test-section { margin: 20px 0; padding: 20px; background: #141418; border-radius: 8px; }
+        .test-result { margin: 10px 0; padding: 10px; border-radius: 4px; }
+        .pass { background: #10b98120; color: #10b981; }
+        .fail { background: #ef444420; color: #ef4444; }
+        button { padding: 10px 20px; margin: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>功能测试页面</h1>
+    
+    <div class="test-section">
+        <h2>测试1: 日期函数</h2>
+        <div id="test1-result"></div>
+        <button onclick="testDateFunctions()">运行测试</button>
+    </div>
+
+    <div class="test-section">
+        <h2>测试2: API 数据</h2>
+        <div id="test2-result"></div>
+        <button onclick="testAPIData()">获取数据</button>
+    </div>
+
+    <div class="test-section">
+        <h2>测试3: 页面元素</h2>
+        <div id="test3-result"></div>
+        <button onclick="testPageElements()">检查元素</button>
+    </div>
+
+    <div class="test-section">
+        <h2>测试4: 深度分析 API</h2>
+        <div id="test4-result"></div>
+        <button onclick="testAnalysisAPI()">测试分析 API</button>
+    </div>
+
+    <script>
+        // 测试日期函数
+        function testDateFunctions() {
+            const result = document.getElementById('test1-result');
+            let html = '';
+            
+            // 测试 shiftDate
+            function shiftDate(dateStr, days) {
+                const [year, month, day] = dateStr.split('-').map(Number);
+                const d = new Date(year, month - 1, day);
+                d.setDate(d.getDate() + days);
+                const y = d.getFullYear();
+                const m = String(d.getMonth() + 1).padStart(2, '0');
+                const dd = String(d.getDate()).padStart(2, '0');
+                return `${y}-${m}-${dd}`;
+            }
+            
+            // 测试 formatDate
+            function formatDate(dateStr) {
+                const [year, month, day] = dateStr.split('-').map(Number);
+                const d = new Date(year, month - 1, day);
+                return d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', weekday: 'short' });
+            }
+            
+            const tests = [
+                { input: '2026-06-11', shift: -1, expected: '2026-06-10' },
+                { input: '2026-06-11', shift: 1, expected: '2026-06-12' },
+                { input: '2026-06-12', shift: -1, expected: '2026-06-11' },
+                { input: '2026-06-12', shift: 1, expected: '2026-06-13' },
+            ];
+            
+            tests.forEach(test => {
+                const actual = shiftDate(test.input, test.shift);
+                const pass = actual === test.expected;
+                html += `<div class="test-result ${pass ? 'pass' : 'fail'}">
+                    shiftDate('${test.input}', ${test.shift}) = '${actual}' 
+                    ${pass ? '✓' : `✗ (expected '${test.expected}')`}
+                    <br>formatDate('${test.input}') = '${formatDate(test.input)}'
+                </div>`;
+            });
+            
+            result.innerHTML = html;
+        }
+        
+        // 测试 API 数据
+        async function testAPIData() {
+            const result = document.getElementById('test2-result');
+            result.innerHTML = '<div class="test-result">加载中...</div>';
+            
+            try {
+                const res = await fetch('/api/today?date=2026-06-11');
+                const data = await res.json();
+                
+                let html = `<div class="test-result pass">API 请求成功 ✓</div>`;
+                html += `<div class="test-result">日期: ${data.date}</div>`;
+                html += `<div class="test-result">比赛数量: ${data.matches.length}</div>`;
+                
+                if (data.matches.length > 0) {
+                    const m = data.matches[0];
+                    html += `<div class="test-result">第一场比赛:</div>`;
+                    html += `<div class="test-result" style="margin-left: 20px;">
+                        ID: ${m.id}<br>
+                        ${m.team_a} vs ${m.team_b}<br>
+                        状态: ${m.status}<br>
+                        比分: ${m.score_a ?? '-'} - ${m.score_b ?? '-'}<br>
+                        有 preview: ${m.preview ? '✓' : '✗'}<br>
+                        有 analysis_report: ${m.analysis_report ? '✓' : '✗'}<br>
+                        paul_pick: ${m.paul_pick || '无'}
+                    </div>`;
+                    
+                    if (m.preview) {
+                        html += `<div class="test-result" style="margin-left: 20px;">
+                            Preview 字段:<br>
+                            - power_a_fifa: ${m.preview.power_a_fifa ?? '无'}<br>
+                            - power_b_fifa: ${m.preview.power_b_fifa ?? '无'}<br>
+                            - coherence_a: ${m.preview.coherence_a ?? '无'}<br>
+                            - coherence_b: ${m.preview.coherence_b ?? '无'}
+                        </div>`;
+                    }
+                }
+                
+                result.innerHTML = html;
+            } catch (e) {
+                result.innerHTML = `<div class="test-result fail">API 请求失败: ${e.message}</div>`;
+            }
+        }
+        
+        // 测试页面元素
+        function testPageElements() {
+            const result = document.getElementById('test3-result');
+            let html = '';
+            
+            // 检查刷新按钮
+            const refreshBtn = document.getElementById('refresh-btn');
+            html += `<div class="test-result ${refreshBtn ? 'pass' : 'fail'}">
+                刷新按钮: ${refreshBtn ? '✓ 存在' : '✗ 不存在'}
+            </div>`;
+            
+            // 检查导航按钮
+            const navPrev = document.getElementById('nav-prev');
+            const navNext = document.getElementById('nav-next');
+            html += `<div class="test-result ${navPrev && navNext ? 'pass' : 'fail'}">
+                导航按钮: ${navPrev && navNext ? '✓ 存在' : '✗ 不存在'}
+            </div>`;
+            
+            // 检查 NeuG 链接
+            const neugLinks = document.querySelectorAll('a[href*="github.com/alibaba/neug"]');
+            html += `<div class="test-result ${neugLinks.length > 0 ? 'pass' : 'fail'}">
+                NeuG 链接: ${neugLinks.length > 0 ? `✓ 找到 ${neugLinks.length} 个` : '✗ 未找到'}
+            </div>`;
+            
+            // 检查深度分析按钮
+            const analysisButtons = document.querySelectorAll('[onclick*="generateAnalysis"]');
+            html += `<div class="test-result ${analysisButtons.length > 0 ? 'pass' : 'fail'}">
+                深度分析按钮: ${analysisButtons.length > 0 ? `✓ 找到 ${analysisButtons.length} 个` : '✗ 未找到'}
+            </div>`;
+            
+            result.innerHTML = html;
+        }
+        
+        // 测试深度分析 API
+        async function testAnalysisAPI() {
+            const result = document.getElementById('test4-result');
+            result.innerHTML = '<div class="test-result">测试中...</div>';
+            
+            try {
+                const res = await fetch('/api/analysis?a=Mexico&b=South+Africa');
+                const data = await res.json();
+                
+                let html = `<div class="test-result pass">分析 API 请求成功 ✓</div>`;
+                html += `<div class="test-result">
+                    缓存: ${data.cached ? '是' : '否'}<br>
+                    报告长度: ${data.report ? data.report.length : 0} 字符<br>
+                    match_id: ${data.match_id || '无'}
+                </div>`;
+                
+                if (data.report && data.report.length < 100) {
+                    html += `<div class="test-result">报告内容: ${data.report}</div>`;
+                }
+                
+                result.innerHTML = html;
+            } catch (e) {
+                result.innerHTML = `<div class="test-result fail">分析 API 请求失败: ${e.message}</div>`;
+            }
+        }
+    </script>
+</body>
+</html>

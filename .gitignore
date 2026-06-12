@@ -1,0 +1,7 @@
+data/neug_db/
+data/.checkpoints/
+data/.admin.json
+__pycache__/
+*.pyc
+.DS_Store
+.env

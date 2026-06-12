@@ -1,0 +1,102 @@
+{
+  "storyline_title": "The Graph Knows: Opening Day",
+  "tagline": "When the host nation roars and NeuG draws a line in the sand",
+  "meta": {
+    "total_days": 3,
+    "current_day": 1
+  },
+  "days": [
+    {
+      "date": "2026-06-11",
+      "day_number": 1,
+      "theme": "Opening Day - The Host Nation Roars",
+      "emotional_arc": "Anticipation to triumph to curiosity",
+      "user_emotion": "Users arrive curious about how NeuG predicts football. Mexico's dominant opening win validates the graph model, while Korea's victory over Czech Republic shows network advantage beating squad cohesion. By end of day, NeuG-保罗 is 2/2 — perfect start.",
+      "matches": [
+        {
+          "match_id": "M-1",
+          "group": "A",
+          "time": "13:00",
+          "team_a": "Mexico",
+          "team_b": "South Africa",
+          "score_a": 2,
+          "score_b": 0,
+          "minute_details": "Julian Quiñones 9', Raúl Jiménez 67'; Sphephelo Sithole red card 11'",
+          "venue": "Estadio Azteca, Mexico City",
+          "narrative": "The host nation delivers a statement performance in front of a roaring Azteca crowd. Quiñones opens the scoring early, and South Africa's hopes are crushed when Sithole sees red just 2 minutes in. Jiménez seals it in the second half. NeuG predicted Mexico at 68% confidence — not because of raw power (Mexico's graph rank is 35th), but because the network advantage of European-scattered squad members gave them the edge over South Africa's domestically-heavy roster.",
+          "graph_predicted_winner": "Mexico",
+          "graph_confidence": 68,
+          "neug_paul_picked": "Mexico",
+          "neug_paul_correct": true,
+          "graph_correct": true,
+          "upset": false,
+          "prediction_reasoning": {
+            "network_advantage": "Mexico players at clubs connecting 3.0 nations avg vs South Africa's 2.9",
+            "cohesion_gap": "South Africa cohesion 62% vs Mexico's 27% — but network breadth wins at World Cup level",
+            "key_intel": "Guillermo Ochoa (Mexico) knows Thapelo Maseko (South Africa) from daily training at AEL Limassol FC",
+            "graph_power": "Mexico: 63 (rank 35) vs South Africa: 35 (rank 46)"
+          },
+          "key_betrayal": "Guillermo Ochoa (Mexico) and Thapelo Maseko (South Africa) are current teammates at AEL Limassol FC. Ochoa knew his teammate's tendencies — the bridge player in the X-Ray.",
+          "betrayal_note": "Only 1 shared club between squads. The familiarity index of 0.8 is among the lowest of the tournament. These teams are near-strangers — a rarity in modern football.",
+          "feature_hooks": [
+            "Match Lab X-Ray: Only 1 shared club (AEL Limassol) — the sparsest graph of Day 1",
+            "Team Scanner Squad DNA: Mexico's 27% cohesion vs South Africa's 62% — when does spread beat concentration?",
+            "Home page: NeuG-保罗 2/2 — perfect start"
+          ]
+        },
+        {
+          "match_id": "M-2",
+          "group": "A",
+          "time": "20:00",
+          "team_a": "South Korea",
+          "team_b": "Czech Republic",
+          "score_a": 2,
+          "score_b": 1,
+          "minute_details": "TBD",
+          "venue": "Estadio Akron, Zapopan",
+          "narrative": "Korea prevails in a tactical battle that NeuG flagged as uncertain (53% confidence). Czech Republic's 73% squad cohesion (mostly Slavia Prague contingent) should have been an advantage, but Korea's European network reach (3.55 nations avg) balanced the equation. The graph's low confidence correctly signaled this was a coin flip — but Korea's network advantage ultimately prevailed. Son Heung-min's historical Leverkusen connection to Patrik Schick adds spice, but the real betrayal story is Hwang Hee-chan vs Ladislav Krejci — current Wolves teammates going head-to-head.",
+          "graph_predicted_winner": "South Korea",
+          "graph_confidence": 53,
+          "neug_paul_picked": "South Korea",
+          "neug_paul_correct": true,
+          "graph_correct": true,
+          "upset": false,
+          "prediction_reasoning": {
+            "network_advantage": "South Korea players at clubs connecting 3.55 nations avg vs Czech Republic's 7.36",
+            "cohesion_gap": "Czech Republic cohesion 73% vs South Korea's 27% — cohesion vs network, network wins",
+            "familiarity": "4 shared clubs (Leverkusen, Midtjylland, RB Leipzig, Wolves), 6 teammate pairs",
+            "key_intel": "Hwang Hee-chan knows opponents from RB Leipzig and Wolverhampton Wanderers",
+            "graph_power": "South Korea: 78 (rank 32) vs Czech Republic: 81 (rank 29) — nearly equal"
+          },
+          "key_betrayal": "Hwang Hee-chan (South Korea, Wolves) vs Ladislav Krejci (Czech Republic, Wolves) — current teammates at Wolverhampton. Also: Lee Han-beom and Cho Gue-sung (Korea) vs Jan Kuchta (Czech) at FC Midtjylland.",
+          "betrayal_note": "4 shared clubs (Leverkusen, Midtjylland, RB Leipzig, Wolves), 6 teammate pairs. The familiarity index of 3.6 is moderate — but the graph's low 53% confidence correctly flagged this as unpredictable.",
+          "feature_hooks": [
+            "Match Lab X-Ray: 4 shared clubs form a moderate web — Wolves, Leverkusen, Leipzig, Midtjylland",
+            "Match Lab Betrayal: Hwang Hee-chan vs Krejci — Wolves teammates on opposite sides",
+            "Match Lab Predict: graph confidence was only 53% — it knew this was a toss-up",
+            "Team Scanner Squad DNA: Czech's 73% cohesion (Slavia Prague heavy) vs Korea's 27% spread"
+          ]
+        }
+      ],
+      "standings_after_day": {
+        "Group A": [
+          {"team": "Mexico", "pts": 3, "gd": 2},
+          {"team": "South Korea", "pts": 3, "gd": 1},
+          {"team": "Czech Republic", "pts": 0, "gd": -1},
+          {"team": "South Africa", "pts": 0, "gd": -2}
+        ]
+      },
+      "neug_paul_record_cumulative": "2/2 (100%)",
+      "graph_record_cumulative": "2/2 (100%)",
+      "headlines": [
+        "Mexico Roar: Host Nation Dominates South Africa 2-0 in Azteca Opener",
+        "Red Card Doom: Sithole's 11th-Minute Sending Off Kills South Africa's Hopes",
+        "NeuG Gets It Right: 68% Confidence on Mexico Proves Correct",
+        "Korea Wins 2-1: When 73% Cohesion Meets Network Reach — Network Wins",
+        "NeuG-保罗's Perfect Start: 2 for 2 on Opening Day",
+        "Hwang vs Krejci: Wolves Teammates Turn Into Enemies in Zapopan"
+      ],
+      "editorial_note": "Day 1 tells a simple story: NeuG works when the data is clear. Mexico's 68% confidence prediction was comfortable — the host nation's European-scattered squad outweighed South Africa's domestic cohesion. Korea's 2-1 win over Czech Republic is the more interesting graph story: 53% confidence correctly flagged uncertainty, but network advantage ultimately prevailed over cohesion. NeuG-保罗 is now 2/2 — a perfect start that sets up tomorrow's Canada vs Bosnia match where Paul picks against the graph prediction."
+    }
+  ]
+}

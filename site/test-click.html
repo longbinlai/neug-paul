@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<script type="module">
+import { getLang, setLang, t } from '/js/i18n.js';
+console.log('BEFORE:', getLang(), t('nav.home'));
+setLang(getLang() === 'en' ? 'zh' : 'en');
+console.log('AFTER:', getLang(), t('nav.home'));
+document.title = `LANG=${getLang()} HOME=${t('nav.home')}`;
+</script>
+</head><body></body></html>

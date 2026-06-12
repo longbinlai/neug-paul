@@ -1,0 +1,1246 @@
+team_name,player_name,position,club,jersey_number
+Czech Republic,Matej Kovar,GK,PSV Eindhoven,1
+Czech Republic,David Zima,DF,Slavia Prague,2
+Czech Republic,Tomas Holes,DF,Slavia Prague,3
+Czech Republic,Robin Hranac,DF,TSG Hoffenheim,4
+Czech Republic,Vladimir Coufal,DF,TSG Hoffenheim,5
+Czech Republic,Stepan Chaloupek,DF,Slavia Prague,6
+Czech Republic,Ladislav Krejci,DF,Wolverhampton Wanderers,7
+Czech Republic,Vladimir Darida,MF,Hradec Kralove,8
+Czech Republic,Adam Hlozek,FW,TSG Hoffenheim,9
+Czech Republic,Patrik Schick,FW,Bayer Leverkusen,10
+Czech Republic,Jan Kuchta,FW,Sparta Prague,11
+Czech Republic,Lukas Cerv,MF,Viktoria Plzen,12
+Czech Republic,Mojmir Chytil,FW,Slavia Prague,13
+Czech Republic,David Jurasek,DF,Slavia Prague,14
+Czech Republic,Pavel Sulc,FW,Lyon,15
+Czech Republic,Jindrich Stanek,GK,Slavia Prague,16
+Czech Republic,Lukas Provod,MF,Slavia Prague,17
+Czech Republic,Michal Sadilek,MF,Slavia Prague,18
+Czech Republic,Tomas Chory,FW,Slavia Prague,19
+Czech Republic,Jaroslav Zeleny,DF,Sparta Prague,20
+Czech Republic,David Doudera,DF,Slavia Prague,21
+Czech Republic,Tomas Soucek,MF,West Ham United,22
+Czech Republic,Lukas Hornicek,GK,Braga,23
+Czech Republic,Alexandr Sojka,MF,Viktoria Plzen,24
+Czech Republic,Hugo Sochurek,MF,Sparta Prague,25
+Czech Republic,Denis Visinsky,FW,Viktoria Plzen,26
+Mexico,Raul Rangel,GK,Guadalajara,1
+Mexico,Jorge Sanchez,DF,PAOK,2
+Mexico,Cesar Montes,DF,Lokomotiv Moscow,3
+Mexico,Edson Alvarez,DF,Fenerbahce,4
+Mexico,Johan Vasquez,DF,Genoa,5
+Mexico,Erik Lira,MF,Cruz Azul,6
+Mexico,Luis Romo,MF,Guadalajara,7
+Mexico,Alvaro Fidalgo,MF,Real Betis,8
+Mexico,Raul Jimenez,FW,Fulham,9
+Mexico,Alexis Vega,FW,Toluca,10
+Mexico,Santiago Gimenez,FW,Milan,11
+Mexico,Carlos Acevedo,GK,Santos Laguna,12
+Mexico,Guillermo Ochoa,GK,AEL Limassol,13
+Mexico,Armando Gonzalez,FW,Guadalajara,14
+Mexico,Israel Reyes,DF,America,15
+Mexico,Julian Quinones,FW,Al-Qadsiah,16
+Mexico,Orbelin Pineda,MF,AEK Athens,17
+Mexico,Obed Vargas,MF,Atletico Madrid,18
+Mexico,Gilberto Mora,MF,Tijuana,19
+Mexico,Mateo Chavez,DF,AZ,20
+Mexico,Cesar Huerta,FW,Anderlecht,21
+Mexico,Guillermo Martinez,FW,Pumas,22
+Mexico,Jesus Gallardo,DF,Toluca,23
+Mexico,Luis Chavez,MF,Dynamo Moscow,24
+Mexico,Roberto Alvarado,FW,Guadalajara,25
+Mexico,Brian Gutierrez,MF,Guadalajara,26
+South Africa,Ronwen Williams,GK,Mamelodi Sundowns,1
+South Africa,Thabang Matuludi,DF,Polokwane City,2
+South Africa,Khulumani Ndamane,DF,Mamelodi Sundowns,3
+South Africa,Teboho Mokoena,MF,Mamelodi Sundowns,4
+South Africa,Thalente Mbatha,MF,Orlando Pirates,5
+South Africa,Aubrey Modiba,DF,Mamelodi Sundowns,6
+South Africa,Oswin Appollis,FW,Orlando Pirates,7
+South Africa,Tshepang Moremi,FW,Orlando Pirates,8
+South Africa,Lyle Foster,FW,Burnley,9
+South Africa,Relebohile Mofokeng,FW,Orlando Pirates,10
+South Africa,Themba Zwane,MF,Mamelodi Sundowns,11
+South Africa,Thapelo Maseko,FW,AEL Limassol,12
+South Africa,Sphephelo Sithole,MF,Tondela,13
+South Africa,Mbekezeli Mbokazi,DF,Chicago Fire FC,14
+South Africa,Iqraam Rayners,FW,Mamelodi Sundowns,15
+South Africa,Sipho Chaine,GK,Orlando Pirates,16
+South Africa,Evidence Makgopa,FW,Orlando Pirates,17
+South Africa,Samukele Kabini,DF,Molde,18
+South Africa,Nkosinathi Sibisi,DF,Orlando Pirates,19
+South Africa,Khuliso Mudau,DF,Mamelodi Sundowns,20
+South Africa,Ime Okon,DF,Hannover 96,21
+South Africa,Ricardo Goss,GK,Siwelele,22
+South Africa,Jayden Adams,MF,Mamelodi Sundowns,23
+South Africa,Olwethu Makhanya,DF,Philadelphia Union,24
+South Africa,Kamogelo Sebelebele,FW,Orlando Pirates,25
+South Africa,Bradley Cross,DF,Kaizer Chiefs,26
+South Korea,Kim Seung-gyu,GK,FC Tokyo,1
+South Korea,Lee Han-beom,DF,Midtjylland,2
+South Korea,Lee Gi-hyuk,MF,Gangwon FC,3
+South Korea,Kim Min-jae,DF,Bayern Munich,4
+South Korea,Kim Tae-hyeon,DF,Kashima Antlers,5
+South Korea,Hwang In-beom,MF,Feyenoord,6
+South Korea,Son Heung-min,FW,Los Angeles FC,7
+South Korea,Paik Seung-ho,MF,Birmingham City,8
+South Korea,Cho Gue-sung,FW,Midtjylland,9
+South Korea,Lee Jae-sung,MF,Mainz 05,10
+South Korea,Hwang Hee-chan,MF,Wolverhampton Wanderers,11
+South Korea,Song Bum-keun,GK,Jeonbuk Hyundai Motors,12
+South Korea,Lee Tae-seok,DF,Austria Wien,13
+South Korea,Cho Wi-je,DF,Jeonbuk Hyundai Motors,14
+South Korea,Kim Moon-hwan,DF,Daejeon Hana Citizen,15
+South Korea,Park Jin-seob,DF,Zhejiang,16
+South Korea,Bae Jun-ho,MF,Stoke City,17
+South Korea,Oh Hyeon-gyu,FW,Besiktas,18
+South Korea,Lee Kang-in,MF,Paris Saint-Germain,19
+South Korea,Yang Hyun-jun,MF,Celtic,20
+South Korea,Jo Hyeon-woo,GK,Ulsan HD,21
+South Korea,Seol Young-woo,DF,Red Star Belgrade,22
+South Korea,Jens Castrop,DF,Borussia Monchengladbach,23
+South Korea,Kim Jin-gyu,MF,Jeonbuk Hyundai Motors,24
+South Korea,Eom Ji-sung,MF,Swansea City,25
+South Korea,Lee Dong-gyeong,MF,Ulsan HD,26
+Bosnia and Herzegovina,Nikola Vasilj,GK,FC St. Pauli,1
+Bosnia and Herzegovina,Nihad Mujakic,DF,Gaziantep,2
+Bosnia and Herzegovina,Dennis Hadzikadunovic,DF,Sampdoria,3
+Bosnia and Herzegovina,Tarik Muharemovic,DF,Sassuolo,4
+Bosnia and Herzegovina,Sead Kolasinac,DF,Atalanta,5
+Bosnia and Herzegovina,Benjamin Tahirovic,MF,Brondby,6
+Bosnia and Herzegovina,Amar Dedic,DF,Benfica,7
+Bosnia and Herzegovina,Armin Gigovic,MF,Young Boys,8
+Bosnia and Herzegovina,Samed Bazdar,FW,Jagiellonia Bialystok,9
+Bosnia and Herzegovina,Ermedin Demirovic,FW,VfB Stuttgart,10
+Bosnia and Herzegovina,Edin Dzeko,FW,Schalke 04,11
+Bosnia and Herzegovina,Mladen Jurkas,GK,Borac Banja Luka,12
+Bosnia and Herzegovina,Ivan Basic,MF,Astana,13
+Bosnia and Herzegovina,Ivan Sunjic,MF,Pafos,14
+Bosnia and Herzegovina,Amar Memic,MF,Viktoria Plzen,15
+Bosnia and Herzegovina,Amir Hadziahmetovic,MF,Hull City,16
+Bosnia and Herzegovina,Dzenis Burnic,MF,Karlsruher SC,17
+Bosnia and Herzegovina,Nikola Katic,DF,Schalke 04,18
+Bosnia and Herzegovina,Kerim Alajbegovic,FW,Red Bull Salzburg,19
+Bosnia and Herzegovina,Esmir Bajraktarevic,FW,PSV Eindhoven,20
+Bosnia and Herzegovina,Stjepan Radeljic,DF,Rijeka,21
+Bosnia and Herzegovina,Martin Zlomislic,GK,Rijeka,22
+Bosnia and Herzegovina,Haris Tabakovic,FW,Borussia Monchengladbach,23
+Bosnia and Herzegovina,Nidal Celik,DF,Lens,24
+Bosnia and Herzegovina,Jovo Lukic,FW,Universitatea Cluj,25
+Bosnia and Herzegovina,Ermin Mahmic,MF,Slovan Liberec,26
+Canada,Dayne St. Clair,GK,Inter Miami CF,1
+Canada,Alistair Johnston,DF,Celtic,2
+Canada,Alfie Jones,DF,Middlesbrough,3
+Canada,Luc de Fougerolles,DF,Dender,4
+Canada,Joel Waterman,DF,Chicago Fire FC,5
+Canada,Mathieu Choiniere,MF,Los Angeles FC,6
+Canada,Stephen Eustaquio,MF,Los Angeles FC,7
+Canada,Ismael Kone,MF,Sassuolo,8
+Canada,Cyle Larin,FW,Southampton,9
+Canada,Jonathan David,FW,Juventus,10
+Canada,Liam Millar,MF,Hull City,11
+Canada,Tani Oluwaseyi,FW,Villarreal,12
+Canada,Derek Cornelius,DF,Rangers,13
+Canada,Jacob Shaffelburg,MF,Los Angeles FC,14
+Canada,Moise Bombito,DF,Nice,15
+Canada,Maxime Crepeau,GK,Orlando City SC,16
+Canada,Tajon Buchanan,FW,Villarreal,17
+Canada,Owen Goodman,GK,Barnsley,18
+Canada,Alphonso Davies,DF,Bayern Munich,19
+Canada,Ali Ahmed,FW,Norwich City,20
+Canada,Jonathan Osorio,MF,Toronto FC,21
+Canada,Richie Laryea,DF,Toronto FC,22
+Canada,Niko Sigur,DF,Hajduk Split,23
+Canada,Promise David,FW,Union Saint-Gilloise,24
+Canada,Nathan Saliba,MF,Anderlecht,25
+Qatar,Mahmud Abunada,GK,Al-Rayyan,1
+Qatar,Pedro Miguel,DF,Al-Sadd,2
+Qatar,Lucas Mendes,DF,Al-Wakrah,3
+Qatar,Issa Laye,DF,Al-Arabi,4
+Qatar,Jassem Gaber,DF,Al-Rayyan,5
+Qatar,Abdulaziz Hatem,MF,Al-Rayyan,6
+Qatar,Ahmed Alaaeldin,FW,Al-Rayyan,7
+Qatar,Edmilson Junior,FW,Al-Duhail,8
+Qatar,Mohammed Muntari,FW,Al-Gharafa,9
+Qatar,Hassan Al-Haydos,FW,Al-Sadd,10
+Qatar,Akram Afif,FW,Al-Sadd,11
+Qatar,Karim Boudiaf,MF,Al-Duhail,12
+Qatar,Ayoub Al-Oui,DF,Al-Gharafa,13
+Qatar,Homam Ahmed,DF,Cultural Leonesa,14
+Qatar,Yusuf Abdurisag,FW,Al-Wakrah,15
+Qatar,Boualem Khoukhi,DF,Al-Sadd,16
+Qatar,Ahmed Al-Ganehi,MF,Al-Gharafa,17
+Qatar,Sultan Al-Brake,DF,Al-Duhail,18
+Qatar,Almoez Ali,FW,Al-Duhail,19
+Qatar,Ahmed Fathy,MF,Al-Arabi,20
+Qatar,Salah Zakaria,GK,Al-Duhail,21
+Qatar,Meshaal Barsham,GK,Al-Sadd,22
+Qatar,Assim Madibo,MF,Al-Wakrah,23
+Qatar,Tahsin Jamshid,FW,Al-Duhail,24
+Qatar,Al-Hashmi Al-Hussain,DF,Al-Arabi,25
+Qatar,Mohamed Manai,FW,Al-Shamal,26
+Switzerland,Gregor Kobel,GK,Borussia Dortmund,1
+Switzerland,Miro Muheim,DF,Hamburger SV,2
+Switzerland,Silvan Widmer,DF,Mainz 05,3
+Switzerland,Nico Elvedi,DF,Borussia Monchengladbach,4
+Switzerland,Manuel Akanji,DF,Inter Milan,5
+Switzerland,Denis Zakaria,MF,Monaco,6
+Switzerland,Breel Embolo,FW,Rennes,7
+Switzerland,Remo Freuler,MF,Bologna,8
+Switzerland,Johan Manzambi,MF,SC Freiburg,9
+Switzerland,Granit Xhaka,MF,Sunderland,10
+Switzerland,Dan Ndoye,FW,Nottingham Forest,11
+Switzerland,Yvon Mvogo,GK,Lorient,12
+Switzerland,Ricardo Rodriguez,DF,Real Betis,13
+Switzerland,Ardon Jashari,MF,AC Milan,14
+Switzerland,Djibril Sow,MF,Sevilla,15
+Switzerland,Christian Fassnacht,FW,Young Boys,16
+Switzerland,Ruben Vargas,FW,Sevilla,17
+Switzerland,Eray Comert,DF,Valencia,18
+Switzerland,Noah Okafor,FW,Leeds United,19
+Switzerland,Michel Aebischer,MF,Pisa,20
+Switzerland,Marvin Keller,GK,Young Boys,21
+Switzerland,Fabian Rieder,MF,FC Augsburg,22
+Switzerland,Zeki Amdouni,FW,Burnley,23
+Switzerland,Aurele Amenda,DF,Eintracht Frankfurt,24
+Switzerland,Luca Jaquez,DF,VfB Stuttgart,25
+Switzerland,Cedric Itten,FW,Fortuna Dusseldorf,26
+Brazil,Alisson,GK,Liverpool,1
+Brazil,Wesley,DF,Roma,2
+Brazil,Gabriel Magalhaes,DF,Arsenal,3
+Brazil,Marquinhos,DF,Paris Saint-Germain,4
+Brazil,Casemiro,MF,Manchester United,5
+Brazil,Alex Sandro,DF,Flamengo,6
+Brazil,Vinicius Junior,FW,Real Madrid,7
+Brazil,Bruno Guimaraes,MF,Newcastle United,8
+Brazil,Matheus Cunha,FW,Manchester United,9
+Brazil,Neymar,FW,Santos,10
+Brazil,Raphinha,FW,Barcelona,11
+Brazil,Weverton,GK,Gremio,12
+Brazil,Danilo,DF,Flamengo,13
+Brazil,Bremer,DF,Juventus,14
+Brazil,Leo Pereira,DF,Flamengo,15
+Brazil,Douglas Santos,DF,Zenit Saint Petersburg,16
+Brazil,Fabinho,MF,Al-Ittihad,17
+Brazil,Danilo Santos,MF,Botafogo,18
+Brazil,Endrick,FW,Lyon,19
+Brazil,Lucas Paqueta,MF,Flamengo,20
+Brazil,Luiz Henrique,FW,Zenit Saint Petersburg,21
+Brazil,Gabriel Martinelli,FW,Arsenal,22
+Brazil,Ederson,GK,Fenerbahce,23
+Brazil,Roger Ibanez,DF,Al-Ahli,24
+Brazil,Igor Thiago,FW,Brentford,25
+Brazil,Rayan,FW,Bournemouth,26
+Haiti,Johny Placide,GK,Bastia,1
+Haiti,Carlens Arcus,DF,Angers,2
+Haiti,Keeto Thermoncy,DF,Young Boys,3
+Haiti,Ricardo Ade,DF,LDU Quito,4
+Haiti,Hannes Delcroix,DF,Lugano,5
+Haiti,Carl Sainte,MF,El Paso Locomotive FC,6
+Haiti,Derrick Etienne Jr.,FW,Toronto FC,7
+Haiti,Martin Experience,DF,Nancy,8
+Haiti,Duckens Nazon,FW,Esteghlal,9
+Haiti,Jean-Ricner Bellegarde,MF,Wolverhampton Wanderers,10
+Haiti,Louicius Deedson,FW,FC Dallas,11
+Haiti,Alexandre Pierre,GK,Sochaux,12
+Haiti,Duke Lacroix,DF,Colorado Springs Switchbacks FC,13
+Haiti,Leverton Pierre,MF,Vizela,14
+Haiti,Ruben Providence,FW,Almere City,15
+Haiti,Lenny Joseph,FW,Ferencvaros,16
+Haiti,Danley Jean Jacques,MF,Philadelphia Union,17
+Haiti,Wilson Isidor,FW,Sunderland,18
+Haiti,Yassin Fortune,FW,Vizela,19
+Haiti,Frantzdy Pierrot,FW,Caykur Rizespor,20
+Haiti,Josue Casimir,FW,Auxerre,21
+Haiti,Jean-Kevin Duverne,DF,Gent,22
+Haiti,Josue Duverger,GK,Cosmos Koblenz,23
+Haiti,Wilguens Paugain,DF,Zulte Waregem,24
+Haiti,Dominique Simon,MF,Tatran Presov,25
+Haiti,Woodensky Pierre,MF,Violette,26
+Morocco,Yassine Bounou,GK,Al-Hilal,1
+Morocco,Achraf Hakimi,DF,Paris Saint-Germain,2
+Morocco,Noussair Mazraoui,DF,Manchester United,3
+Morocco,Sofyan Amrabat,MF,Real Betis,4
+Morocco,Nayef Aguerd,DF,Marseille,5
+Morocco,Ayyoub Bouaddi,MF,Lille,6
+Morocco,Chemsdine Talbi,MF,Sunderland,7
+Morocco,Azzedine Ounahi,MF,Girona,8
+Morocco,Soufiane Rahimi,FW,Al Ain,9
+Morocco,Brahim Diaz,FW,Real Madrid,10
+Morocco,Ismael Saibari,MF,PSV Eindhoven,11
+Morocco,Munir Mohamedi,GK,RS Berkane,12
+Morocco,Zakaria El Ouahdi,DF,Genk,13
+Morocco,Issa Diop,DF,Fulham,14
+Morocco,Samir El Mourabet,MF,Strasbourg,15
+Morocco,Gessime Yassine,MF,Strasbourg,16
+Morocco,Abde Ezzalzouli,FW,Real Betis,17
+Morocco,Chadi Riad,DF,Crystal Palace,18
+Morocco,Youssef Belammari,DF,Al Ahly,19
+Morocco,Ayoub El Kaabi,FW,Olympiacos,20
+Morocco,Ayoube Amaimouni,FW,Eintracht Frankfurt,21
+Morocco,Ahmed Reda Tagnaouti,GK,AS FAR,22
+Morocco,Bilal El Khannouss,MF,VfB Stuttgart,23
+Morocco,Neil El Aynaoui,MF,Roma,24
+Morocco,Redouane Halhal,DF,Mechelen,25
+Morocco,Anass Salah-Eddine,DF,PSV Eindhoven,26
+Scotland,Angus Gunn,GK,Nottingham Forest,1
+Scotland,Aaron Hickey,DF,Brentford,2
+Scotland,Andy Robertson,DF,Liverpool,3
+Scotland,Scott McTominay,MF,Napoli,4
+Scotland,Grant Hanley,DF,Hibernian,5
+Scotland,Kieran Tierney,DF,Celtic,6
+Scotland,John McGinn,MF,Aston Villa,7
+Scotland,Tyler Fletcher,MF,Manchester United,8
+Scotland,Lyndon Dykes,FW,Charlton Athletic,9
+Scotland,Che Adams,FW,Torino,10
+Scotland,Ryan Christie,MF,Bournemouth,11
+Scotland,Liam Kelly,GK,Rangers,12
+Scotland,Jack Hendry,DF,Al-Ettifaq,13
+Scotland,Ross Stewart,FW,Southampton,14
+Scotland,John Souttar,DF,Rangers,15
+Scotland,Dominic Hyam,DF,Wrexham,16
+Scotland,Ben Gannon-Doak,FW,Bournemouth,17
+Scotland,George Hirst,FW,Ipswich Town,18
+Scotland,Lewis Ferguson,MF,Bologna,19
+Scotland,Lawrence Shankland,FW,Heart of Midlothian,20
+Scotland,Craig Gordon,GK,Heart of Midlothian,21
+Scotland,Nathan Patterson,DF,Everton,22
+Scotland,Kenny McLean,MF,Norwich City,23
+Scotland,Anthony Ralston,DF,Celtic,24
+Scotland,Findlay Curtis,FW,Kilmarnock,25
+Scotland,Scott McKenna,DF,Dinamo Zagreb,26
+Australia,Mathew Ryan,GK,Levante,1
+Australia,Milos Degenek,DF,APOEL,2
+Australia,Alessandro Circati,DF,Parma,3
+Australia,Jacob Italiano,DF,Grazer AK,4
+Australia,Jordan Bos,DF,Feyenoord,5
+Australia,Jason Geria,DF,Albirex Niigata,6
+Australia,Mathew Leckie,FW,Melbourne City,7
+Australia,Connor Metcalfe,MF,FC St. Pauli,8
+Australia,Mohamed Toure,FW,Norwich City,9
+Australia,Ajdin Hrustic,FW,Heracles Almelo,10
+Australia,Awer Mabil,FW,Castellon,11
+Australia,Paul Izzo,GK,Randers,12
+Australia,Aiden O'Neill,MF,New York City FC,13
+Australia,Cammy Devlin,MF,Heart of Midlothian,14
+Australia,Kai Trewin,DF,New York City FC,15
+Australia,Aziz Behich,DF,Melbourne City,16
+Australia,Nestory Irankunda,FW,Watford,17
+Australia,Patrick Beach,GK,Melbourne City,18
+Australia,Harry Souttar,DF,Leicester City,19
+Australia,Cristian Volpato,FW,Sassuolo,20
+Australia,Cameron Burgess,DF,Swansea City,21
+Australia,Jackson Irvine,MF,FC St. Pauli,22
+Australia,Nishan Velupillay,FW,Melbourne Victory,23
+Australia,Paul Okon-Engstler,MF,Sydney FC,24
+Australia,Lucas Herrington,DF,Colorado Rapids,25
+Australia,Tete Yengi,FW,Machida Zelvia,26
+Paraguay,Gatito Fernandez,GK,Cerro Porteno,1
+Paraguay,Gustavo Velazquez,DF,Cerro Porteno,2
+Paraguay,Omar Alderete,DF,Sunderland,3
+Paraguay,Juan Jose Caceres,DF,Dynamo Moscow,4
+Paraguay,Fabian Balbuena,DF,Gremio,5
+Paraguay,Junior Alonso,DF,Atletico Mineiro,6
+Paraguay,Ramon Sosa,MF,Palmeiras,7
+Paraguay,Diego Gomez,MF,Brighton and Hove Albion,8
+Paraguay,Antonio Sanabria,FW,Cremonese,9
+Paraguay,Miguel Almiron,MF,Atlanta United FC,10
+Paraguay,Mauricio,MF,Palmeiras,11
+Paraguay,Orlando Gill,GK,San Lorenzo,12
+Paraguay,Jose Canale,DF,Lanus,13
+Paraguay,Andres Cubas,MF,Vancouver Whitecaps FC,14
+Paraguay,Gustavo Gomez,DF,Palmeiras,15
+Paraguay,Damian Bobadilla,MF,Sao Paulo,16
+Paraguay,Kaku,FW,Al Ain,17
+Paraguay,Alex Arce,FW,Independiente Rivadavia,18
+Paraguay,Julio Enciso,FW,Strasbourg,19
+Paraguay,Braian Ojeda,MF,Orlando City SC,20
+Paraguay,Gabriel Avalos,FW,Independiente,21
+Paraguay,Gaston Olveira,GK,Olimpia,22
+Paraguay,Matias Galarza,MF,Atlanta United FC,23
+Paraguay,Gustavo Caballero,MF,Portsmouth,24
+Paraguay,Isidro Pitta,FW,Red Bull Bragantino,25
+Paraguay,Alexandro Maidana,DF,Talleres,26
+Turkey,Mert Gunok,GK,Fenerbahce,1
+Turkey,Zeki Celik,DF,Roma,2
+Turkey,Merih Demiral,DF,Al-Ahli,3
+Turkey,Caglar Soyuncu,DF,Fenerbahce,4
+Turkey,Salih Ozcan,MF,Borussia Dortmund,5
+Turkey,Orkun Kokcu,MF,Besiktas,6
+Turkey,Kerem Akturkoglu,FW,Fenerbahce,7
+Turkey,Arda Guler,FW,Real Madrid,8
+Turkey,Deniz Gul,FW,Porto,9
+Turkey,Hakan Calhanoglu,MF,Inter Milan,10
+Turkey,Kenan Yildiz,FW,Juventus,11
+Turkey,Altay Bayindir,GK,Manchester United,12
+Turkey,Eren Elmali,DF,Galatasaray,13
+Turkey,Abdulkerim Bardakci,DF,Galatasaray,14
+Turkey,Ozan Kabak,DF,TSG Hoffenheim,15
+Turkey,Ismail Yuksek,MF,Fenerbahce,16
+Turkey,Irfan Can Kahveci,FW,Kasimpasa,17
+Turkey,Mert Muldur,DF,Fenerbahce,18
+Turkey,Yunus Akgun,FW,Galatasaray,19
+Turkey,Ferdi Kadioglu,DF,Brighton and Hove Albion,20
+Turkey,Baris Alper Yilmaz,FW,Galatasaray,21
+Turkey,Kaan Ayhan,MF,Galatasaray,22
+Turkey,Ugurcan Cakir,GK,Galatasaray,23
+Turkey,Oguz Aydin,FW,Fenerbahce,24
+Turkey,Samet Akaydin,DF,Caykur Rizespor,25
+Turkey,Can Uzun,FW,Eintracht Frankfurt,26
+United States,Matt Turner,GK,New England Revolution,1
+United States,Sergino Dest,DF,PSV Eindhoven,2
+United States,Chris Richards,DF,Crystal Palace,3
+United States,Tyler Adams,MF,Bournemouth,4
+United States,Antonee Robinson,DF,Fulham,5
+United States,Auston Trusty,DF,Celtic,6
+United States,Giovanni Reyna,MF,Borussia Monchengladbach,7
+United States,Weston McKennie,MF,Juventus,8
+United States,Ricardo Pepi,FW,PSV Eindhoven,9
+United States,Christian Pulisic,FW,Milan,10
+United States,Brenden Aaronson,FW,Leeds United,11
+United States,Miles Robinson,DF,FC Cincinnati,12
+United States,Tim Ream,DF,Charlotte FC,13
+United States,Sebastian Berhalter,MF,Vancouver Whitecaps FC,14
+United States,Cristian Roldan,MF,Seattle Sounders FC,15
+United States,Alex Freeman,DF,Villarreal,16
+United States,Malik Tillman,MF,Bayer Leverkusen,17
+United States,Maximilian Arfsten,DF,Columbus Crew,18
+United States,Haji Wright,FW,Coventry City,19
+United States,Folarin Balogun,FW,Monaco,20
+United States,Timothy Weah,FW,Marseille,21
+United States,Mark McKenzie,DF,Toulouse,22
+United States,Joe Scally,DF,Borussia Monchengladbach,23
+United States,Matt Freese,GK,New York City FC,24
+United States,Chris Brady,GK,Chicago Fire FC,25
+United States,Alejandro Zendejas,FW,America,26
+Curacao,Eloy Room,GK,Miami FC,1
+Curacao,Shurandy Sambo,DF,Sparta Rotterdam,2
+Curacao,Jurien Gaari,DF,Abha,3
+Curacao,Roshon van Eijma,DF,RKC Waalwijk,4
+Curacao,Sherel Floranus,DF,PEC Zwolle,5
+Curacao,Godfried Roemeratoe,MF,RKC Waalwijk,6
+Curacao,Juninho Bacuna,MF,Volendam,7
+Curacao,Livano Comenencia,MF,FC Zurich,8
+Curacao,Jurgen Locadia,FW,Miami FC,9
+Curacao,Leandro Bacuna,MF,Igdir FK,10
+Curacao,Jeremy Antonisse,FW,Kifisia,11
+Curacao,Sontje Hansen,FW,Middlesbrough,12
+Curacao,Tyrese Noslin,FW,Telstar,13
+Curacao,Kenji Gorre,FW,Maccabi Haifa,14
+Curacao,Arjany Martha,MF,Rotherham United,15
+Curacao,Jearl Margaritha,FW,Beveren,16
+Curacao,Brandley Kuwas,FW,Volendam,17
+Curacao,Armando Obispo,DF,PSV Eindhoven,18
+Curacao,Gervane Kastaneer,FW,Terengganu,19
+Curacao,Joshua Brenet,DF,Kayserispor,20
+Curacao,Tahith Chong,MF,Sheffield United,21
+Curacao,Kevin Felida,MF,Den Bosch,22
+Curacao,Riechedly Bazoer,DF,Konyaspor,23
+Curacao,Deveron Fonville,DF,NEC,24
+Curacao,Tyrick Bodak,GK,Telstar,25
+Curacao,Trevor Doornbusch,GK,VVV-Venlo,26
+Ecuador,Hernan Galindez,GK,Huracan,1
+Ecuador,Felix Torres,DF,Internacional,2
+Ecuador,Piero Hincapie,DF,Arsenal,3
+Ecuador,Joel Ordonez,DF,Club Brugge,4
+Ecuador,Jordy Alcivar,MF,Independiente del Valle,5
+Ecuador,Willian Pacho,DF,Paris Saint-Germain,6
+Ecuador,Pervis Estupinan,DF,Milan,7
+Ecuador,Anthony Valencia,MF,Antwerp,8
+Ecuador,John Yeboah,FW,Venezia,9
+Ecuador,Kendry Paez,MF,River Plate,10
+Ecuador,Kevin Rodriguez,FW,Union Saint-Gilloise,11
+Ecuador,Moises Ramirez,GK,Kifisia,12
+Ecuador,Enner Valencia,FW,Pachuca,13
+Ecuador,Alan Minda,MF,Atletico Mineiro,14
+Ecuador,Pedro Vite,MF,UNAM,15
+Ecuador,Jordy Caicedo,FW,Huracan,16
+Ecuador,Angelo Preciado,DF,Atletico Mineiro,17
+Ecuador,Denil Castillo,MF,Midtjylland,18
+Ecuador,Gonzalo Plata,FW,Flamengo,19
+Ecuador,Nilson Angulo,FW,Sunderland,20
+Ecuador,Alan Franco,MF,Atletico Mineiro,21
+Ecuador,Gonzalo Valle,GK,LDU Quito,22
+Ecuador,Moises Caicedo,MF,Chelsea,23
+Ecuador,Jeremy Arevalo,FW,VfB Stuttgart,24
+Ecuador,Jackson Porozo,DF,Tijuana,25
+Ecuador,Yaimar Medina,DF,Genk,26
+Germany,Manuel Neuer,GK,Bayern Munich,1
+Germany,Antonio Rudiger,DF,Real Madrid,2
+Germany,Waldemar Anton,DF,Borussia Dortmund,3
+Germany,Jonathan Tah,DF,Bayern Munich,4
+Germany,Aleksandar Pavlovic,MF,Bayern Munich,5
+Germany,Joshua Kimmich,DF,Bayern Munich,6
+Germany,Kai Havertz,FW,Arsenal,7
+Germany,Leon Goretzka,MF,Bayern Munich,8
+Germany,Jamie Leweling,MF,VfB Stuttgart,9
+Germany,Jamal Musiala,MF,Bayern Munich,10
+Germany,Nick Woltemade,FW,Newcastle United,11
+Germany,Oliver Baumann,GK,TSG Hoffenheim,12
+Germany,Pascal Gross,MF,Brighton and Hove Albion,13
+Germany,Maximilian Beier,FW,Borussia Dortmund,14
+Germany,Nico Schlotterbeck,DF,Borussia Dortmund,15
+Germany,Angelo Stiller,MF,VfB Stuttgart,16
+Germany,Florian Wirtz,MF,Liverpool,17
+Germany,Nathaniel Brown,DF,Eintracht Frankfurt,18
+Germany,Leroy Sane,MF,Galatasaray,19
+Germany,Nadiem Amiri,MF,Mainz 05,20
+Germany,Alexander Nubel,GK,VfB Stuttgart,21
+Germany,David Raum,DF,RB Leipzig,22
+Germany,Felix Nmecha,MF,Borussia Dortmund,23
+Germany,Malick Thiaw,DF,Newcastle United,24
+Germany,Assan Ouedraogo,MF,RB Leipzig,25
+Germany,Deniz Undav,FW,VfB Stuttgart,26
+Ivory Coast,Yahia Fofana,GK,Caykur Rizespor,1
+Ivory Coast,Ousmane Diomande,DF,Sporting CP,2
+Ivory Coast,Ghislain Konan,DF,Gil Vicente,3
+Ivory Coast,Jean Michael Seri,MF,Maribor,4
+Ivory Coast,Wilfried Singo,DF,Galatasaray,5
+Ivory Coast,Seko Fofana,MF,Porto,6
+Ivory Coast,Odilon Kossounou,DF,Atalanta,7
+Ivory Coast,Franck Kessie,MF,Al-Ahli,8
+Ivory Coast,Ange-Yoan Bonny,FW,Inter Milan,9
+Ivory Coast,Simon Adingra,FW,Monaco,10
+Ivory Coast,Yan Diomande,FW,RB Leipzig,11
+Ivory Coast,Elye Wahi,FW,Nice,12
+Ivory Coast,Christopher Operi,DF,Istanbul Basaksehir,13
+Ivory Coast,Oumar Diakite,FW,Cercle Brugge,14
+Ivory Coast,Amad Diallo,FW,Manchester United,15
+Ivory Coast,Mohamed Kone,GK,Charleroi,16
+Ivory Coast,Guela Doue,DF,Strasbourg,17
+Ivory Coast,Ibrahim Sangare,MF,Nottingham Forest,18
+Ivory Coast,Nicolas Pepe,FW,Villarreal,19
+Ivory Coast,Emmanuel Agbadou,DF,Besiktas,20
+Ivory Coast,Evan Ndicka,DF,Roma,21
+Ivory Coast,Evann Guessand,FW,Crystal Palace,22
+Ivory Coast,Alban Lafont,GK,Panathinaikos,23
+Ivory Coast,Bazoumana Toure,FW,TSG Hoffenheim,24
+Ivory Coast,Parfait Guiagon,MF,Charleroi,25
+Ivory Coast,Christ Inao Oulai,MF,Trabzonspor,26
+Japan,Zion Suzuki,GK,Parma,1
+Japan,Yukinari Sugawara,DF,Werder Bremen,2
+Japan,Shogo Taniguchi,DF,Sint-Truiden,3
+Japan,Ko Itakura,DF,Ajax,4
+Japan,Yuto Nagatomo,DF,FC Tokyo,5
+Japan,Wataru Endo,MF,Liverpool,6
+Japan,Ao Tanaka,MF,Leeds United,7
+Japan,Takefusa Kubo,MF,Real Sociedad,8
+Japan,Keisuke Goto,FW,Sint-Truiden,9
+Japan,Ritsu Doan,MF,Eintracht Frankfurt,10
+Japan,Daizen Maeda,MF,Celtic,11
+Japan,Keisuke Osako,GK,Sanfrecce Hiroshima,12
+Japan,Keito Nakamura,MF,Reims,13
+Japan,Junya Ito,MF,Genk,14
+Japan,Daichi Kamada,MF,Crystal Palace,15
+Japan,Tsuyoshi Watanabe,DF,Feyenoord,16
+Japan,Yuito Suzuki,MF,SC Freiburg,17
+Japan,Ayase Ueda,FW,Feyenoord,18
+Japan,Koki Ogawa,FW,NEC,19
+Japan,Ayumu Seko,DF,Le Havre,20
+Japan,Hiroki Ito,DF,Bayern Munich,21
+Japan,Takehiro Tomiyasu,DF,Ajax,22
+Japan,Tomoki Hayakawa,GK,Kashima Antlers,23
+Japan,Kaishu Sano,MF,Mainz 05,24
+Japan,Junnosuke Suzuki,DF,Copenhagen,25
+Japan,Kento Shiogai,FW,VfL Wolfsburg,26
+Netherlands,Bart Verbruggen,GK,Brighton and Hove Albion,1
+Netherlands,Jurrien Timber,DF,Arsenal,2
+Netherlands,Marten de Roon,MF,Atalanta,3
+Netherlands,Virgil van Dijk,DF,Liverpool,4
+Netherlands,Nathan Ake,DF,Manchester City,5
+Netherlands,Jan Paul van Hecke,DF,Brighton and Hove Albion,6
+Netherlands,Justin Kluivert,MF,Bournemouth,7
+Netherlands,Ryan Gravenberch,MF,Liverpool,8
+Netherlands,Wout Weghorst,FW,Ajax,9
+Netherlands,Memphis Depay,FW,Corinthians,10
+Netherlands,Cody Gakpo,FW,Liverpool,11
+Netherlands,Mats Wieffer,DF,Brighton and Hove Albion,12
+Netherlands,Robin Roefs,GK,Sunderland,13
+Netherlands,Tijjani Reijnders,MF,Manchester City,14
+Netherlands,Micky van de Ven,DF,Tottenham Hotspur,15
+Netherlands,Guus Til,MF,PSV Eindhoven,16
+Netherlands,Noa Lang,FW,Galatasaray,17
+Netherlands,Donyell Malen,FW,Roma,18
+Netherlands,Brian Brobbey,FW,Sunderland,19
+Netherlands,Teun Koopmeiners,MF,Juventus,20
+Netherlands,Frenkie de Jong,MF,Barcelona,21
+Netherlands,Denzel Dumfries,DF,Inter Milan,22
+Netherlands,Mark Flekken,GK,Bayer Leverkusen,23
+Netherlands,Crysencio Summerville,FW,West Ham United,24
+Netherlands,Jorrel Hato,DF,Chelsea,25
+Netherlands,Quinten Timber,MF,Marseille,26
+Sweden,Jacob Widell Zetterstrom,GK,Derby County,1
+Sweden,Gustaf Lagerbielke,DF,Braga,2
+Sweden,Victor Lindelof,DF,Aston Villa,3
+Sweden,Isak Hien,DF,Atalanta,4
+Sweden,Gabriel Gudmundsson,DF,Leeds United,5
+Sweden,Herman Johansson,DF,FC Dallas,6
+Sweden,Lucas Bergvall,MF,Tottenham Hotspur,7
+Sweden,Daniel Svensson,DF,Borussia Dortmund,8
+Sweden,Alexander Isak,FW,Liverpool,9
+Sweden,Benjamin Nygren,MF,Celtic,10
+Sweden,Anthony Elanga,FW,Newcastle United,11
+Sweden,Viktor Johansson,GK,Stoke City,12
+Sweden,Ken Sema,MF,Pafos,13
+Sweden,Hjalmar Ekdal,DF,Burnley,14
+Sweden,Carl Starfelt,DF,Celta Vigo,15
+Sweden,Jesper Karlstrom,MF,Udinese,16
+Sweden,Viktor Gyokeres,FW,Arsenal,17
+Sweden,Yasin Ayari,MF,Brighton and Hove Albion,18
+Sweden,Mattias Svanberg,MF,VfL Wolfsburg,19
+Sweden,Eric Smith,DF,FC St. Pauli,20
+Sweden,Alexander Bernhardsson,DF,Holstein Kiel,21
+Sweden,Besfort Zeneli,MF,Union Saint-Gilloise,22
+Sweden,Kristoffer Nordfeldt,GK,AIK,23
+Sweden,Elliot Stroud,DF,Mjallby AIF,24
+Sweden,Gustaf Nilsson,FW,Club Brugge,25
+Sweden,Taha Ali,FW,Malmo FF,26
+Tunisia,Mouhib Chamakh,GK,Club Africain,1
+Tunisia,Ali Abdi,DF,Nice,2
+Tunisia,Montassar Talbi,DF,Lorient,3
+Tunisia,Omar Rekik,DF,Maribor,4
+Tunisia,Adem Arous,DF,Kasimpasa,5
+Tunisia,Dylan Bronn,DF,Servette,6
+Tunisia,Elias Achouri,FW,Copenhagen,7
+Tunisia,Elias Saad,FW,Hannover 96,8
+Tunisia,Hazem Mastouri,FW,Dynamo Makhachkala,9
+Tunisia,Hannibal Mejbri,MF,Burnley,10
+Tunisia,Ismael Gharbi,MF,FC Augsburg,11
+Tunisia,Mortadha Ben Ouanes,DF,Kasimpasa,12
+Tunisia,Rani Khedira,MF,Union Berlin,13
+Tunisia,Khalil Ayari,MF,Paris Saint-Germain,14
+Tunisia,Hadj Mahmoud,MF,Lugano,15
+Tunisia,Aymen Dahmen,GK,CS Sfaxien,16
+Tunisia,Ellyes Skhiri,MF,Eintracht Frankfurt,17
+Tunisia,Rayan Elloumi,FW,Vancouver Whitecaps FC,18
+Tunisia,Firas Chaouat,FW,Club Africain,19
+Tunisia,Yan Valery,DF,Young Boys,20
+Tunisia,Mohamed Amine Ben Hamida,DF,Esperance de Tunis,21
+Tunisia,Sabri Ben Hessen,GK,Etoile du Sahel,22
+Tunisia,Moutaz Neffati,DF,IFK Norrkoping,23
+Tunisia,Raed Chikhaoui,DF,US Monastir,24
+Tunisia,Anis Ben Slimane,MF,Norwich City,25
+Tunisia,Sebastian Tounekti,MF,Celtic,26
+Belgium,Thibaut Courtois,GK,Real Madrid,1
+Belgium,Zeno Debast,DF,Sporting CP,2
+Belgium,Arthur Theate,DF,Eintracht Frankfurt,3
+Belgium,Brandon Mechele,DF,Club Brugge,4
+Belgium,Maxim De Cuyper,DF,Brighton and Hove Albion,5
+Belgium,Axel Witsel,MF,Girona,6
+Belgium,Kevin De Bruyne,MF,Napoli,7
+Belgium,Youri Tielemans,MF,Aston Villa,8
+Belgium,Romelu Lukaku,FW,Napoli,9
+Belgium,Leandro Trossard,FW,Arsenal,10
+Belgium,Jeremy Doku,FW,Manchester City,11
+Belgium,Senne Lammens,GK,Manchester United,12
+Belgium,Mike Penders,GK,Strasbourg,13
+Belgium,Dodi Lukebakio,FW,Benfica,14
+Belgium,Thomas Meunier,DF,Lille,15
+Belgium,Koni De Winter,DF,Milan,16
+Belgium,Charles De Ketelaere,FW,Atalanta,17
+Belgium,Joaquin Seys,DF,Club Brugge,18
+Belgium,Diego Moreira,MF,Strasbourg,19
+Belgium,Hans Vanaken,MF,Club Brugge,20
+Belgium,Timothy Castagne,DF,Fulham,21
+Belgium,Alexis Saelemaekers,MF,Milan,22
+Belgium,Nicolas Raskin,MF,Rangers,23
+Belgium,Amadou Onana,MF,Aston Villa,24
+Belgium,Nathan Ngoy,DF,Lille,25
+Belgium,Matias Fernandez-Pardo,FW,Lille,26
+Egypt,Mohamed El Shenawy,GK,Al Ahly,1
+Egypt,Yasser Ibrahim,DF,Al Ahly,2
+Egypt,Mohamed Hany,DF,Al Ahly,3
+Egypt,Hossam Abdelmaguid,DF,Zamalek,4
+Egypt,Ramy Rabia,DF,Al Ain,5
+Egypt,Mohamed Abdelmonem,DF,Nice,6
+Egypt,Trezeguet,FW,Al Ahly,7
+Egypt,Emam Ashour,MF,Al Ahly,8
+Egypt,Hamza Abdelkarim,FW,Barcelona,9
+Egypt,Mohamed Salah,FW,Liverpool,10
+Egypt,Mostafa Ziko,MF,Pyramids,11
+Egypt,Haissem Hassan,FW,Oviedo,12
+Egypt,Ahmed Fatouh,DF,Zamalek,13
+Egypt,Hamdy Fathy,MF,Al-Wakrah,14
+Egypt,Karim Hafez,DF,Pyramids,15
+Egypt,El Mahdy Soliman,GK,Zamalek,16
+Egypt,Mohanad Lasheen,MF,Pyramids,17
+Egypt,Nabil Emad,MF,Al-Najma,18
+Egypt,Marwan Attia,MF,Al Ahly,19
+Egypt,Ibrahim Adel,FW,Nordsjaelland,20
+Egypt,Mahmoud Saber,MF,ZED,21
+Egypt,Omar Marmoush,FW,Manchester City,22
+Egypt,Mostafa Shobeir,GK,Al Ahly,23
+Egypt,Tarek Alaa,DF,ZED,24
+Egypt,Zizo,FW,Al Ahly,25
+Egypt,Mohamed Alaa,GK,El Gouna,26
+Iran,Alireza Beiranvand,GK,Tractor,1
+Iran,Saleh Hardani,DF,Esteghlal,2
+Iran,Ehsan Hajsafi,DF,Sepahan,3
+Iran,Shojae Khalilzadeh,DF,Tractor,4
+Iran,Milad Mohammadi,DF,Persepolis,5
+Iran,Saeid Ezatolahi,MF,Shabab Al Ahli,6
+Iran,Alireza Jahanbakhsh,MF,Dender,7
+Iran,Mohammad Mohebi,MF,Rostov,8
+Iran,Mehdi Taremi,FW,Olympiacos,9
+Iran,Mehdi Ghayedi,FW,Al Nasr,10
+Iran,Ali Alipour,FW,Persepolis,11
+Iran,Payam Niazmand,GK,Persepolis,12
+Iran,Hossein Kanaanizadegan,DF,Persepolis,13
+Iran,Saman Ghoddos,MF,Kalba,14
+Iran,Rouzbeh Cheshmi,MF,Esteghlal,15
+Iran,Mehdi Torabi,MF,Tractor,16
+Iran,Aria Yousefi,DF,Sepahan,17
+Iran,Amirhossein Hosseinzadeh,FW,Tractor,18
+Iran,Ali Nemati,DF,Foolad,19
+Iran,Shahriyar Moghanlou,FW,Kalba,20
+Iran,Mohammad Ghorbani,MF,Al Wahda,21
+Iran,Hossein Hosseini,GK,Sepahan,22
+Iran,Ramin Rezaeian,DF,Foolad,23
+Iran,Dennis Eckert,FW,Standard Liege,24
+Iran,Danial Eiri,DF,Malavan,25
+Iran,Amirmohammad Razzaghinia,MF,Esteghlal,26
+New Zealand,Max Crocombe,GK,Millwall,1
+New Zealand,Tim Payne,DF,Wellington Phoenix,2
+New Zealand,Francis de Vries,DF,Auckland FC,3
+New Zealand,Tyler Bindon,DF,Sheffield United,4
+New Zealand,Michael Boxall,DF,Minnesota United FC,5
+New Zealand,Joe Bell,MF,Viking,6
+New Zealand,Matthew Garbett,MF,Peterborough United,7
+New Zealand,Marko Stamenic,MF,Swansea City,8
+New Zealand,Chris Wood,FW,Nottingham Forest,9
+New Zealand,Sarpreet Singh,MF,Wellington Phoenix,10
+New Zealand,Elijah Just,MF,Motherwell,11
+New Zealand,Alex Paulsen,GK,Lechia Gdansk,12
+New Zealand,Liberato Cacace,DF,Wrexham,13
+New Zealand,Alex Rufer,MF,Wellington Phoenix,14
+New Zealand,Nando Pijnaker,DF,Auckland FC,15
+New Zealand,Finn Surman,DF,Portland Timbers,16
+New Zealand,Kosta Barbarouses,FW,Western Sydney Wanderers,17
+New Zealand,Ben Waine,FW,Port Vale,18
+New Zealand,Ben Old,MF,Saint-Etienne,19
+New Zealand,Callum McCowatt,MF,Silkeborg,20
+New Zealand,Jesse Randall,FW,Auckland FC,21
+New Zealand,Michael Woud,GK,Auckland FC,22
+New Zealand,Ryan Thomas,MF,PEC Zwolle,23
+New Zealand,Callan Elliot,DF,Auckland FC,24
+New Zealand,Lachlan Bayliss,MF,Newcastle Jets,25
+New Zealand,Tommy Smith,DF,Braintree Town,26
+Cape Verde,Vozinha,GK,Chaves,1
+Cape Verde,Stopira,DF,Torreense,2
+Cape Verde,Diney,DF,Al Bataeh,3
+Cape Verde,Roberto Lopes,DF,Shamrock Rovers,4
+Cape Verde,Logan Costa,DF,Villarreal,5
+Cape Verde,Kevin Pina,MF,Krasnodar,6
+Cape Verde,Jovane Cabral,MF,Estrela Amadora,7
+Cape Verde,Joao Paulo,MF,FCSB,8
+Cape Verde,Gilson Benchimol,FW,Akron Tolyatti,9
+Cape Verde,Jamiro Monteiro,MF,PEC Zwolle,10
+Cape Verde,Garry Rodrigues,MF,Apollon Limassol,11
+Cape Verde,Marcio Rosa,GK,Montana,12
+Cape Verde,Sidny Lopes Cabral,DF,Benfica,13
+Cape Verde,Deroy Duarte,MF,Ludogorets Razgrad,14
+Cape Verde,Laros Duarte,MF,Puskas Akademia,15
+Cape Verde,Yannick Semedo,MF,Farense,16
+Cape Verde,Willy Semedo,MF,Omonia,17
+Cape Verde,Telmo Arcanjo,MF,Vitoria de Guimaraes,18
+Cape Verde,Dailon Livramento,FW,Casa Pia,19
+Cape Verde,Ryan Mendes,FW,Igdir,20
+Cape Verde,Nuno da Costa,MF,Istanbul Basaksehir,21
+Cape Verde,Steven Moreira,DF,Columbus Crew,22
+Cape Verde,CJ dos Santos,GK,San Diego FC,23
+Cape Verde,Wagner Pina,DF,Trabzonspor,24
+Cape Verde,Kelvin Pires,DF,SJK,25
+Cape Verde,Helio Varela,MF,Maccabi Tel Aviv,26
+Saudi Arabia,Nawaf Al-Aqidi,GK,Al-Nassr,1
+Saudi Arabia,Ali Majrashi,DF,Al-Ahli,2
+Saudi Arabia,Ali Lajami,DF,Al-Hilal,3
+Saudi Arabia,Abdulelah Al-Amri,DF,Al-Nassr,4
+Saudi Arabia,Hassan Al-Tambakti,DF,Al-Hilal,5
+Saudi Arabia,Nasser Al-Dawsari,MF,Al-Hilal,6
+Saudi Arabia,Musab Al-Juwayr,MF,Al-Qadsiah,7
+Saudi Arabia,Ayman Yahya,FW,Al-Nassr,8
+Saudi Arabia,Firas Al-Buraikan,FW,Al-Ahli,9
+Saudi Arabia,Salem Al-Dawsari,FW,Al-Hilal,10
+Saudi Arabia,Saleh Al-Shehri,FW,Al-Ittihad,11
+Saudi Arabia,Saud Abdulhamid,DF,Lens,12
+Saudi Arabia,Nawaf Boushal,DF,Al-Nassr,13
+Saudi Arabia,Hassan Kadesh,DF,Al-Ittihad,14
+Saudi Arabia,Abdullah Al-Khaibari,MF,Al-Nassr,15
+Saudi Arabia,Ziyad Al-Johani,MF,Al-Ahli,16
+Saudi Arabia,Khalid Al-Ghannam,FW,Al-Ettifaq,17
+Saudi Arabia,Alaa Al-Hejji,MF,Neom,18
+Saudi Arabia,Abdullah Al-Hamdan,FW,Al-Nassr,19
+Saudi Arabia,Sultan Mandash,FW,Al-Hilal,20
+Saudi Arabia,Mohammed Al-Owais,GK,Al-Ula,21
+Saudi Arabia,Ahmed Al-Kassar,GK,Al-Qadsiah,22
+Saudi Arabia,Mohamed Kanno,MF,Al-Hilal,23
+Saudi Arabia,Moteb Al-Harbi,DF,Al-Hilal,24
+Saudi Arabia,Jehad Thakri,DF,Al-Qadsiah,25
+Saudi Arabia,Mohammed Abu Al-Shamat,DF,Al-Qadsiah,26
+Spain,David Raya,GK,Arsenal,1
+Spain,Marc Pubill,DF,Atletico Madrid,2
+Spain,Alex Grimaldo,DF,Bayer Leverkusen,3
+Spain,Eric Garcia,DF,Barcelona,4
+Spain,Marcos Llorente,DF,Atletico Madrid,5
+Spain,Mikel Merino,MF,Arsenal,6
+Spain,Ferran Torres,FW,Barcelona,7
+Spain,Fabian Ruiz,MF,Paris Saint-Germain,8
+Spain,Gavi,MF,Barcelona,9
+Spain,Dani Olmo,FW,Barcelona,10
+Spain,Yeremy Pino,FW,Crystal Palace,11
+Spain,Pedro Porro,DF,Tottenham Hotspur,12
+Spain,Joan Garcia,GK,Barcelona,13
+Spain,Aymeric Laporte,DF,Athletic Bilbao,14
+Spain,Alex Baena,MF,Atletico Madrid,15
+Spain,Rodri,MF,Manchester City,16
+Spain,Nico Williams,FW,Athletic Bilbao,17
+Spain,Martin Zubimendi,MF,Arsenal,18
+Spain,Lamine Yamal,FW,Barcelona,19
+Spain,Pedri,MF,Barcelona,20
+Spain,Mikel Oyarzabal,FW,Real Sociedad,21
+Spain,Pau Cubarsi,DF,Barcelona,22
+Spain,Unai Simon,GK,Athletic Bilbao,23
+Spain,Marc Cucurella,DF,Chelsea,24
+Spain,Victor Munoz,FW,Osasuna,25
+Spain,Borja Iglesias,FW,Celta Vigo,26
+Uruguay,Sergio Rochet,GK,Internacional,1
+Uruguay,Jose Gimenez,DF,Atletico Madrid,2
+Uruguay,Sebastian Caceres,DF,America,3
+Uruguay,Ronald Araujo,DF,Barcelona,4
+Uruguay,Manuel Ugarte,MF,Manchester United,5
+Uruguay,Rodrigo Bentancur,MF,Tottenham Hotspur,6
+Uruguay,Nicolas de la Cruz,MF,Flamengo,7
+Uruguay,Federico Valverde,MF,Real Madrid,8
+Uruguay,Darwin Nunez,FW,Al-Hilal,9
+Uruguay,Giorgian de Arrascaeta,MF,Flamengo,10
+Uruguay,Facundo Pellistri,FW,Panathinaikos,11
+Uruguay,Santiago Mele,GK,Monterrey,12
+Uruguay,Guillermo Varela,DF,Flamengo,13
+Uruguay,Agustin Canobbio,MF,Fluminense,14
+Uruguay,Emiliano Martinez,MF,Palmeiras,15
+Uruguay,Mathias Olivera,DF,Napoli,16
+Uruguay,Matias Vina,DF,River Plate,17
+Uruguay,Brian Rodriguez,FW,America,18
+Uruguay,Rodrigo Aguirre,FW,UANL,19
+Uruguay,Maximiliano Araujo,MF,Sporting CP,20
+Uruguay,Federico Vinas,FW,Oviedo,21
+Uruguay,Joaquin Piquerez,MF,Palmeiras,22
+Uruguay,Fernando Muslera,GK,Estudiantes,23
+Uruguay,Santiago Bueno,DF,Wolverhampton Wanderers,24
+Uruguay,Juan Manuel Sanabria,MF,Real Salt Lake,25
+Uruguay,Rodrigo Zalazar,MF,Braga,26
+France,Brice Samba,GK,Rennes,1
+France,Malo Gusto,DF,Chelsea,2
+France,Lucas Digne,DF,Aston Villa,3
+France,Dayot Upamecano,DF,Bayern Munich,4
+France,Jules Kounde,DF,Barcelona,5
+France,Manu Kone,MF,Roma,6
+France,Ousmane Dembele,FW,Paris Saint-Germain,7
+France,Aurelien Tchouameni,MF,Real Madrid,8
+France,Marcus Thuram,FW,Inter Milan,9
+France,Kylian Mbappe,FW,Real Madrid,10
+France,Michael Olise,FW,Bayern Munich,11
+France,Bradley Barcola,FW,Paris Saint-Germain,12
+France,N'Golo Kante,MF,Fenerbahce,13
+France,Adrien Rabiot,MF,Milan,14
+France,Ibrahima Konate,DF,Liverpool,15
+France,Mike Maignan,GK,Milan,16
+France,William Saliba,DF,Arsenal,17
+France,Warren Zaire-Emery,MF,Paris Saint-Germain,18
+France,Theo Hernandez,DF,Al-Hilal,19
+France,Desire Doue,FW,Paris Saint-Germain,20
+France,Lucas Hernandez,DF,Paris Saint-Germain,21
+France,Jean-Philippe Mateta,FW,Crystal Palace,22
+France,Robin Risser,GK,Lens,23
+France,Rayan Cherki,MF,Manchester City,24
+France,Maghnes Akliouche,MF,Monaco,25
+France,Maxence Lacroix,DF,Crystal Palace,26
+Iraq,Fahad Talib,GK,Al-Talaba,1
+Iraq,Rebin Sulaka,DF,Port,2
+Iraq,Hussein Ali,DF,Pogon Szczecin,3
+Iraq,Zaid Tahseen,DF,Pakhtakor,4
+Iraq,Akam Hashim,DF,Al-Zawraa,5
+Iraq,Manaf Younis,DF,Al-Shorta,6
+Iraq,Youssef Amyn,MF,AEK Larnaca,7
+Iraq,Ibrahim Bayesh,MF,Al Dhafra,8
+Iraq,Ali Al-Hamadi,FW,Luton Town,9
+Iraq,Mohanad Ali,FW,Dibba,10
+Iraq,Ahmed Qasem,FW,Nashville SC,11
+Iraq,Jalal Hassan,GK,Al-Zawraa,12
+Iraq,Ali Yousif,FW,Al-Talaba,13
+Iraq,Zidane Iqbal,MF,Utrecht,14
+Iraq,Ahmed Yahya,DF,Al-Shorta,15
+Iraq,Amir Al-Ammari,MF,Cracovia,16
+Iraq,Ali Jasim,FW,Al-Najma,17
+Iraq,Aymen Hussein,FW,Al-Karma,18
+Iraq,Kevin Yakob,MF,AGF,19
+Iraq,Aimar Sher,MF,Sarpsborg 08,20
+Iraq,Marko Farji,FW,Venezia,21
+Iraq,Ahmed Basil,GK,Al-Shorta,22
+Iraq,Merchas Doski,DF,Viktoria Plzen,23
+Iraq,Zaid Ismail,MF,Al-Talaba,24
+Iraq,Mustafa Saadoon,DF,Al-Shorta,25
+Iraq,Frans Putros,DF,Persib,26
+Norway,Orjan Nyland,GK,Sevilla,1
+Norway,Morten Thorsby,MF,Cremonese,2
+Norway,Kristoffer Ajer,DF,Brentford,3
+Norway,Leo Ostigard,DF,Genoa,4
+Norway,David Moller Wolfe,DF,Wolverhampton Wanderers,5
+Norway,Patrick Berg,MF,Bodo/Glimt,6
+Norway,Alexander Sorloth,FW,Atletico Madrid,7
+Norway,Sander Berge,MF,Fulham,8
+Norway,Erling Haaland,FW,Manchester City,9
+Norway,Martin Odegaard,MF,Arsenal,10
+Norway,Jorgen Strand Larsen,FW,Crystal Palace,11
+Norway,Sander Tangvik,GK,Hamburger SV,12
+Norway,Egil Selvik,GK,Watford,13
+Norway,Fredrik Aursnes,MF,Benfica,14
+Norway,Fredrik Andre Bjorkan,DF,Bodo/Glimt,15
+Norway,Marcus Holmgren Pedersen,DF,Torino,16
+Norway,Torbjorn Heggem,DF,Bologna,17
+Norway,Kristian Thorstvedt,MF,Sassuolo,18
+Norway,Thelo Aasgaard,MF,Rangers,19
+Norway,Antonio Nusa,FW,RB Leipzig,20
+Norway,Andreas Schjelderup,MF,Benfica,21
+Norway,Oscar Bobb,MF,Fulham,22
+Norway,Jens Petter Hauge,MF,Bodo/Glimt,23
+Norway,Sondre Langas,DF,Derby County,24
+Norway,Henrik Falchener,DF,Viking,25
+Norway,Julian Ryerson,FW,Borussia Dortmund,26
+Senegal,Yehvann Diouf,GK,Nice,1
+Senegal,Mamadou Sarr,DF,Chelsea,2
+Senegal,Kalidou Koulibaly,DF,Al-Hilal,3
+Senegal,Abdoulaye Seck,DF,Maccabi Haifa,4
+Senegal,Idrissa Gueye,MF,Everton,5
+Senegal,Pathe Ciss,MF,Rayo Vallecano,6
+Senegal,Assane Diao,FW,Como,7
+Senegal,Lamine Camara,MF,Monaco,8
+Senegal,Bamba Dieng,FW,Lorient,9
+Senegal,Sadio Mane,FW,Al-Nassr,10
+Senegal,Nicolas Jackson,FW,Bayern Munich,11
+Senegal,Cherif Ndiaye,FW,Samsunspor,12
+Senegal,Iliman Ndiaye,FW,Everton,13
+Senegal,Ismail Jakobs,DF,Galatasaray,14
+Senegal,Krepin Diatta,DF,Monaco,15
+Senegal,Edouard Mendy,GK,Al-Ahli,16
+Senegal,Pape Matar Sarr,MF,Tottenham Hotspur,17
+Senegal,Ismaila Sarr,FW,Crystal Palace,18
+Senegal,Moussa Niakhate,DF,Lyon,19
+Senegal,Ibrahim Mbaye,FW,Paris Saint-Germain,20
+Senegal,Habib Diarra,MF,Sunderland,21
+Senegal,Bara Sapoko Ndiaye,MF,Bayern Munich,22
+Senegal,Mory Diaw,GK,Le Havre,23
+Senegal,Antoine Mendy,DF,Nice,24
+Senegal,El Hadji Malick Diouf,DF,West Ham United,25
+Senegal,Pape Gueye,MF,Villarreal,26
+Algeria,Melvin Mastil,GK,Stade Nyonnais,1
+Algeria,Aissa Mandi,DF,Lille,2
+Algeria,Achref Abada,DF,USM Alger,3
+Algeria,Mohamed Amine Tougai,DF,Esperance de Tunis,4
+Algeria,Zineddine Belaid,DF,JS Kabylie,5
+Algeria,Ramiz Zerrouki,MF,Twente,6
+Algeria,Riyad Mahrez,FW,Al-Ahli,7
+Algeria,Houssem Aouar,MF,Al-Ittihad,8
+Algeria,Amine Gouiri,FW,Marseille,9
+Algeria,Fares Chaibi,MF,Eintracht Frankfurt,10
+Algeria,Anis Hadj Moussa,FW,Feyenoord,11
+Algeria,Nadhir Benbouali,FW,Gyori ETO,12
+Algeria,Jaouen Hadjam,DF,Young Boys,13
+Algeria,Hicham Boudaoui,MF,Nice,14
+Algeria,Rayan Ait-Nouri,DF,Manchester City,15
+Algeria,Oussama Benbot,GK,USM Alger,16
+Algeria,Rafik Belghali,DF,Hellas Verona,17
+Algeria,Mohamed Amoura,FW,VfL Wolfsburg,18
+Algeria,Nabil Bentaleb,MF,Lille,19
+Algeria,Adil Boulbina,FW,Al-Duhail,20
+Algeria,Ramy Bensebaini,DF,Borussia Dortmund,21
+Algeria,Ibrahim Maza,MF,Bayer Leverkusen,22
+Algeria,Luca Zidane,GK,Granada,23
+Algeria,Yacine Titraoui,MF,Charleroi,24
+Algeria,Fares Ghedjemis,FW,Frosinone,25
+Algeria,Samir Chergui,DF,Paris FC,26
+Argentina,Juan Musso,GK,Atletico Madrid,1
+Argentina,Leonardo Balerdi,DF,Marseille,2
+Argentina,Nicolas Tagliafico,DF,Lyon,3
+Argentina,Gonzalo Montiel,DF,River Plate,4
+Argentina,Leandro Paredes,MF,Boca Juniors,5
+Argentina,Lisandro Martinez,DF,Manchester United,6
+Argentina,Rodrigo De Paul,MF,Inter Miami CF,7
+Argentina,Valentin Barco,MF,Strasbourg,8
+Argentina,Julian Alvarez,FW,Atletico Madrid,9
+Argentina,Lionel Messi,FW,Inter Miami CF,10
+Argentina,Giovani Lo Celso,MF,Real Betis,11
+Argentina,Geronimo Rulli,GK,Marseille,12
+Argentina,Cristian Romero,DF,Tottenham Hotspur,13
+Argentina,Exequiel Palacios,MF,Bayer Leverkusen,14
+Argentina,Nicolas Gonzalez,MF,Atletico Madrid,15
+Argentina,Thiago Almada,FW,Atletico Madrid,16
+Argentina,Giuliano Simeone,FW,Atletico Madrid,17
+Argentina,Nico Paz,FW,Como,18
+Argentina,Nicolas Otamendi,DF,Benfica,19
+Argentina,Alexis Mac Allister,MF,Liverpool,20
+Argentina,Jose Manuel Lopez,FW,Palmeiras,21
+Argentina,Lautaro Martinez,FW,Inter Milan,22
+Argentina,Emiliano Martinez,GK,Aston Villa,23
+Argentina,Enzo Fernandez,MF,Chelsea,24
+Argentina,Facundo Medina,DF,Marseille,25
+Argentina,Nahuel Molina,DF,Atletico Madrid,26
+Austria,Alexander Schlager,GK,Red Bull Salzburg,1
+Austria,David Affengruber,DF,Elche,2
+Austria,Kevin Danso,DF,Tottenham Hotspur,3
+Austria,Xaver Schlager,MF,RB Leipzig,4
+Austria,Stefan Posch,DF,Mainz 05,5
+Austria,Nicolas Seiwald,MF,RB Leipzig,6
+Austria,Marko Arnautovic,FW,Red Star Belgrade,7
+Austria,David Alaba,DF,Real Madrid,8
+Austria,Marcel Sabitzer,MF,Borussia Dortmund,9
+Austria,Florian Grillitsch,MF,Braga,10
+Austria,Michael Gregoritsch,FW,FC Augsburg,11
+Austria,Florian Wiegele,GK,Viktoria Plzen,12
+Austria,Patrick Pentz,GK,Brondby,13
+Austria,Sasa Kalajdzic,FW,LASK,14
+Austria,Philipp Lienhart,DF,SC Freiburg,15
+Austria,Phillipp Mwene,DF,Mainz 05,16
+Austria,Carney Chukwuemeka,MF,Borussia Dortmund,17
+Austria,Romano Schmid,MF,Werder Bremen,18
+Austria,Konrad Laimer,MF,Bayern Munich,20
+Austria,Patrick Wimmer,FW,VfL Wolfsburg,21
+Austria,Alexander Prass,MF,TSG Hoffenheim,22
+Austria,Marco Friedl,DF,Werder Bremen,23
+Austria,Paul Wanner,MF,PSV Eindhoven,24
+Austria,Michael Svoboda,DF,Venezia,25
+Austria,Alessandro Schopf,MF,Wolfsberger AC,26
+Jordan,Yazeed Abulaila,GK,Al-Hussein,1
+Jordan,Mohammad Abu Hashish,DF,Al-Karma,2
+Jordan,Abdallah Nasib,DF,Al-Zawraa,3
+Jordan,Husam Abu Dahab,DF,Al-Faisaly,4
+Jordan,Yazan Al-Arab,DF,FC Seoul,5
+Jordan,Amer Jamous,MF,Al-Zawraa,6
+Jordan,Mohammad Abu Zrayq,FW,Raja Casablanca,7
+Jordan,Noor Al-Rawabdeh,MF,Selangor,8
+Jordan,Ali Olwan,FW,Al-Sailiya,9
+Jordan,Musa Al-Taamari,FW,Rennes,10
+Jordan,Odeh Al-Fakhouri,FW,Pyramids,11
+Jordan,Nour Bani Attiah,GK,Al-Faisaly,12
+Jordan,Mahmoud Al-Mardi,FW,Al-Hussein,13
+Jordan,Rajaei Ayed,MF,Al-Hussein,14
+Jordan,Ibrahim Sadeh,MF,Al-Karma,15
+Jordan,Mo Abualnadi,DF,Selangor,16
+Jordan,Salim Obaid,DF,Al-Hussein,17
+Jordan,Saed Al-Rosan,DF,Al-Hussein,19
+Jordan,Mohannad Abu Taha,MF,Al-Quwa Al-Jawiya,20
+Jordan,Nizar Al-Rashdan,MF,Qatar SC,21
+Jordan,Abdallah Al-Fakhouri,GK,Al-Wehdat,22
+Jordan,Ihsan Haddad,DF,Al-Hussein,23
+Jordan,Ali Azaizeh,FW,Al-Shabab,24
+Jordan,Mohammad Al-Dawoud,MF,Al-Wehdat,25
+Jordan,Anas Badawi,DF,Al-Faisaly,26
+Colombia,David Ospina,GK,Atletico Nacional,1
+Colombia,Daniel Munoz,DF,Crystal Palace,2
+Colombia,Jhon Lucumi,DF,Bologna,3
+Colombia,Santiago Arias,DF,Independiente,4
+Colombia,Kevin Castano,MF,River Plate,5
+Colombia,Richard Rios,MF,Benfica,6
+Colombia,Luis Diaz,FW,Bayern Munich,7
+Colombia,Jorge Carrascal,MF,Flamengo,8
+Colombia,Jhon Cordoba,FW,Krasnodar,9
+Colombia,James Rodriguez,MF,Minnesota United FC,10
+Colombia,Jhon Arias,MF,Palmeiras,11
+Colombia,Camilo Vargas,GK,Atlas,12
+Colombia,Yerry Mina,DF,Cagliari,13
+Colombia,Gustavo Puerta,DF,Racing Santander,14
+Colombia,Juan Portilla,MF,Athletico Paranaense,15
+Colombia,Jefferson Lerma,MF,Crystal Palace,16
+Colombia,Johan Mojica,DF,Mallorca,17
+Colombia,Willer Ditta,DF,Cruz Azul,18
+Colombia,Cucho Hernandez,FW,Real Betis,19
+Colombia,Juan Fernando Quintero,MF,River Plate,20
+Colombia,Jaminton Campaz,FW,Rosario Central,21
+Colombia,Deiver Machado,DF,Nantes,22
+Colombia,Davinson Sanchez,DF,Galatasaray,23
+Colombia,Alvaro Montero,GK,Velez Sarsfield,24
+Colombia,Luis Suarez,FW,Sporting CP,25
+Colombia,Andres Gomez,FW,Vasco da Gama,26
+DR Congo,Lionel Mpasi,GK,Le Havre,1
+DR Congo,Aaron Wan-Bissaka,DF,West Ham United,2
+DR Congo,Steve Kapuadi,DF,Widzew Lodz,3
+DR Congo,Axel Tuanzebe,DF,Burnley,4
+DR Congo,Dylan Batubinsika,DF,AEL,5
+DR Congo,Ngalayel Mukau,MF,Lille,6
+DR Congo,Nathanael Mbuku,MF,Montpellier,7
+DR Congo,Samuel Moutoussamy,MF,Atromitos,8
+DR Congo,Brian Cipenga,FW,Castellon,9
+DR Congo,Theo Bongonda,MF,Spartak Moscow,10
+DR Congo,Gael Kakuta,FW,AEL,11
+DR Congo,Joris Kayembe,DF,Genk,12
+DR Congo,Meschak Elia,FW,Alanyaspor,13
+DR Congo,Noah Sadiki,MF,Sunderland,14
+DR Congo,Aaron Tshibola,MF,Kilmarnock,15
+DR Congo,Timothy Fayulu,GK,Noah,16
+DR Congo,Cedric Bakambu,FW,Real Betis,17
+DR Congo,Charles Pickel,MF,Espanyol,18
+DR Congo,Fiston Mayele,FW,Pyramids,19
+DR Congo,Yoane Wissa,FW,Newcastle United,20
+DR Congo,Matthieu Epolo,GK,Standard Liege,21
+DR Congo,Chancel Mbemba,DF,Lille,22
+DR Congo,Simon Banza,FW,Al Jazira,23
+DR Congo,Gedeon Kalulu,DF,Aris Limassol,24
+DR Congo,Edo Kayembe,MF,Watford,25
+DR Congo,Arthur Masuaku,DF,Lens,26
+Portugal,Diogo Costa,GK,Porto,1
+Portugal,Nelson Semedo,DF,Fenerbahce,2
+Portugal,Ruben Dias,DF,Manchester City,3
+Portugal,Tomas Araujo,DF,Benfica,4
+Portugal,Diogo Dalot,DF,Manchester United,5
+Portugal,Matheus Nunes,MF,Manchester City,6
+Portugal,Cristiano Ronaldo,FW,Al-Nassr,7
+Portugal,Bruno Fernandes,MF,Manchester United,8
+Portugal,Goncalo Ramos,FW,Paris Saint-Germain,9
+Portugal,Bernardo Silva,MF,Manchester City,10
+Portugal,Joao Felix,FW,Al-Nassr,11
+Portugal,Jose Sa,GK,Wolverhampton Wanderers,12
+Portugal,Renato Veiga,DF,Villarreal,13
+Portugal,Goncalo Inacio,DF,Sporting CP,14
+Portugal,Joao Neves,MF,Paris Saint-Germain,15
+Portugal,Francisco Trincao,FW,Sporting CP,16
+Portugal,Rafael Leao,FW,Milan,17
+Portugal,Pedro Neto,FW,Chelsea,18
+Portugal,Goncalo Guedes,FW,Real Sociedad,19
+Portugal,Joao Cancelo,DF,Barcelona,20
+Portugal,Ruben Neves,MF,Al-Hilal,21
+Portugal,Rui Silva,GK,Sporting CP,22
+Portugal,Vitinha,MF,Paris Saint-Germain,23
+Portugal,Samu Costa,DF,Mallorca,24
+Portugal,Nuno Mendes,DF,Paris Saint-Germain,25
+Portugal,Francisco Conceicao,FW,Juventus,26
+Uzbekistan,Utkir Yusupov,GK,Navbahor Namangan,1
+Uzbekistan,Abdukodir Khusanov,DF,Manchester City,2
+Uzbekistan,Khojiakbar Alijonov,DF,Pakhtakor,3
+Uzbekistan,Farrukh Sayfiev,DF,Neftchi Fergana,4
+Uzbekistan,Rustam Ashurmatov,DF,Esteghlal,5
+Uzbekistan,Akmal Mozgovoy,MF,Pakhtakor,6
+Uzbekistan,Otabek Shukurov,MF,Baniyas,7
+Uzbekistan,Jamshid Iskanderov,MF,Neftchi Fergana,8
+Uzbekistan,Odiljon Hamrobekov,MF,Tractor,9
+Uzbekistan,Jaloliddin Masharipov,MF,Esteghlal,10
+Uzbekistan,Oston Urunov,MF,Persepolis,11
+Uzbekistan,Abduvohid Nematov,GK,Nasaf,12
+Uzbekistan,Sherzod Nasrullaev,DF,Nasaf,13
+Uzbekistan,Eldor Shomurodov,FW,Istanbul Basaksehir,14
+Uzbekistan,Umar Eshmurodov,DF,Nasaf,15
+Uzbekistan,Botirali Ergashev,GK,Neftchi Fergana,16
+Uzbekistan,Dostonbek Khamdamov,MF,Pakhtakor,17
+Uzbekistan,Abdulla Abdullaev,DF,Dibba,18
+Uzbekistan,Azizjon Ganiev,MF,Al Bataeh,19
+Uzbekistan,Azizbek Amonov,FW,Dinamo Samarqand,20
+Uzbekistan,Igor Sergeev,FW,Persepolis,21
+Uzbekistan,Abbosbek Fayzullaev,MF,Istanbul Basaksehir,22
+Uzbekistan,Sherzod Esanov,MF,Bukhara,23
+Uzbekistan,Bekhruz Karimov,DF,Surkhon Termiz,24
+Uzbekistan,Avazbek Ulmasaliev,DF,AGMK,25
+Uzbekistan,Jakhongir Urozov,DF,Dinamo Samarqand,26
+Croatia,Dominik Livakovic,GK,Dinamo Zagreb,1
+Croatia,Josip Stanisic,DF,Bayern Munich,2
+Croatia,Marin Pongracic,DF,Fiorentina,3
+Croatia,Josko Gvardiol,DF,Manchester City,4
+Croatia,Duje Caleta-Car,DF,Real Sociedad,5
+Croatia,Josip Sutalo,DF,Ajax,6
+Croatia,Nikola Moro,MF,Bologna,7
+Croatia,Mateo Kovacic,MF,Manchester City,8
+Croatia,Andrej Kramaric,FW,TSG Hoffenheim,9
+Croatia,Luka Modric,MF,Milan,10
+Croatia,Ante Budimir,FW,Osasuna,11
+Croatia,Ivor Pandur,GK,Hull City,12
+Croatia,Nikola Vlasic,MF,Torino,13
+Croatia,Ivan Perisic,FW,PSV Eindhoven,14
+Croatia,Mario Pasalic,MF,Atalanta,15
+Croatia,Martin Baturina,MF,Como,16
+Croatia,Petar Sucic,MF,Inter Milan,17
+Croatia,Kristijan Jakic,DF,FC Augsburg,18
+Croatia,Toni Fruk,MF,Rijeka,19
+Croatia,Igor Matanovic,FW,SC Freiburg,20
+Croatia,Luka Sucic,MF,Real Sociedad,21
+Croatia,Luka Vuskovic,DF,Hamburger SV,22
+Croatia,Dominik Kotarski,GK,Copenhagen,23
+Croatia,Marco Pasalic,FW,Orlando City SC,24
+Croatia,Martin Erlic,DF,Midtjylland,25
+Croatia,Petar Musa,FW,FC Dallas,26
+England,Jordan Pickford,GK,Everton,1
+England,Ezri Konsa,DF,Aston Villa,2
+England,Nico O'Reilly,DF,Manchester City,3
+England,Declan Rice,MF,Arsenal,4
+England,John Stones,DF,Manchester City,5
+England,Marc Guehi,DF,Manchester City,6
+England,Bukayo Saka,FW,Arsenal,7
+England,Elliot Anderson,MF,Nottingham Forest,8
+England,Harry Kane,FW,Bayern Munich,9
+England,Jude Bellingham,MF,Real Madrid,10
+England,Marcus Rashford,FW,Barcelona,11
+England,Tino Livramento,DF,Newcastle United,12
+England,Dean Henderson,GK,Crystal Palace,13
+England,Jordan Henderson,MF,Brentford,14
+England,Dan Burn,DF,Newcastle United,15
+England,Kobbie Mainoo,MF,Manchester United,16
+England,Morgan Rogers,MF,Aston Villa,17
+England,Anthony Gordon,FW,Newcastle United,18
+England,Ollie Watkins,FW,Aston Villa,19
+England,Noni Madueke,FW,Arsenal,20
+England,Eberechi Eze,MF,Arsenal,21
+England,Ivan Toney,FW,Al-Ahli,22
+England,James Trafford,GK,Manchester City,23
+England,Reece James,DF,Chelsea,24
+England,Djed Spence,DF,Tottenham Hotspur,25
+England,Jarell Quansah,DF,Bayer Leverkusen,26
+Ghana,Lawrence Ati-Zigi,GK,St. Gallen,1
+Ghana,Alidu Seidu,DF,Rennes,2
+Ghana,Caleb Yirenkyi,MF,Nordsjaelland,3
+Ghana,Jonas Adjetey,DF,VfL Wolfsburg,4
+Ghana,Thomas Partey,MF,Villarreal,5
+Ghana,Abdul Mumin,DF,Rayo Vallecano,6
+Ghana,Abdul Fatawu,FW,Leicester City,7
+Ghana,Kwasi Sibo,MF,Oviedo,8
+Ghana,Jordan Ayew,FW,Leicester City,9
+Ghana,Brandon Thomas-Asante,FW,Coventry City,10
+Ghana,Antoine Semenyo,MF,Manchester City,11
+Ghana,Joseph Anang,GK,St Patrick's Athletic,12
+Ghana,Christopher Bonsu Baah,FW,Al-Qadsiah,13
+Ghana,Gideon Mensah,DF,Auxerre,14
+Ghana,Elisha Owusu,MF,Auxerre,15
+Ghana,Benjamin Asare,GK,Hearts of Oak,16
+Ghana,Abdul Rahman Baba,DF,PAOK,17
+Ghana,Jerome Opoku,DF,Istanbul Basaksehir,18
+Ghana,Inaki Williams,FW,Athletic Bilbao,19
+Ghana,Augustine Boakye,MF,Saint-Etienne,20
+Ghana,Kojo Peprah Oppong,DF,Nice,21
+Ghana,Kamaldeen Sulemana,FW,Atalanta,22
+Ghana,Derrick Luckassen,DF,Pafos,23
+Ghana,Ernest Nuamah,FW,Lyon,24
+Ghana,Prince Kwabena Adu,FW,Viktoria Plzen,25
+Ghana,Marvin Senaya,DF,Auxerre,26
+Panama,Luis Mejia,GK,Nacional,1
+Panama,Cesar Blackman,DF,Slovan Bratislava,2
+Panama,Jose Cordoba,DF,Norwich City,3
+Panama,Fidel Escobar,DF,Saprissa,4
+Panama,Edgardo Farina,DF,Pari Nizhny Novgorod,5
+Panama,Cristian Martinez,MF,Ironi Kiryat Shmona,6
+Panama,Jose Luis Rodriguez,MF,Juarez,7
+Panama,Adalberto Carrasquilla,MF,UNAM,8
+Panama,Tomas Rodriguez,FW,Saprissa,9
+Panama,Ismael Diaz,MF,Leon,10
+Panama,Yoel Barcenas,MF,Mazatlan,11
+Panama,Cesar Samudio,GK,Marathon,12
+Panama,Jiovany Ramos,DF,Puerto Cabello,13
+Panama,Carlos Harvey,DF,Minnesota United FC,14
+Panama,Eric Davis,DF,Plaza Amador,15
+Panama,Andres Andrade,DF,LASK,16
+Panama,Jose Fajardo,FW,Universidad Catolica,17
+Panama,Cecilio Waterman,FW,Universidad de Concepcion,18
+Panama,Alberto Quintero,MF,Plaza Amador,19
+Panama,Anibal Godoy,MF,San Diego FC,20
+Panama,Cesar Yanis,MF,Cobresal,21
+Panama,Orlando Mosquera,GK,Al-Fayha,22
+Panama,Michael Amir Murillo,DF,Besiktas,23
+Panama,Azarias Londono,FW,Universidad Catolica,24
+Panama,Roderick Miller,DF,Turan Tovuz,25
+Panama,Jorge Gutierrez,DF,Deportivo La Guaira,26

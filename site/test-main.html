@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<script type="module">
+import { getLang, setLang, onLangChange, t } from '/js/i18n.js';
+
+let callbackFired = false;
+onLangChange((lang) => {
+    callbackFired = true;
+    document.title = `CALLBACK FIRED: lang=${lang} home=${t('nav.home')}`;
+});
+
+// simulate click
+setTimeout(() => {
+    const before = getLang();
+    setLang(before === 'en' ? 'zh' : 'en');
+    if (!callbackFired) {
+        document.title = 'CALLBACK NOT FIRED';
+    }
+}, 100);
+</script>
+</head><body></body></html>

@@ -1,0 +1,10172 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "label": "Algeria",
+      "group": "team",
+      "confederation": "CAF",
+      "title": "Algeria (Group J, CAF)",
+      "color": "#CC0000",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 2,
+      "label": "Argentina",
+      "group": "team",
+      "confederation": "CONMEBOL",
+      "title": "Argentina (Group J, CONMEBOL)",
+      "color": "#00AA55",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 3,
+      "label": "Australia",
+      "group": "team",
+      "confederation": "AFC",
+      "title": "Australia (Group D, AFC)",
+      "color": "#FF6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 4,
+      "label": "Austria",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Austria (Group J, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 5,
+      "label": "Belgium",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Belgium (Group G, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 6,
+      "label": "Bosnia and Herzegovina",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Bosnia and Herzegovina (Group B, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 7,
+      "label": "Brazil",
+      "group": "team",
+      "confederation": "CONMEBOL",
+      "title": "Brazil (Group C, CONMEBOL)",
+      "color": "#00AA55",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 8,
+      "label": "Canada",
+      "group": "team",
+      "confederation": "CONCACAF",
+      "title": "Canada (Group B, CONCACAF)",
+      "color": "#CC6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 9,
+      "label": "Cape Verde",
+      "group": "team",
+      "confederation": "CAF",
+      "title": "Cape Verde (Group H, CAF)",
+      "color": "#CC0000",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 10,
+      "label": "Colombia",
+      "group": "team",
+      "confederation": "CONMEBOL",
+      "title": "Colombia (Group K, CONMEBOL)",
+      "color": "#00AA55",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 11,
+      "label": "Croatia",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Croatia (Group L, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 12,
+      "label": "Curacao",
+      "group": "team",
+      "confederation": "CONCACAF",
+      "title": "Curacao (Group E, CONCACAF)",
+      "color": "#CC6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 13,
+      "label": "Czech Republic",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Czech Republic (Group A, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 14,
+      "label": "DR Congo",
+      "group": "team",
+      "confederation": "CAF",
+      "title": "DR Congo (Group K, CAF)",
+      "color": "#CC0000",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 15,
+      "label": "Ecuador",
+      "group": "team",
+      "confederation": "CONMEBOL",
+      "title": "Ecuador (Group E, CONMEBOL)",
+      "color": "#00AA55",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 16,
+      "label": "Egypt",
+      "group": "team",
+      "confederation": "CAF",
+      "title": "Egypt (Group G, CAF)",
+      "color": "#CC0000",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 17,
+      "label": "England",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "England (Group L, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 18,
+      "label": "France",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "France (Group I, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 19,
+      "label": "Germany",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Germany (Group E, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 20,
+      "label": "Ghana",
+      "group": "team",
+      "confederation": "CAF",
+      "title": "Ghana (Group L, CAF)",
+      "color": "#CC0000",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 21,
+      "label": "Haiti",
+      "group": "team",
+      "confederation": "CONCACAF",
+      "title": "Haiti (Group C, CONCACAF)",
+      "color": "#CC6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 22,
+      "label": "Iran",
+      "group": "team",
+      "confederation": "AFC",
+      "title": "Iran (Group G, AFC)",
+      "color": "#FF6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 23,
+      "label": "Iraq",
+      "group": "team",
+      "confederation": "AFC",
+      "title": "Iraq (Group I, AFC)",
+      "color": "#FF6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 24,
+      "label": "Ivory Coast",
+      "group": "team",
+      "confederation": "CAF",
+      "title": "Ivory Coast (Group E, CAF)",
+      "color": "#CC0000",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 25,
+      "label": "Japan",
+      "group": "team",
+      "confederation": "AFC",
+      "title": "Japan (Group F, AFC)",
+      "color": "#FF6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 26,
+      "label": "Jordan",
+      "group": "team",
+      "confederation": "AFC",
+      "title": "Jordan (Group J, AFC)",
+      "color": "#FF6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 27,
+      "label": "Mexico",
+      "group": "team",
+      "confederation": "CONCACAF",
+      "title": "Mexico (Group A, CONCACAF)",
+      "color": "#CC6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 28,
+      "label": "Morocco",
+      "group": "team",
+      "confederation": "CAF",
+      "title": "Morocco (Group C, CAF)",
+      "color": "#CC0000",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 29,
+      "label": "Netherlands",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Netherlands (Group F, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 30,
+      "label": "New Zealand",
+      "group": "team",
+      "confederation": "OFC",
+      "title": "New Zealand (Group G, OFC)",
+      "color": "#0099CC",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 31,
+      "label": "Norway",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Norway (Group I, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 32,
+      "label": "Panama",
+      "group": "team",
+      "confederation": "CONCACAF",
+      "title": "Panama (Group L, CONCACAF)",
+      "color": "#CC6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 33,
+      "label": "Paraguay",
+      "group": "team",
+      "confederation": "CONMEBOL",
+      "title": "Paraguay (Group D, CONMEBOL)",
+      "color": "#00AA55",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 34,
+      "label": "Portugal",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Portugal (Group K, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 35,
+      "label": "Qatar",
+      "group": "team",
+      "confederation": "AFC",
+      "title": "Qatar (Group B, AFC)",
+      "color": "#FF6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 36,
+      "label": "Saudi Arabia",
+      "group": "team",
+      "confederation": "AFC",
+      "title": "Saudi Arabia (Group H, AFC)",
+      "color": "#FF6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 37,
+      "label": "Scotland",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Scotland (Group C, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 38,
+      "label": "Senegal",
+      "group": "team",
+      "confederation": "CAF",
+      "title": "Senegal (Group I, CAF)",
+      "color": "#CC0000",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 39,
+      "label": "South Africa",
+      "group": "team",
+      "confederation": "CAF",
+      "title": "South Africa (Group A, CAF)",
+      "color": "#CC0000",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 40,
+      "label": "South Korea",
+      "group": "team",
+      "confederation": "AFC",
+      "title": "South Korea (Group A, AFC)",
+      "color": "#FF6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 41,
+      "label": "Spain",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Spain (Group H, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 42,
+      "label": "Sweden",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Sweden (Group F, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 43,
+      "label": "Switzerland",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Switzerland (Group B, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 44,
+      "label": "Tunisia",
+      "group": "team",
+      "confederation": "CAF",
+      "title": "Tunisia (Group F, CAF)",
+      "color": "#CC0000",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 45,
+      "label": "Turkey",
+      "group": "team",
+      "confederation": "UEFA",
+      "title": "Turkey (Group D, UEFA)",
+      "color": "#003399",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 46,
+      "label": "United States",
+      "group": "team",
+      "confederation": "CONCACAF",
+      "title": "United States (Group D, CONCACAF)",
+      "color": "#CC6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 47,
+      "label": "Uruguay",
+      "group": "team",
+      "confederation": "CONMEBOL",
+      "title": "Uruguay (Group H, CONMEBOL)",
+      "color": "#00AA55",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 48,
+      "label": "Uzbekistan",
+      "group": "team",
+      "confederation": "AFC",
+      "title": "Uzbekistan (Group K, AFC)",
+      "color": "#FF6600",
+      "shape": "dot",
+      "size": 20,
+      "font": {
+        "size": 12
+      }
+    },
+    {
+      "id": 49,
+      "label": "Manchester City",
+      "group": "club",
+      "teamCount": 12,
+      "title": "Manchester City: 19 WC players from 12 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 32,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 50,
+      "label": "Arsenal",
+      "group": "club",
+      "teamCount": 10,
+      "title": "Arsenal: 16 WC players from 10 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 28,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 51,
+      "label": "Bayern Munich",
+      "group": "club",
+      "teamCount": 10,
+      "title": "Bayern Munich: 17 WC players from 10 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 28,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 52,
+      "label": "Crystal Palace",
+      "group": "club",
+      "teamCount": 10,
+      "title": "Crystal Palace: 12 WC players from 10 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 28,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 53,
+      "label": "Manchester United",
+      "group": "club",
+      "teamCount": 10,
+      "title": "Manchester United: 12 WC players from 10 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 28,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 54,
+      "label": "Liverpool",
+      "group": "club",
+      "teamCount": 9,
+      "title": "Liverpool: 11 WC players from 9 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 26,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 55,
+      "label": "Paris Saint-Germain",
+      "group": "club",
+      "teamCount": 9,
+      "title": "Paris Saint-Germain: 16 WC players from 9 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 26,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 56,
+      "label": "Real Madrid",
+      "group": "club",
+      "teamCount": 9,
+      "title": "Real Madrid: 10 WC players from 9 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 26,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 57,
+      "label": "Barcelona",
+      "group": "club",
+      "teamCount": 8,
+      "title": "Barcelona: 15 WC players from 8 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 24,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 58,
+      "label": "Chelsea",
+      "group": "club",
+      "teamCount": 8,
+      "title": "Chelsea: 8 WC players from 8 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 24,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 59,
+      "label": "Eintracht Frankfurt",
+      "group": "club",
+      "teamCount": 8,
+      "title": "Eintracht Frankfurt: 8 WC players from 8 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 24,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 60,
+      "label": "PSV Eindhoven",
+      "group": "club",
+      "teamCount": 8,
+      "title": "PSV Eindhoven: 10 WC players from 8 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 24,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 61,
+      "label": "Sunderland",
+      "group": "club",
+      "teamCount": 8,
+      "title": "Sunderland: 9 WC players from 8 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 24,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 62,
+      "label": "Tottenham Hotspur",
+      "group": "club",
+      "teamCount": 8,
+      "title": "Tottenham Hotspur: 8 WC players from 8 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 24,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 63,
+      "label": "Al-Ahli",
+      "group": "club",
+      "teamCount": 7,
+      "title": "Al-Ahli: 9 WC players from 7 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 22,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 64,
+      "label": "Atalanta",
+      "group": "club",
+      "teamCount": 7,
+      "title": "Atalanta: 7 WC players from 7 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 22,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 65,
+      "label": "Bayer Leverkusen",
+      "group": "club",
+      "teamCount": 7,
+      "title": "Bayer Leverkusen: 7 WC players from 7 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 22,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 66,
+      "label": "Benfica",
+      "group": "club",
+      "teamCount": 7,
+      "title": "Benfica: 8 WC players from 7 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 22,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 67,
+      "label": "Borussia Dortmund",
+      "group": "club",
+      "teamCount": 7,
+      "title": "Borussia Dortmund: 11 WC players from 7 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 22,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 68,
+      "label": "Celtic",
+      "group": "club",
+      "teamCount": 7,
+      "title": "Celtic: 8 WC players from 7 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 22,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 69,
+      "label": "Inter Milan",
+      "group": "club",
+      "teamCount": 7,
+      "title": "Inter Milan: 7 WC players from 7 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 22,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 70,
+      "label": "Milan",
+      "group": "club",
+      "teamCount": 7,
+      "title": "Milan: 9 WC players from 7 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 22,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 71,
+      "label": "Nice",
+      "group": "club",
+      "teamCount": 7,
+      "title": "Nice: 8 WC players from 7 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 22,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 72,
+      "label": "Villarreal",
+      "group": "club",
+      "teamCount": 7,
+      "title": "Villarreal: 8 WC players from 7 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 22,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 73,
+      "label": "Al-Hilal",
+      "group": "club",
+      "teamCount": 6,
+      "title": "Al-Hilal: 12 WC players from 6 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 20,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 74,
+      "label": "Aston Villa",
+      "group": "club",
+      "teamCount": 6,
+      "title": "Aston Villa: 9 WC players from 6 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 20,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 75,
+      "label": "Brighton and Hove Albion",
+      "group": "club",
+      "teamCount": 6,
+      "title": "Brighton and Hove Albion: 8 WC players from 6 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 20,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 76,
+      "label": "Galatasaray",
+      "group": "club",
+      "teamCount": 6,
+      "title": "Galatasaray: 11 WC players from 6 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 20,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 77,
+      "label": "Juventus",
+      "group": "club",
+      "teamCount": 6,
+      "title": "Juventus: 6 WC players from 6 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 20,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 78,
+      "label": "Real Betis",
+      "group": "club",
+      "teamCount": 6,
+      "title": "Real Betis: 7 WC players from 6 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 20,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 79,
+      "label": "Roma",
+      "group": "club",
+      "teamCount": 6,
+      "title": "Roma: 6 WC players from 6 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 20,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 80,
+      "label": "TSG Hoffenheim",
+      "group": "club",
+      "teamCount": 6,
+      "title": "TSG Hoffenheim: 8 WC players from 6 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 20,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 81,
+      "label": "Wolverhampton Wanderers",
+      "group": "club",
+      "teamCount": 6,
+      "title": "Wolverhampton Wanderers: 6 WC players from 6 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 20,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 82,
+      "label": "Atletico Madrid",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Atletico Madrid: 12 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 83,
+      "label": "Bologna",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Bologna: 5 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 84,
+      "label": "Burnley",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Burnley: 5 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 85,
+      "label": "Fenerbahce",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Fenerbahce: 10 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 86,
+      "label": "Fulham",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Fulham: 6 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 87,
+      "label": "Lyon",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Lyon: 5 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 88,
+      "label": "Mainz 05",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Mainz 05: 6 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 89,
+      "label": "Marseille",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Marseille: 7 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 90,
+      "label": "Monaco",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Monaco: 6 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 91,
+      "label": "Newcastle United",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Newcastle United: 8 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 92,
+      "label": "Norwich City",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Norwich City: 5 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 93,
+      "label": "Nottingham Forest",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Nottingham Forest: 5 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 94,
+      "label": "Sporting CP",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Sporting CP: 7 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 95,
+      "label": "Strasbourg",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Strasbourg: 7 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 96,
+      "label": "VfB Stuttgart",
+      "group": "club",
+      "teamCount": 5,
+      "title": "VfB Stuttgart: 8 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 97,
+      "label": "VfL Wolfsburg",
+      "group": "club",
+      "teamCount": 5,
+      "title": "VfL Wolfsburg: 5 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 98,
+      "label": "Viktoria Plzen",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Viktoria Plzen: 7 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 99,
+      "label": "Young Boys",
+      "group": "club",
+      "teamCount": 5,
+      "title": "Young Boys: 6 WC players from 5 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 18,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 100,
+      "label": "Besiktas",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Besiktas: 4 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 101,
+      "label": "Borussia Monchengladbach",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Borussia Monchengladbach: 5 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 102,
+      "label": "Bournemouth",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Bournemouth: 5 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 103,
+      "label": "Braga",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Braga: 4 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 104,
+      "label": "Brentford",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Brentford: 4 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 105,
+      "label": "FC Augsburg",
+      "group": "club",
+      "teamCount": 4,
+      "title": "FC Augsburg: 4 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 106,
+      "label": "Feyenoord",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Feyenoord: 5 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 107,
+      "label": "Flamengo",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Flamengo: 9 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 108,
+      "label": "Genk",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Genk: 4 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 109,
+      "label": "Istanbul Basaksehir",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Istanbul Basaksehir: 5 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 110,
+      "label": "Leeds United",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Leeds United: 4 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 111,
+      "label": "Lens",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Lens: 4 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 112,
+      "label": "Lille",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Lille: 8 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 113,
+      "label": "Palmeiras",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Palmeiras: 7 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 114,
+      "label": "RB Leipzig",
+      "group": "club",
+      "teamCount": 4,
+      "title": "RB Leipzig: 6 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 115,
+      "label": "Rangers",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Rangers: 5 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 116,
+      "label": "Real Sociedad",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Real Sociedad: 5 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 117,
+      "label": "Rennes",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Rennes: 4 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 118,
+      "label": "River Plate",
+      "group": "club",
+      "teamCount": 4,
+      "title": "River Plate: 5 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 119,
+      "label": "SC Freiburg",
+      "group": "club",
+      "teamCount": 4,
+      "title": "SC Freiburg: 4 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 120,
+      "label": "Sassuolo",
+      "group": "club",
+      "teamCount": 4,
+      "title": "Sassuolo: 4 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 121,
+      "label": "West Ham United",
+      "group": "club",
+      "teamCount": 4,
+      "title": "West Ham United: 4 WC players from 4 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 16,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 122,
+      "label": "Ajax",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Ajax: 4 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 123,
+      "label": "Al Ain",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Al Ain: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 124,
+      "label": "Al-Ittihad",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Al-Ittihad: 4 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 125,
+      "label": "Al-Nassr",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Al-Nassr: 9 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 126,
+      "label": "Al-Qadsiah",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Al-Qadsiah: 6 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 127,
+      "label": "America",
+      "group": "club",
+      "teamCount": 3,
+      "title": "America: 4 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 128,
+      "label": "Caykur Rizespor",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Caykur Rizespor: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 129,
+      "label": "Chicago Fire FC",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Chicago Fire FC: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 130,
+      "label": "Club Brugge",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Club Brugge: 5 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 131,
+      "label": "Como",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Como: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 132,
+      "label": "Copenhagen",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Copenhagen: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 133,
+      "label": "Esteghlal",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Esteghlal: 6 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 134,
+      "label": "Everton",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Everton: 4 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 135,
+      "label": "FC Dallas",
+      "group": "club",
+      "teamCount": 3,
+      "title": "FC Dallas: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 136,
+      "label": "FC St. Pauli",
+      "group": "club",
+      "teamCount": 3,
+      "title": "FC St. Pauli: 4 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 137,
+      "label": "Hamburger SV",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Hamburger SV: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 138,
+      "label": "Hull City",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Hull City: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 139,
+      "label": "Le Havre",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Le Havre: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 140,
+      "label": "Lorient",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Lorient: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 141,
+      "label": "Midtjylland",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Midtjylland: 4 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 142,
+      "label": "Minnesota United FC",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Minnesota United FC: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 143,
+      "label": "Napoli",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Napoli: 4 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 144,
+      "label": "Orlando City SC",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Orlando City SC: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 145,
+      "label": "Oviedo",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Oviedo: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 146,
+      "label": "PEC Zwolle",
+      "group": "club",
+      "teamCount": 3,
+      "title": "PEC Zwolle: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 147,
+      "label": "Pafos",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Pafos: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 148,
+      "label": "Porto",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Porto: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 149,
+      "label": "Pyramids",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Pyramids: 5 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 150,
+      "label": "Swansea City",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Swansea City: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 151,
+      "label": "Torino",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Torino: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 152,
+      "label": "Union Saint-Gilloise",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Union Saint-Gilloise: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 153,
+      "label": "Vancouver Whitecaps FC",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Vancouver Whitecaps FC: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 154,
+      "label": "Venezia",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Venezia: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 155,
+      "label": "Watford",
+      "group": "club",
+      "teamCount": 3,
+      "title": "Watford: 3 WC players from 3 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 14,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 156,
+      "label": "AEL Limassol",
+      "group": "club",
+      "teamCount": 2,
+      "title": "AEL Limassol: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 157,
+      "label": "Al Ahly",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Al Ahly: 9 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 158,
+      "label": "Al Bataeh",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Al Bataeh: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 159,
+      "label": "Al-Duhail",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Al-Duhail: 7 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 160,
+      "label": "Al-Ettifaq",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Al-Ettifaq: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 161,
+      "label": "Al-Karma",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Al-Karma: 3 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 162,
+      "label": "Al-Najma",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Al-Najma: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 163,
+      "label": "Al-Wakrah",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Al-Wakrah: 4 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 164,
+      "label": "Al-Zawraa",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Al-Zawraa: 4 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 165,
+      "label": "Anderlecht",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Anderlecht: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 166,
+      "label": "Athletic Bilbao",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Athletic Bilbao: 4 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 167,
+      "label": "Atletico Mineiro",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Atletico Mineiro: 4 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 168,
+      "label": "Auxerre",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Auxerre: 4 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 169,
+      "label": "Brondby",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Brondby: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 170,
+      "label": "Castellon",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Castellon: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 171,
+      "label": "Celta Vigo",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Celta Vigo: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 172,
+      "label": "Charleroi",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Charleroi: 3 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 173,
+      "label": "Columbus Crew",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Columbus Crew: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 174,
+      "label": "Coventry City",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Coventry City: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 175,
+      "label": "Cremonese",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Cremonese: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 176,
+      "label": "Cruz Azul",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Cruz Azul: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 177,
+      "label": "Dender",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Dender: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 178,
+      "label": "Derby County",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Derby County: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 179,
+      "label": "Dibba",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Dibba: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 180,
+      "label": "Dinamo Zagreb",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Dinamo Zagreb: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 181,
+      "label": "Dynamo Moscow",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Dynamo Moscow: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 182,
+      "label": "Esperance de Tunis",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Esperance de Tunis: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 183,
+      "label": "FC Tokyo",
+      "group": "club",
+      "teamCount": 2,
+      "title": "FC Tokyo: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 184,
+      "label": "Genoa",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Genoa: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 185,
+      "label": "Girona",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Girona: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 186,
+      "label": "Gremio",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Gremio: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 187,
+      "label": "Hannover 96",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Hannover 96: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 188,
+      "label": "Heart of Midlothian",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Heart of Midlothian: 3 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 189,
+      "label": "Independiente",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Independiente: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 190,
+      "label": "Inter Miami CF",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Inter Miami CF: 3 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 191,
+      "label": "Internacional",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Internacional: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 192,
+      "label": "Kashima Antlers",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Kashima Antlers: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 193,
+      "label": "Kasimpasa",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Kasimpasa: 3 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 194,
+      "label": "Kifisia",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Kifisia: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 195,
+      "label": "Kilmarnock",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Kilmarnock: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 196,
+      "label": "Krasnodar",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Krasnodar: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 197,
+      "label": "LASK",
+      "group": "club",
+      "teamCount": 2,
+      "title": "LASK: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 198,
+      "label": "LDU Quito",
+      "group": "club",
+      "teamCount": 2,
+      "title": "LDU Quito: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 199,
+      "label": "Leicester City",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Leicester City: 3 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 200,
+      "label": "Los Angeles FC",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Los Angeles FC: 4 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 201,
+      "label": "Lugano",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Lugano: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 202,
+      "label": "Maccabi Haifa",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Maccabi Haifa: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 203,
+      "label": "Mallorca",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Mallorca: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 204,
+      "label": "Maribor",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Maribor: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 205,
+      "label": "Middlesbrough",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Middlesbrough: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 206,
+      "label": "NEC",
+      "group": "club",
+      "teamCount": 2,
+      "title": "NEC: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 207,
+      "label": "New York City FC",
+      "group": "club",
+      "teamCount": 2,
+      "title": "New York City FC: 3 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 208,
+      "label": "Nordsjaelland",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Nordsjaelland: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 209,
+      "label": "Olympiacos",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Olympiacos: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 210,
+      "label": "Osasuna",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Osasuna: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 211,
+      "label": "PAOK",
+      "group": "club",
+      "teamCount": 2,
+      "title": "PAOK: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 212,
+      "label": "Pakhtakor",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Pakhtakor: 4 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 213,
+      "label": "Panathinaikos",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Panathinaikos: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 214,
+      "label": "Parma",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Parma: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 215,
+      "label": "Persepolis",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Persepolis: 6 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 216,
+      "label": "Philadelphia Union",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Philadelphia Union: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 217,
+      "label": "Rayo Vallecano",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Rayo Vallecano: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 218,
+      "label": "Red Bull Salzburg",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Red Bull Salzburg: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 219,
+      "label": "Red Star Belgrade",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Red Star Belgrade: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 220,
+      "label": "Rijeka",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Rijeka: 3 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 221,
+      "label": "Saint-Etienne",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Saint-Etienne: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 222,
+      "label": "San Diego FC",
+      "group": "club",
+      "teamCount": 2,
+      "title": "San Diego FC: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 223,
+      "label": "Sevilla",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Sevilla: 3 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 224,
+      "label": "Sheffield United",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Sheffield United: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 225,
+      "label": "Southampton",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Southampton: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 226,
+      "label": "Standard Liege",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Standard Liege: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 227,
+      "label": "Stoke City",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Stoke City: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 228,
+      "label": "Tijuana",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Tijuana: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 229,
+      "label": "Toronto FC",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Toronto FC: 3 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 230,
+      "label": "Trabzonspor",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Trabzonspor: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 231,
+      "label": "Tractor",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Tractor: 5 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 232,
+      "label": "UNAM",
+      "group": "club",
+      "teamCount": 2,
+      "title": "UNAM: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 233,
+      "label": "Viking",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Viking: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 234,
+      "label": "Werder Bremen",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Werder Bremen: 3 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    },
+    {
+      "id": 235,
+      "label": "Wrexham",
+      "group": "club",
+      "teamCount": 2,
+      "title": "Wrexham: 2 WC players from 2 teams",
+      "color": "#FFD700",
+      "shape": "diamond",
+      "size": 12,
+      "font": {
+        "size": 10,
+        "color": "#666666"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 49,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 49,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 49,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 16,
+      "to": 49,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 49,
+      "title": "4 players",
+      "width": 4,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 49,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 49,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 49,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 49,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 49,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 49,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 48,
+      "to": 49,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 50,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 50,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 50,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 50,
+      "title": "4 players",
+      "width": 4,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 50,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 50,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 50,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 50,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 50,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 50,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 51,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 51,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 51,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 51,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 51,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 51,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 51,
+      "title": "6 players",
+      "width": 6,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 51,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 51,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 51,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 52,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 52,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 52,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 52,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 52,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 52,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 52,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 52,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 52,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 52,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 53,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 53,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 53,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 53,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 53,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 53,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 53,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 53,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 53,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 53,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 54,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 54,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 16,
+      "to": 54,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 54,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 54,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 54,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 54,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 54,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 54,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 55,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 55,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 55,
+      "title": "5 players",
+      "width": 5,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 55,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 55,
+      "title": "4 players",
+      "width": 4,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 55,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 55,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 55,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 55,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 56,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 56,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 56,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 56,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 56,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 56,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 56,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 56,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 56,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 57,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 16,
+      "to": 57,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 57,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 57,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 57,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 57,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 57,
+      "title": "8 players",
+      "width": 8,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 57,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 58,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 58,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 58,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 58,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 58,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 58,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 58,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 58,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 59,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 59,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 59,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 59,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 59,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 59,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 59,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 59,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 60,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 60,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 60,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 12,
+      "to": 60,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 13,
+      "to": 60,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 60,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 60,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 60,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 61,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 61,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 21,
+      "to": 61,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 61,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 61,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 61,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 61,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 61,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 62,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 62,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 62,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 62,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 62,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 62,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 62,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 62,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 63,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 63,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 63,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 63,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 36,
+      "to": 63,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 63,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 63,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 64,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 64,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 64,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 64,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 64,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 64,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 64,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 65,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 65,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 13,
+      "to": 65,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 65,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 65,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 65,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 65,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 66,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 66,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 66,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 9,
+      "to": 66,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 66,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 66,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 66,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 67,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 67,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 67,
+      "title": "4 players",
+      "width": 4,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 67,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 67,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 67,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 67,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 68,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 68,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 68,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 68,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 68,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 68,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 68,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 69,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 69,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 69,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 69,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 69,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 69,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 69,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 70,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 70,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 70,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 70,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 70,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 70,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 70,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 71,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 71,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 16,
+      "to": 71,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 71,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 71,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 71,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 71,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 72,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 9,
+      "to": 72,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 72,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 72,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 72,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 72,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 72,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 73,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 73,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 73,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 36,
+      "to": 73,
+      "title": "7 players",
+      "width": 7,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 73,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 73,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 74,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 74,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 74,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 74,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 74,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 74,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 75,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 75,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 75,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 75,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 75,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 75,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 76,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 76,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 76,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 76,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 76,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 76,
+      "title": "6 players",
+      "width": 6,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 77,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 77,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 77,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 77,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 77,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 77,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 78,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 78,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 78,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 78,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 78,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 78,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 79,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 79,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 79,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 79,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 79,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 79,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 80,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 80,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 13,
+      "to": 80,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 80,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 80,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 80,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 13,
+      "to": 81,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 21,
+      "to": 81,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 81,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 81,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 81,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 81,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 82,
+      "title": "6 players",
+      "width": 6,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 82,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 82,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 82,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 82,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 83,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 83,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 83,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 83,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 83,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 84,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 39,
+      "to": 84,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 84,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 84,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 84,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 85,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 85,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 85,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 85,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 85,
+      "title": "6 players",
+      "width": 6,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 86,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 86,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 86,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 86,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 86,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 87,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 87,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 13,
+      "to": 87,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 87,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 87,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 88,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 88,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 88,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 88,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 88,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 89,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 89,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 89,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 89,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 89,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 90,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 90,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 90,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 90,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 90,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 91,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 91,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 91,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 91,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 91,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 3,
+      "to": 92,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 92,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 32,
+      "to": 92,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 92,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 92,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 93,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 93,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 30,
+      "to": 93,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 93,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 93,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 94,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 94,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 94,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 94,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 94,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 95,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 95,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 95,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 95,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 95,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 96,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 96,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 96,
+      "title": "4 players",
+      "width": 4,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 96,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 96,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 97,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 97,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 97,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 97,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 97,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 98,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 98,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 13,
+      "to": 98,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 98,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 23,
+      "to": 98,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 99,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 99,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 21,
+      "to": 99,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 99,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 99,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 100,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 32,
+      "to": 100,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 100,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 100,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 101,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 101,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 101,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 101,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 102,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 102,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 102,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 102,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 103,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 13,
+      "to": 103,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 103,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 103,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 104,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 104,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 104,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 104,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 105,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 105,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 105,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 105,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 106,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 3,
+      "to": 106,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 106,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 106,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 107,
+      "title": "4 players",
+      "width": 4,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 107,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 107,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 107,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 108,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 108,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 108,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 108,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 9,
+      "to": 109,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 109,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 109,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 48,
+      "to": 109,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 110,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 110,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 110,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 110,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 111,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 111,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 111,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 36,
+      "to": 111,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 112,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 112,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 112,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 112,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 113,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 113,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 113,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 113,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 114,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 19,
+      "to": 114,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 114,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 114,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 115,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 115,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 115,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 115,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 116,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 116,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 116,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 116,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 18,
+      "to": 117,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 117,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 26,
+      "to": 117,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 117,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 118,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 118,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 118,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 118,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 119,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 119,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 119,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 119,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 3,
+      "to": 120,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 120,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 120,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 120,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 13,
+      "to": 121,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 121,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 121,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 121,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 122,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 122,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 29,
+      "to": 122,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 16,
+      "to": 123,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 123,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 123,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 124,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 124,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 36,
+      "to": 124,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 125,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 36,
+      "to": 125,
+      "title": "6 players",
+      "width": 6,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 125,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 126,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 126,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 36,
+      "to": 126,
+      "title": "4 players",
+      "width": 4,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 127,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 127,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 127,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 21,
+      "to": 128,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 128,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 128,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 129,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 39,
+      "to": 129,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 129,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 130,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 130,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 130,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 131,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 131,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 131,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 132,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 132,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 132,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 21,
+      "to": 133,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 22,
+      "to": 133,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 48,
+      "to": 133,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 17,
+      "to": 134,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 134,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 134,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 135,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 21,
+      "to": 135,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 135,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 3,
+      "to": 136,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 136,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 136,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 137,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 137,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 137,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 138,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 138,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 138,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 139,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 139,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 139,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 140,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 140,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 140,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 141,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 141,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 141,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 142,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 30,
+      "to": 142,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 32,
+      "to": 142,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 143,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 143,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 143,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 144,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 144,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 144,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 16,
+      "to": 145,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 145,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 145,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 9,
+      "to": 146,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 12,
+      "to": 146,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 30,
+      "to": 146,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 147,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 147,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 147,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 148,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 148,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 148,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 149,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 16,
+      "to": 149,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 26,
+      "to": 149,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 3,
+      "to": 150,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 30,
+      "to": 150,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 150,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 151,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 151,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 151,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 152,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 152,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 152,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 153,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 153,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 153,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 154,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 154,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 23,
+      "to": 154,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 3,
+      "to": 155,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 155,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 155,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 156,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 39,
+      "to": 156,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 16,
+      "to": 157,
+      "title": "8 players",
+      "width": 8,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 157,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 9,
+      "to": 158,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 48,
+      "to": 158,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 159,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 35,
+      "to": 159,
+      "title": "6 players",
+      "width": 6,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 36,
+      "to": 160,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 160,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 23,
+      "to": 161,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 26,
+      "to": 161,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 16,
+      "to": 162,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 23,
+      "to": 162,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 16,
+      "to": 163,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 35,
+      "to": 163,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 23,
+      "to": 164,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 26,
+      "to": 164,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 165,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 165,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 166,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 166,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 167,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 167,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 168,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 21,
+      "to": 168,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 169,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 169,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 3,
+      "to": 170,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 170,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 171,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 171,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 172,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 172,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 9,
+      "to": 173,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 173,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 174,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 174,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 175,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 175,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 176,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 176,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 177,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 22,
+      "to": 177,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 178,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 178,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 23,
+      "to": 179,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 48,
+      "to": 179,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 180,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 180,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 181,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 181,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 1,
+      "to": 182,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 182,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 183,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 183,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 184,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 184,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 5,
+      "to": 185,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 185,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 7,
+      "to": 186,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 186,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 39,
+      "to": 187,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 187,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 3,
+      "to": 188,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 188,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 189,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 33,
+      "to": 189,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 2,
+      "to": 190,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 190,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 191,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 191,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 192,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 192,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 193,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 45,
+      "to": 193,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 12,
+      "to": 194,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 194,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 195,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 195,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 9,
+      "to": 196,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 196,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 197,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 32,
+      "to": 197,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 198,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 21,
+      "to": 198,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 3,
+      "to": 199,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 199,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 200,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 200,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 21,
+      "to": 201,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 201,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 12,
+      "to": 202,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 202,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 10,
+      "to": 203,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 34,
+      "to": 203,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 204,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 44,
+      "to": 204,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 205,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 12,
+      "to": 205,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 12,
+      "to": 206,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 206,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 3,
+      "to": 207,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 46,
+      "to": 207,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 16,
+      "to": 208,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 208,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 22,
+      "to": 209,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 28,
+      "to": 209,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 210,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 41,
+      "to": 210,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 211,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 211,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 23,
+      "to": 212,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 48,
+      "to": 212,
+      "title": "3 players",
+      "width": 3,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 213,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 47,
+      "to": 213,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 3,
+      "to": 214,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 214,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 22,
+      "to": 215,
+      "title": "4 players",
+      "width": 4,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 48,
+      "to": 215,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 21,
+      "to": 216,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 39,
+      "to": 216,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 217,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 38,
+      "to": 217,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 218,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 218,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 219,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 219,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 6,
+      "to": 220,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 11,
+      "to": 220,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 20,
+      "to": 221,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 30,
+      "to": 221,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 9,
+      "to": 222,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 32,
+      "to": 222,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 223,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 43,
+      "to": 223,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 12,
+      "to": 224,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 30,
+      "to": 224,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 225,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 225,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 14,
+      "to": 226,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 22,
+      "to": 226,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 40,
+      "to": 227,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 42,
+      "to": 227,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 228,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 27,
+      "to": 228,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 8,
+      "to": 229,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 21,
+      "to": 229,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 9,
+      "to": 230,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 24,
+      "to": 230,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 22,
+      "to": 231,
+      "title": "4 players",
+      "width": 4,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 48,
+      "to": 231,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 15,
+      "to": 232,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 32,
+      "to": 232,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 30,
+      "to": 233,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 31,
+      "to": 233,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 4,
+      "to": 234,
+      "title": "2 players",
+      "width": 2,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 25,
+      "to": 234,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 30,
+      "to": 235,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    },
+    {
+      "from": 37,
+      "to": 235,
+      "title": "1 player",
+      "width": 1,
+      "color": {
+        "color": "#cccccc",
+        "opacity": 0.6
+      }
+    }
+  ],
+  "metadata": {
+    "total_teams": 48,
+    "total_clubs": 187,
+    "total_edges": 691,
+    "description": "Team-Club bipartite graph for FIFA World Cup 2026. Teams (circles) colored by confederation, Clubs (diamonds) that connect 2+ national teams.",
+    "confederations": {
+      "UEFA": "#003399",
+      "CONMEBOL": "#00AA55",
+      "CONCACAF": "#CC6600",
+      "CAF": "#CC0000",
+      "AFC": "#FF6600",
+      "OFC": "#0099CC"
+    }
+  }
+}
