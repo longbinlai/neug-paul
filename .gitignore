@@ -1,7 +1,22 @@
+# Data files (too large for GitHub)
 data/neug_db/
 data/.checkpoints/
 data/.admin.json
+data/*.csv
+data/schedule.json
+data/demo_storyline.json
+data/import/
+
+# Python
 __pycache__/
 *.pyc
 .DS_Store
+
+# Environment
 .env
+
+# Test
+TEST_REPORT.md
+
+# Images (generated locally)
+images/*.png
