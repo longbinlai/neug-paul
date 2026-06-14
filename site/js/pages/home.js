@@ -1,7 +1,7 @@
 import { api, apiPost, fetchToday, fetchStandings } from '../api.js';
 import { loading, errorBox } from '../components/ui.js';
 import { t } from '../i18n.js';
-import { isLoggedIn } from './login.js';
+import { isLoggedIn, getAuthToken } from './login.js';
 
 let currentDate = null;
 
@@ -121,7 +121,13 @@ function renderHeader(todayData, stats) {
 
     document.getElementById('nav-prev').onclick = () => navigateTo(prev);
     document.getElementById('nav-next').onclick = () => navigateTo(next);
-    document.getElementById('refresh-btn').onclick = () => refreshResults();
+    const refreshBtn = document.getElementById('refresh-btn');
+    if (isLoggedIn()) {
+        refreshBtn.style.display = '';
+        refreshBtn.onclick = () => refreshResults();
+    } else {
+        refreshBtn.style.display = 'none';
+    }
     
     // Render prediction stats
     renderPredictionStats(todayData);
@@ -307,41 +313,31 @@ function renderMatchCard(m) {
         const admin = isLoggedIn();
 
         if (hasCached) {
-            // Show cached report to everyone
             analysisHtml = `
                 <div class="mt-3">
                     <details class="group" open>
                         <summary class="text-xs text-blue-400 cursor-pointer hover:text-blue-300 flex items-center gap-1.5 select-none font-medium">
                             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform group-open:rotate-90"><polyline points="9 18 15 12 9 6"/></svg>
-                            AI 分析报告
-                            <span class="text-[9px] px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-400">已缓存</span>
+                            ${t('sched.ai_analysis')}
+                            <span class="text-[9px] px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-400">${t('sched.cached')}</span>
                         </summary>
                         <div class="mt-3 p-4 bg-[#0e0e12] border border-[#2a2a30] rounded-lg">
                             <div class="prose prose-sm prose-invert max-w-none text-xs text-slate-300 leading-relaxed whitespace-pre-wrap">${m.analysis_report}</div>
                         </div>
                     </details>
                 </div>`;
-        } else if (admin) {
-            // Show generate button to admin only
-            analysisHtml = `
-                <div class="mt-3">
-                    <details class="group">
-                        <summary class="text-xs text-blue-400 cursor-pointer hover:text-blue-300 flex items-center gap-1.5 select-none font-medium">
-                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition-transform group-open:rotate-90"><polyline points="9 18 15 12 9 6"/></svg>
-                            生成 AI 分析
-                        </summary>
-                        <div id="analysis-${m.id}" class="mt-3 p-4 bg-[#0e0e12] border border-[#2a2a30] rounded-lg">
-                            <div class="text-center py-4">
-                                <button onclick="generateAnalysis('${m.team_a}', '${m.team_b}', '${m.id}')" class="px-4 py-2 text-xs font-medium text-white bg-gradient-to-r from-blue-500 to-indigo-600 rounded-lg hover:from-blue-600 hover:to-indigo-700 transition-all">
-                                    基于 NeuG 图谱 + AI 生成分析报告
-                                </button>
-                                <p class="text-[10px] text-slate-600 mt-2">首次生成需要 10-20 秒，结果会缓存</p>
-                            </div>
-                        </div>
-                    </details>
+        }
+        if (admin && m.team_a && m.team_b) {
+            const escA = (m.team_a || '').replace(/'/g, "\\'");
+            const escB = (m.team_b || '').replace(/'/g, "\\'");
+            analysisHtml += `
+                <div id="analysis-${m.id}">
+                    <button onclick="generateAnalysis('${escA}','${escB}','${m.id}')"
+                        class="mt-2 w-full py-2 px-3 rounded-lg border border-dashed border-[#2a2a30] text-xs text-slate-500 hover:text-blue-400 hover:border-blue-500/30 transition-colors">
+                        ${hasCached ? t('sched.regenerate') : t('sched.generate')}
+                    </button>
                 </div>`;
         }
-        // Non-admin users see nothing if no cached report
     }
 
     let resultBadge = '';
@@ -601,13 +597,24 @@ function shiftDate(dateStr, days) {
 
 async function refreshResults() {
     const btn = document.getElementById('refresh-btn');
+    if (!btn) return;
+    
+    // Only admins can refresh
+    if (!isLoggedIn()) return;
+
     const textEl = document.getElementById('refresh-text');
-    if (!btn || !textEl) return;
+    if (!textEl) return;
 
     btn.disabled = true;
     textEl.textContent = t('sched.refreshing');
 
     try {
+        // Pull fresh scores from ESPN
+        await fetch('/api/admin/refresh', {
+            method: 'POST',
+            headers: { 'Authorization': `Bearer ${getAuthToken()}` }
+        });
+
         await loadContent();
     } catch (e) {
         console.error('Refresh failed:', e);
@@ -629,8 +636,8 @@ window.generateAnalysis = async function(teamA, teamB, matchId) {
     container.innerHTML = `
         <div class="text-center py-6">
             <div class="animate-spin w-6 h-6 border-2 border-blue-500 border-t-transparent rounded-full mx-auto mb-3"></div>
-            <p class="text-xs text-slate-400">NeuG 图分析 + AI 生成中...</p>
-            <p class="text-[10px] text-slate-600 mt-1">收集图谱数据 → 调用大模型 → 生成报告</p>
+            <p class="text-xs text-slate-400">${t('sched.generating')}</p>
+            <p class="text-[10px] text-slate-600 mt-1">${t('sched.generating_sub')}</p>
         </div>`;
 
     try {
@@ -645,17 +652,19 @@ window.generateAnalysis = async function(teamA, teamB, matchId) {
             return;
         }
 
-        if (data.report && data.report.length > 100) {
+        if (data.report) {
             container.innerHTML = `
                 <div class="flex items-center gap-2 mb-3">
-                    <span class="text-[9px] px-1.5 py-0.5 rounded ${data.cached ? 'bg-emerald-500/20 text-emerald-400' : 'bg-blue-500/20 text-blue-400'}">${data.cached ? '已缓存' : '新生成'}</span>
+                    <span class="text-[9px] px-1.5 py-0.5 rounded ${data.cached ? 'bg-emerald-500/20 text-emerald-400' : 'bg-blue-500/20 text-blue-400'}">${data.cached ? t('sched.cached') : t('sched.new_generated')}</span>
                 </div>
                 <div class="prose prose-sm prose-invert max-w-none text-xs text-slate-300 leading-relaxed whitespace-pre-wrap">${data.report}</div>`;
             setTimeout(() => refreshResults(), 500);
         } else {
-            container.innerHTML = `<p class="text-xs text-red-400">生成失败: ${data.report || '请检查 API Key 配置'}</p>`;
+            const retryTeamA = (teamA || '').replace(/'/g, "\\'");
+            const retryTeamB = (teamB || '').replace(/'/g, "\\'");
+            container.innerHTML = `<p class="text-xs text-red-400">${t('sched.generation_failed')}<button onclick="generateAnalysis('${retryTeamA}','${retryTeamB}','${matchId}')" class="text-amber-500 underline">${t('sched.click_retry')}</button></p>`;
         }
     } catch (e) {
-        container.innerHTML = `<p class="text-xs text-red-400">请求失败: ${e.message}</p>`;
+        container.innerHTML = `<p class="text-xs text-red-400">${t('sched.request_failed')}: ${e.message}</p>`;
     }
 };

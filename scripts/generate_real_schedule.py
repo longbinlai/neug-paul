@@ -122,7 +122,13 @@ MATCHES = [
 # Real results for completed/in-progress matches
 RESULTS = {
     1: (2, 0, "finished"),    # Mexico 2-0 South Africa
-    2: (1, 1, "finished"),    # South Korea 1-1 Czech Republic
+    2: (2, 1, "finished"),    # South Korea 2-1 Czech Republic
+    3: (1, 1, "finished"),    # Canada 1-1 Bosnia and Herzegovina
+    4: (4, 1, "finished"),    # United States 4-1 Paraguay
+    8: (1, 1, "finished"),    # Qatar 1-1 Switzerland
+    5: (0, 1, "finished"),    # Haiti 0-1 Scotland
+    6: (1, 1, "finished"),    # Brazil 1-1 Morocco
+    7: (2, 0, "finished"),    # Australia 2-0 Turkey
 }
 
 
@@ -155,7 +161,7 @@ def generate():
 
     schedule = {
         "meta": {
-            "updated_at": "2026-06-12T00:00:00Z",
+            "updated_at": "2026-06-14T14:16:56Z",
             "current_stage": "group",
         },
         "matches": matches,
