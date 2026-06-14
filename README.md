@@ -44,6 +44,9 @@ cd neug-worldcup-2026
 
 # Load the graph data (< 1 second)
 python3 scripts/load_data.py
+
+# Load match schedule
+python3 scripts/load_matches.py
 ```
 
 ### Web Dashboard
@@ -129,14 +132,14 @@ Predictions include:
 ### Public (No Auth Required)
 - `GET /api/today` - Today's matches with predictions
 - `GET /api/standings` - Tournament standings
-- `GET /api/predict?a={team}&b={team}` - Match prediction
-- `GET /api/xray?a={team}&b={team}` - Match X-Ray
-- `GET /api/dna?team={team}` - Squad DNA
+- `GET /api/schedule` - Full schedule
+- `GET /api/stats` - Graph statistics
 
 ### Admin Only (Auth Required)
-- `POST /api/analysis` - Generate AI analysis
-- `POST /api/config` - Update AI configuration
+- `GET /api/analysis?a={team}&b={team}` - Generate AI analysis
+- `POST /api/admin/refresh` - Refresh scores from ESPN
 - `POST /api/admin/result` - Update match results
+- `POST /api/config` - Update AI configuration
 
 ### Authentication
 - `POST /api/auth/login` - Login
@@ -158,6 +161,9 @@ Create `.env` file:
 DASHSCOPE_API_KEY=your-api-key
 DASHSCOPE_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
 DASHSCOPE_MODEL=qwen-plus
+
+# Timezone (default: UTC+8 China)
+SCHEDULE_TZ_OFFSET=8
 ```
 
 ### Admin Management
@@ -166,8 +172,8 @@ DASHSCOPE_MODEL=qwen-plus
 # Reset admin password
 python3 scripts/reset_admin_password.py
 
-# Or set specific password
-python3 scripts/reset_admin_password.py "your-new-password"
+# Refresh scores from ESPN
+python3 scripts/refresh_results.py --all
 ```
 
 ## 🌐 MCP Server (LLM Integration)
