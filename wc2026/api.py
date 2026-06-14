@@ -14,7 +14,12 @@ import os
 import re
 import sys
 from http.server import HTTPServer, SimpleHTTPRequestHandler
+from socketserver import ThreadingMixIn
 from urllib.parse import urlparse, parse_qs
+
+class ThreadingHTTPServer(ThreadingMixIn, HTTPServer):
+    """HTTPServer that handles each request in a separate thread."""
+    daemon_threads = True
 
 from . import graph
 from . import schedule as sched
@@ -241,8 +246,30 @@ def _today_handler(params):
     for m in today_data.get("tomorrow", []):
         _enrich_match(m, persist=True)
 
+    # Merge analysis_report from JSON cache (not stored in NeuG)
+    _merge_analysis_cache(today_data["matches"])
+    _merge_analysis_cache(today_data.get("yesterday", []))
+    _merge_analysis_cache(today_data.get("tomorrow", []))
+
     today_data["paul_record"] = _paul_record()
     return today_data
+
+
+def _merge_analysis_cache(matches):
+    """Merge analysis_report from schedule.json into match dicts."""
+    try:
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "schedule.json")
+        if not os.path.exists(path):
+            return
+        with open(path, encoding="utf-8") as f:
+            json_data = json.load(f)
+        json_matches = {m["id"]: m for m in json_data.get("matches", [])}
+        for m in matches:
+            jm = json_matches.get(m["id"])
+            if jm and jm.get("analysis_report"):
+                m["analysis_report"] = jm["analysis_report"]
+    except Exception:
+        pass
 
 
 def _standings_handler(params):
@@ -256,13 +283,26 @@ def _analysis_handler(params):
     if not a or not b:
         raise ValueError("Parameters 'a' and 'b' are required")
 
-    # Check cache first
+    # Check cache first (from JSON, since analysis_report is stored in JSON)
+    import json as _json
+    _schedule_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "schedule.json")
+    _cached_report = None
+    _cached_match_id = None
+    if os.path.exists(_schedule_path):
+        with open(_schedule_path, encoding="utf-8") as _f:
+            _json_data = _json.load(_f)
+        for _m in _json_data.get("matches", []):
+            if (_m.get("team_a") == a and _m.get("team_b") == b) or \
+               (_m.get("team_a") == b and _m.get("team_b") == a):
+                if _m.get("analysis_report"):
+                    _cached_report = _m["analysis_report"]
+                    _cached_match_id = _m["id"]
+                    break
+    if _cached_report:
+        return {"cached": True, "report": _cached_report, "match_id": _cached_match_id}
+
+    # Load schedule data for writing later
     data = sched.load_schedule()
-    for m in data["matches"]:
-        if (m.get("team_a") == a and m.get("team_b") == b) or \
-           (m.get("team_a") == b and m.get("team_b") == a):
-            if m.get("analysis_report"):
-                return {"cached": True, "report": m["analysis_report"], "match_id": m["id"]}
 
     # Collect graph data
     try:
@@ -275,6 +315,8 @@ def _analysis_handler(params):
         raise ValueError(f"Failed to collect graph data: {e}")
 
     # Build prompt for LLM
+    bridge_player = xray.get('bridge_player') or {}
+    top_betrayal = bet.get('top_betrayal') or {}
     graph_context = f"""Match: {a} vs {b}
 
 Prediction: {pred.get('winner')} wins ({pred.get('confidence')}% confidence)
@@ -286,11 +328,11 @@ X-Ray:
 - Shared clubs: {xray.get('num_shared_clubs')}
 - Teammate pairs: {xray.get('teammate_pairs')}
 - Familiarity index: {xray.get('familiarity_index')}
-- Bridge player: {xray.get('bridge_player', {}).get('name', 'N/A')}
+- Bridge player: {bridge_player.get('name', 'N/A')}
 
 Betrayal:
 - Total betrayals: {bet.get('total_betrayals')}
-- Top betrayal: {bet.get('top_betrayal', {}).get('player_a', 'N/A')} vs {bet.get('top_betrayal', {}).get('player_b', 'N/A')} at {bet.get('top_betrayal', {}).get('club', 'N/A')}
+- Top betrayal: {top_betrayal.get('player_a', 'N/A')} vs {top_betrayal.get('player_b', 'N/A')} at {top_betrayal.get('club', 'N/A')}
 
 Squad DNA {a}:
 - Cohesion: {dna_a.get('cohesion_pct')}%
@@ -347,15 +389,28 @@ Squad DNA {b}:
     except Exception as e:
         return {"cached": False, "report": f"LLM error: {e}", "graph_data": graph_context}
 
-    # Cache the result
+    # Cache the result — merge with existing JSON reports so others aren't lost
+    _schedule_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "schedule.json")
+    _existing_reports = {}
+    if os.path.exists(_schedule_path):
+        with open(_schedule_path, encoding="utf-8") as _f:
+            _json_data = json.load(_f)
+        for _jm in _json_data.get("matches", []):
+            if _jm.get("analysis_report"):
+                _existing_reports[_jm["id"]] = _jm["analysis_report"]
+
     for m in data["matches"]:
+        # Restore existing reports
+        if m["id"] in _existing_reports:
+            m["analysis_report"] = _existing_reports[m["id"]]
+        # Set the new report
         if (m.get("team_a") == a and m.get("team_b") == b) or \
            (m.get("team_a") == b and m.get("team_b") == a):
             m["analysis_report"] = report
-            sched.save_schedule(data)
-            return {"cached": False, "report": report, "match_id": m["id"]}
+            _cached_match_id = m["id"]
 
-    return {"cached": False, "report": report, "match_id": None}
+    sched.save_schedule(data)
+    return {"cached": False, "report": report, "match_id": _cached_match_id}
 
 
 def _config_handler(params):
@@ -450,6 +505,7 @@ ADMIN_REQUIRED_PATHS = {
     "/api/analysis",
     "/api/chat",
     "/api/admin/result",
+    "/api/admin/refresh",
 }
 
 
@@ -545,6 +601,8 @@ class DashboardHandler(SimpleHTTPRequestHandler):
                 self._handle_admin_result()
             elif path == "/api/config":
                 self._handle_config_post()
+            elif path == "/api/admin/refresh":
+                self._handle_admin_refresh()
             else:
                 self._json_response(404, {"detail": f"Not found: {path}"})
 
@@ -637,6 +695,15 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             traceback.print_exc()
             self._json_response(500, {"detail": "Internal server error"})
 
+    def _handle_admin_refresh(self):
+        """Trigger ESPN score refresh via refresh_results.py logic."""
+        import subprocess
+        result = subprocess.run(
+            ["python3", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts", "refresh_results.py"), "--all"],
+            capture_output=True, text=True, timeout=30
+        )
+        self._json_response(200, {"output": result.stdout, "errors": result.stderr})
+
     def _handle_api(self, path, params):
         handler = API_ROUTES.get(path)
         if not handler:
@@ -669,7 +736,7 @@ class DashboardHandler(SimpleHTTPRequestHandler):
 
 def main():
     port = int(os.environ.get("PORT", 8000))
-    server = HTTPServer(("0.0.0.0", port), DashboardHandler)
+    server = ThreadingHTTPServer(("0.0.0.0", port), DashboardHandler)
     print(f"\n  World Cup 2026 Graph Dashboard")
     print(f"  http://localhost:{port}")
     print(f"  API: http://localhost:{port}/api/stats")
@@ -679,6 +746,8 @@ def main():
     except KeyboardInterrupt:
         print("\n  Shutting down...")
         server.shutdown()
+        from .db import close
+        close()
 
 
 if __name__ == "__main__":

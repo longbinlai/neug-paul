@@ -174,6 +174,16 @@ const dictionaries = {
         'sched.explore_tools': 'Explore Tools',
         'sched.days_to_go': '{0} days to kickoff',
         'sched.kickoff_today': 'World Cup starts today!',
+        'sched.ai_analysis': 'AI Analysis',
+        'sched.cached': 'Cached',
+        'sched.regenerate': '🔄 Regenerate',
+        'sched.generate': '✨ Generate AI Analysis',
+        'sched.new_generated': 'New',
+        'sched.generating': 'Generating analysis from graph data...',
+        'sched.generating_sub': 'Collect graph data → LLM → Report',
+        'sched.generation_failed': 'Generation failed.',
+        'sched.click_retry': 'Click to retry',
+        'sched.request_failed': 'Request failed',
 
         // Chat
         'chat.title': 'AI Graph Analyst',
@@ -386,6 +396,16 @@ const dictionaries = {
         'sched.explore_tools': '探索工具',
         'sched.days_to_go': '距开幕还有 {0} 天',
         'sched.kickoff_today': '世界杯今天开始！',
+        'sched.ai_analysis': 'AI 分析报告',
+        'sched.cached': '已缓存',
+        'sched.regenerate': '🔄 重新生成',
+        'sched.generate': '✨ 生成 AI 分析',
+        'sched.new_generated': '新生成',
+        'sched.generating': '图谱数据 + AI 生成中...',
+        'sched.generating_sub': '收集图谱数据 → 调用大模型 → 生成报告',
+        'sched.generation_failed': '生成失败，',
+        'sched.click_retry': '点击重试',
+        'sched.request_failed': '请求失败',
 
         // Chat
         'chat.title': 'AI 图谱分析师',

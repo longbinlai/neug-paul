@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-06-12T00:00:00Z",
+    "updated_at": "2026-06-14T22:17:09.530011Z",
     "current_stage": "group"
   },
   "matches": [
@@ -17,7 +17,6 @@
       "status": "finished",
       "score_a": 2,
       "score_b": 0,
-      "analysis_report": "# 🇲🇽 墨西哥 vs 南非 🇿🇦 —— 世界杯前瞻\n\n## 这场比赛有什么看点？\n\n各位球迷朋友，今天我们来聊聊墨西哥对阵南非这场对决。乍一看，这似乎是一场实力悬殊的比赛——墨西哥世界排名第15，南非排在第61位，差距不小。但足球的魅力就在于，纸面实力从来不是全部。这场比赛最大的看点，恰恰是两种截然不同的建队思路之间的碰撞：一边是\"精英路线\"，一边是\"兄弟齐心\"。到底哪种更管用？咱们往下看。\n\n## 两队有什么不同？\n\n**墨西哥：星光熠熠，但彼此陌生**\n\n墨西哥的球员大多在欧洲顶级联赛或者实力强劲的俱乐部效力，个人能力毋庸置疑，比赛经验也非常丰富。但问题是什么呢？他们平时各奔东西，分散在不同的俱乐部踢球。整支球队里，有19名球员可以说是\"独自在外征战的游子\"，彼此之间缺乏日常磨合。\n\n来自瓜达拉哈拉俱乐部的5名球员算是队内最大的\"小圈子\"了，其次是托卢卡俱乐部的2人。但整体来看，墨西哥全队只有不到三成的球员平时就在同一支球队踢球。这意味着什么？意味着他们在场上可能更多靠个人能力解决问题，而不是默契的传切配合。就像一群各自很厉害的乐手，临时凑在一起组了个乐队，能不能演奏出和谐的乐章，得打个问号。\n\n**南非：默契十足，但舞台经验有限**\n\n南非的情况恰好相反。他们的球员大多来自国内联赛，在欧洲顶级联赛效力的不多，整体个人能力和大赛经验不如墨西哥。但是！南非队有一个巨大的优势——他们太熟了。\n\n全队超过六成的球员平时就在同一支球队踢球。其中，马梅洛迪日落俱乐部贡献了8名国脚，奥兰多海盗俱乐部也贡献了8名。这两支南非豪门几乎各自搬了半支球队到国家队。想象一下，这16个人每周都在一起训练、一起比赛，闭着眼睛都知道队友往哪跑。这种默契，是任何集训都练不出来的。\n\n简单说：墨西哥像一支全明星队，南非像一支真正的\"团队\"。\n\n## 有趣的故事：队友变对手\n\n这场比赛还有一个很有意思的小插曲。两支球队之间，有一对特殊的\"前队友\"——墨西哥门将吉列尔莫·奥乔亚和南非球员塔佩洛·马塞科。\n\n这两人曾经在塞浦路斯的AE利马索尔俱乐部做过队友。如今，一个镇守墨西哥的大门，一个要为南非攻城拔寨。如果马塞科获得单刀机会，面对昔日老大哥奥乔亚，他会犹豫吗？奥乔亚又会不会手下留情？这就是足球，昨天还在一个更衣室开玩笑的兄弟，今天就要在世界杯的赛场上真刀真枪地干。\n\n奥乔亚也是连接两队的唯一\"桥梁人物\"——他是这场比赛中唯一和对方球员有过俱乐部队友经历的球员。作为墨西哥的老门将，他的经验在这场比赛中至关重要。\n\n## 我的预测\n\n综合来看，我倾向于**墨西哥获胜，信心大约六成八**。\n\n理由很简单：虽然南非的默契度远超墨西哥，但足球比赛到了关键时刻，个人能力往往能决定胜负。墨西哥球员在高水平联赛积累的经验、面对强敌时的心理素质，都是南非球员相对欠缺的。南非的默契能帮他们在场上跑得更聪明、配合更流畅，但如果个人能力差距太大，再好的配合也很难创造出真正的得分机会。\n\n不过，南非球迷也不用太悲观。如果南非能利用默契的优势，在前期稳住阵脚，把比赛拖入胶着状态，给墨西哥制造足够的压力，让那些\"临时组队\"的墨西哥球星们开始急躁，那比赛就有的看了。足球世界里，团结战胜天赋的故事，可从来不少。\n\n**一句话总结：** 墨西哥赢面更大，但南非的团结绝对不容小觑。这场比赛，值得你泡杯茶，好好看！",
       "preview": {
         "winner": "Mexico",
         "confidence": 68,
@@ -44,7 +43,8 @@
         "coherence_a": 26.9,
         "coherence_b": 61.5
       },
-      "paul_pick": "Mexico"
+      "paul_pick": "Mexico",
+      "analysis_report": "# 🇲🇽 墨西哥 vs 南非 🇿🇦 — 世界杯前瞻\n\n## 这场比赛有什么看点？\n\n各位球迷朋友，今天我们来聊聊墨西哥对阵南非这场对决。\n\n乍一看，这似乎是一场实力悬殊的比赛——墨西哥世界排名第15，南非排在第61，差了将近50位。但足球从来不是纸上谈兵，这场比赛其实藏着一个很有意思的对比：**一边是个人能力出众但默契不足的\"明星联队\"，另一边是配合娴熟但星光暗淡的\"兄弟连\"。**\n\n到底谁能笑到最后？让我们慢慢聊。\n\n---\n\n## 两队有什么不同？\n\n**墨西哥：散是满天星，聚是一盘沙？**\n\n墨西哥的球员大多在欧洲顶级联赛效力，比赛经验丰富，个人能力毋庸置疑。但问题在于，他们平时各自为战——队里有多达19名球员分散在不同的俱乐部，真正来自同一支球队、平时天天一起训练比赛的队友，少之又少。\n\n墨西哥队内最大的\"小团体\"来自瓜达拉哈拉俱乐部，但也只有5个人。这意味着什么？意味着当墨西哥球员在场上需要眼神交流、心领神会的时候，他们可能得想一下：\"嘿，这位兄弟，你平时在哪个队踢球来着？\"\n\n**南非：我们是一家人**\n\n反观南非，情况完全不同。虽然他们的球员大多在本国联赛效力，在欧洲顶级联赛露脸的并不多，但他们有一个巨大的优势——**默契**。\n\n南非队里有8名球员来自马梅洛迪日落俱乐部，还有8名来自奥兰多海盗俱乐部。也就是说，超过六成的球员平时就在同一支球队踢球，每周一起训练、一起比赛、一起庆祝进球。他们闭着眼睛都知道队友往哪跑，这种默契是花多少钱都买不来的。\n\n简单说：**墨西哥像一支临时组建的全明星队，南非像一支从小一起长大的街坊队。**\n\n---\n\n## 有趣的故事：队友变对手\n\n这场比赛的\"恩怨\"其实不多，两队之间只有一段共同的俱乐部渊源。\n\n故事的主角是墨西哥的老门将**吉列尔莫·奥乔亚**。这位经验丰富的门神曾经在塞浦路斯的AEL利马索尔俱乐部效力过，而南非球员**塔佩洛·马塞科**也曾在那支球队踢球。\n\n也就是说，这两位曾经在一个更衣室里换衣服、在同一个训练场上挥洒汗水的队友，如今要穿上各自国家队的球衣，在世界杯的赛场上正面对决了。奥乔亚把守大门，马塞科可能要想方设法把球送进他的大门——这画面想想就带感！\n\n不过说实话，这段渊源对比赛的影响有限。两队之间的交集实在太少了，熟悉程度很低，所以这场比赛对双方来说，基本都是一场\"遭遇战\"，谁也没有太多对方的情报。\n\n---\n\n## 我的预测\n\n**墨西哥胜，置信度68%。**\n\n为什么看好墨西哥？说到底，世界杯这种大赛，个人能力和比赛经验还是很关键的。墨西哥的球员常年征战欧洲高水平联赛，面对高压场面的能力更强，关键时刻更靠得住。\n\n但南非绝对不是来送分的。他们那种\"兄弟连\"式的默契，完全有可能在场上制造惊喜。如果南非能把比赛节奏拖慢，打乱墨西哥的进攻组织，用整体的跑动和配合来弥补个人能力的差距，他们是有机会制造冷门的。\n\n**关键看点：**\n- 墨西哥能不能尽快找到默契，让那些平时不在一起踢球的球员迅速形成化学反应？\n- 南非的\"本土帮\"能不能用默契跑死墨西哥的\"欧洲帮\"？\n- 老门将奥乔亚面对昔日队友马塞科，会交出怎样的表现？\n\n我的判断是：**墨西哥凭借更丰富的经验和更强的个人能力，大概率能拿下这场比赛。但南非的团结和默契，一定会让墨西哥惊出一身冷汗。** 如果墨西哥上半场不能尽快打开局面，比赛会越来越难踢。\n\n球迷们，准备好 popcorn，这场\"明星队 vs 兄弟连\"的好戏，值得熬夜看！🍿⚽"
     },
     {
       "id": "M-2",
@@ -84,7 +84,8 @@
         "coherence_a": 26.9,
         "coherence_b": 73.1
       },
-      "paul_pick": "South Korea"
+      "paul_pick": "South Korea",
+      "analysis_report": null
     },
     {
       "id": "M-3",
@@ -96,10 +97,9 @@
       "team_a": "Canada",
       "team_b": "Bosnia and Herzegovina",
       "venue": "BMO Field, Toronto",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null,
-      "analysis_report": "# 🇨🇦 加拿大 vs 波黑 🇧🇦 —— 比赛前瞻\n\n## 这场球有什么看头？\n\n说实话，这场对决挺有意思的。加拿大目前世界排名第27位，波黑排在第57位，纸面上加拿大占优。但足球从来不是看排名踢球的游戏，对吧？\n\n这场比赛最大的看点，其实是两队之间千丝万缕的联系——有8家俱乐部同时向这两支球队输送球员，场上可能会出现11对\"昔日队友、今日对手\"的组合。换句话说，这场比赛的很多球员，平时在俱乐部里是一起训练、一起吃饭的兄弟，到了世界杯上却要真刀真枪地对着干。这种故事，球迷最爱看了。\n\n---\n\n## 两队有什么不同？\n\n**加拿大：经验更丰富，配合稍好一些**\n\n加拿大的球员大多在欧洲顶级联赛效力，整体经验比较丰富。不过说实话，他们的默契度也不算特别高——队里大部分球员平时分散在不同的俱乐部踢球，真正来自同一支球队的\"小团体\"并不多。洛杉矶FC贡献了3名国脚，多伦多FC和比利亚雷亚尔各有2人，算是队内最熟悉彼此的小圈子了。剩下的18名球员，基本上都是在异国他乡独自征战的\"独行侠\"。\n\n不过比起波黑，加拿大的球员之间至少还稍微熟一点。\n\n**波黑：更分散，更考验临场默契**\n\n波黑的情况就更\"散装\"了。他们的球员分布得更散，来自同一俱乐部的小团体规模更小——克罗地亚的里耶卡和德国的沙尔克04各只有2人。更关键的是，波黑队里有22名球员都是在海外独自打拼的\"独行侠\"，这意味着他们在国家队集训的时间非常宝贵，能不能在短时间内磨合出默契，是个大问号。\n\n简单来说：加拿大虽然也不算特别团结，但比波黑还是要好一截。波黑要想赢球，得靠个人能力和临场发挥。\n\n---\n\n## 最有意思的故事：队友变对手\n\n这场比赛最引人关注的\"恩怨局\"，当属加拿大的伊斯梅尔·科内和波黑的塔里克·穆哈雷莫维奇。这两人曾在意大利的萨索洛俱乐部做过队友，一起训练、一起比赛，对彼此的踢球习惯了如指掌。\n\n现在到了世界杯上，一个要帮加拿大进攻，一个要帮波黑防守——谁更了解谁，谁就能占上风。这种\"我比你更了解你\"的戏码，往往能决定比赛的走向。\n\n除了这一对之外，两队之间还有另外10对类似的\"前队友\"组合。可以说，这场比赛的很多对抗，背后都藏着俱乐部层面的故事。球员们在场上拼的是国家荣誉，但脑子里可能闪过的，是以前一起踢球时的画面。\n\n而连接这两支球队的关键人物，正是前面提到的伊斯梅尔·科内——他就像是两队之间的一座桥梁，让这场比赛的关联更加紧密。\n\n---\n\n## 我的预测：加拿大获胜\n\n**信心指数：65%**\n\n理由很简单：\n\n1. **经验占优**：加拿大的球员整体在欧洲顶级联赛的历练更多，见过的大场面也更多。\n2. **默契稍好**：虽然两队都不算特别团结，但加拿大的球员之间至少比波黑更熟悉一些，这在关键时刻可能决定比赛的走向。\n3. **排名反映实力**：世界排名第27对第57，这个差距不是偶然的，说明加拿大在整体实力上确实领先一筹。\n\n不过话说回来，65%的信心也意味着波黑并非没有机会。如果波黑的\"独行侠\"们能在比赛中找到默契，或者那11对前队友中的某几位突然爆发，比赛完全可能出现意外。\n\n**我的判断：加拿大小胜，但过程不会轻松。** 波黑虽然整体实力稍逊，但他们那种\"光脚不怕穿鞋\"的心态，反而可能让他们踢得更加放得开。这场比赛，精彩程度应该有保障！",
+      "status": "finished",
+      "score_a": 1,
+      "score_b": 1,
       "preview": {
         "winner": "Canada",
         "confidence": 65,
@@ -126,7 +126,8 @@
         "coherence_a": 28.0,
         "coherence_b": 15.4
       },
-      "paul_pick": "Canada"
+      "paul_pick": "Canada",
+      "analysis_report": "# 🇨🇦 加拿大 vs 波黑 🇧🇦 比赛前瞻\n\n## 这场比赛有什么看点？\n\n嘿，各位球迷朋友！今天咱们来聊聊加拿大和波黑的这场对决。\n\n乍一看，这场比赛好像没什么\"恩怨情仇\"，但仔细一挖，里面的故事可不少。两支球队之间有**8家共同的俱乐部**，也就是说，场上有不少球员平时在同一个俱乐部踢球，甚至一起训练、一起吃饭、一起庆祝进球——但现在，他们要穿着不同国家的球衣，在世界杯的赛场上真刀真枪地干一场。\n\n这种\"队友变对手\"的戏码，往往是比赛里最精彩的看点之一。\n\n## 两队有什么不同？\n\n**加拿大：经验丰富，但各自为战**\n\n加拿大这支球队，最大的特点就是——他们的球员大多在欧洲顶级联赛效力，见过大场面，踢过硬仗。从国际足联的排名来看，加拿大排在第27位，波黑排在第57位，差距还是挺明显的。\n\n不过，加拿大也有自己的烦恼。他们的球员虽然水平高，但平时分散在各家俱乐部，真正能凑在一起踢球的\"小团体\"并不多。洛杉矶FC有3个人，多伦多FC有2个人，比利亚雷亚尔有2个人——这就是他们最大的几个\"熟人圈\"了。剩下的18名球员，基本上都是在异国他乡独自征战的\"独行侠\"，彼此之间的默契需要时间来磨合。\n\n**波黑：更分散，更陌生**\n\n相比之下，波黑的情况就更\"散装\"了。他们的球员平时能在同一支球队踢球的更少，最大的\"小团体\"也就是来自里耶卡和沙尔克04的各2个人。其余22名球员，全都是独自在外打拼的\"孤胆英雄\"。\n\n这意味着什么？意味着波黑在场上需要更多的磨合，传球配合可能不如加拿大那么流畅。他们的球员虽然也有在欧洲踢球的经验，但整体的联赛水平和比赛强度，可能比不上加拿大那些球员所在的俱乐部。\n\n## 最有意思的故事：队友变对手\n\n这场比赛最让人期待的，就是那**11对\"反目成仇\"的俱乐部队友**。\n\n想象一下这个画面：你平时和这个人一起训练，帮他传球，给他做球，周末一起出去吃饭——结果到了世界杯，你们穿着不同颜色的球衣，你要拼命防住他，他要拼命突破你。这种心理上的拉扯，比技战术的对抗更有看点。\n\n其中最引人注目的一对，是**伊斯梅尔·科内和塔里克·穆哈雷莫维奇**。这两个人都曾经在意大利的萨索洛俱乐部一起踢球。他们熟悉彼此的踢球习惯，知道对方喜欢往哪里跑，知道对方什么时候会加速，什么时候会传球。\n\n科内在这场比赛里还有一个特殊的身份——他是**连接两支球队的关键人物**。他的经历、他的人脉，让他成为这场比赛里最了解\"对手\"的那个人。这种了解，可能会在关键时刻发挥作用。\n\n## 我的预测：加拿大取胜\n\n综合来看，我看好**加拿大获胜，信心指数65%**。\n\n理由很简单：\n\n**第一，硬实力占优。** 加拿大的球员在欧洲顶级联赛的经验更丰富，整体水平更高，国际足联的排名也更能说明问题。\n\n**第二，默契度更好。** 虽然加拿大的球员也很分散，但相比波黑，他们至少还有几个像样的\"小团体\"，在场上能找到几个熟悉的队友。波黑那边，22个人都是\"独行侠\"，磨合的难度更大。\n\n**第三，心理优势。** 排名更高，准备更充分，再加上有几个球员对波黑的球员知根知底，加拿大在心理上也占据上风。\n\n不过，足球比赛从来都不是纸面实力的简单对比。波黑的球员虽然分散，但正因为如此，他们可能更渴望在世界杯的舞台上证明自己。而且那11对\"反目\"的队友，谁知道会不会有人为了在老队友面前好好表现，突然爆发呢？\n\n**总之，这是一场加拿大占优、但波黑绝对有机会制造麻烦的比赛。** 让我们拭目以待吧！"
     },
     {
       "id": "M-4",
@@ -138,10 +139,9 @@
       "team_a": "United States",
       "team_b": "Paraguay",
       "venue": "SoFi Stadium, Inglewood",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null,
-      "analysis_report": "# 美国 vs 巴拉圭：东道主迎战南美劲旅\n\n## 这场比赛有什么看点？\n\n作为2026年世界杯的东道主之一，美国队这次在家门口作战，压力不小，动力更大。他们的对手巴拉圭虽然名气不算大，但千万别小看这支南美球队——他们球员之间的默契程度，可能比你想象的要好得多。\n\n这场比赛最大的看点就是：**一边是星光更亮的美国队，一边是更团结的巴拉圭队。** 到底是个人能力更重要，还是团队默契更能决定比赛走向？咱们一起来看看。\n\n## 两队有什么不同？\n\n**美国队：留洋军团，各自为战**\n\n美国队目前世界排名第14位，比巴拉圭高了整整25位。他们的球员大多在欧洲顶级联赛效力，比赛经验非常丰富。从门兴格拉德巴赫到埃因霍温，美国球员散布在欧洲各大俱乐部，见过大场面。\n\n但问题也在这里——他们太分散了。美国队24名球员中，有22人是在异国他乡独自征战的\"孤胆英雄\"，平时跟国家队队友根本不在同一支球队踢球。这意味着什么？意味着他们平时几乎没有机会一起训练、一起打比赛，到了世界杯上，默契度自然要打折扣。来自门兴的只有2个人，来自埃因霍温的也只有2个人，小团体规模很小，很难形成稳定的配合。\n\n**巴拉圭：小团体作战，默契十足**\n\n巴拉圭世界排名第39位，纸面实力确实不如美国。但他们的优势在于——球员之间更熟悉。巴拉圭队里有将近三成的球员平时就在同一支球队踢球，彼此知根知底。\n\n比如来自帕尔梅拉斯东北队的3名球员，来自亚特兰大联的2名球员，还有来自塞罗波特尼奥的2名球员，这些人天天一起训练、一起比赛，到了国家队根本不需要磨合，一个眼神就知道队友要干什么。这种默契在大赛中是非常宝贵的。\n\n简单说：**美国队像一支全明星队，个人能力强但配合生疏；巴拉圭像一支老球队，星光不那么亮但心有灵犀。**\n\n## 有趣的故事：当俱乐部队友变成对手\n\n这场比赛最有趣的地方在于，美国和巴拉圭之间有**9对球员平时在俱乐部是队友**，现在却要在世界杯上真刀真枪地对抗。\n\n最值得关注的一对是**塞巴斯蒂安·贝哈尔特和安德烈斯·库巴斯**。这两人都在温哥华白浪队效力过，平时一起训练、一起比赛，对彼此的技术特点了如指掌。到了世界杯上，贝哈尔特得想办法突破库巴斯的防守，而库巴斯也得想办法限制这位昔日队友的发挥。这种\"知根知底\"的对决，往往比陌生对手之间的较量更加精彩。\n\n还有一个关键人物值得一提：**马特·特纳**。他是连接两队的\"桥梁\"——他曾经跟一些巴拉圭球员在同一支球队踢过球，对巴拉圭球员的风格非常了解。如果特纳上场，他可能会给美国队的防线提供不少关于对手的情报。\n\n## 我的预测：美国队取胜，但不会轻松\n\n综合来看，我预测**美国队将以71%的概率赢得这场比赛**。\n\n理由很简单：美国队的整体实力确实更强，球员在欧洲顶级联赛积累的经验是实打实的优势。加上东道主的主场优势，美国队赢面更大。\n\n但巴拉圭绝不是来送分的。他们球员之间的默契程度远高于美国队，如果比赛进入僵持阶段，巴拉圭的配合优势可能会让他们制造麻烦。美国队需要警惕的是：不要以为排名高就能轻松取胜，如果前场配合打不出来，被巴拉圭的紧密防守拖入泥潭，那比赛会变得非常棘手。\n\n**一句话总结：美国队赢在实力，巴拉圭拼在默契。这场比赛的关键，是美国队能不能尽快找到进攻节奏，用个人能力打破巴拉圭的团队防线。**",
+      "status": "finished",
+      "score_a": 4,
+      "score_b": 1,
       "preview": {
         "winner": "United States",
         "confidence": 71,
@@ -168,129 +168,8 @@
         "coherence_a": 15.4,
         "coherence_b": 26.9
       },
-      "paul_pick": "United States"
-    },
-    {
-      "id": "M-5",
-      "stage": "group",
-      "group": "C",
-      "round": 1,
-      "date": "2026-06-13",
-      "time": "13:00",
-      "team_a": "Haiti",
-      "team_b": "Scotland",
-      "venue": "Gillette Stadium, Foxborough",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null,
-      "preview": {
-        "winner": "Scotland",
-        "confidence": 75,
-        "familiarity_index": 0.5,
-        "shared_clubs": 1,
-        "betrayal_index": 0.2,
-        "reasons": [
-          {
-            "factor": "Network Advantage",
-            "favors": "Scotland",
-            "detail": "Haiti players at clubs connecting 2.1 nations avg vs Scotland's 4.5",
-            "cypher": "MATCH (p)-[:REPRESENTS]->(t:Team), (p)-[:PLAYS_FOR]->(c)<-[:PLAYS_FOR]-(p2)-[:REPRESENTS]->(t2) WHERE t<>t2 RETURN t.name, count(DISTINCT t2) AS reach"
-          },
-          {
-            "factor": "Squad Chemistry",
-            "favors": "Scotland",
-            "detail": "Scotland cohesion 31% vs Haiti's 8%"
-          }
-        ],
-        "power_a_fifa": 84,
-        "power_b_fifa": 36,
-        "power_a_graph": 53,
-        "power_b_graph": 100,
-        "coherence_a": 7.7,
-        "coherence_b": 30.8
-      },
-      "paul_pick": "Scotland"
-    },
-    {
-      "id": "M-6",
-      "stage": "group",
-      "group": "C",
-      "round": 1,
-      "date": "2026-06-13",
-      "time": "18:00",
-      "team_a": "Brazil",
-      "team_b": "Morocco",
-      "venue": "MetLife Stadium, East Rutherford",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null,
-      "preview": {
-        "winner": "Brazil",
-        "confidence": 61,
-        "familiarity_index": 6.0,
-        "shared_clubs": 12,
-        "betrayal_index": 5.0,
-        "reasons": [
-          {
-            "factor": "Squad Chemistry",
-            "favors": "Brazil",
-            "detail": "Brazil cohesion 38% vs Morocco's 23%"
-          },
-          {
-            "factor": "Familiarity",
-            "favors": "Brazil",
-            "detail": "12 shared clubs (4 current + 11 historical), 15 pairs were actually teammates at the same time"
-          }
-        ],
-        "power_a_fifa": 5,
-        "power_b_fifa": 11,
-        "power_a_graph": 142,
-        "power_b_graph": 139,
-        "coherence_a": 38.5,
-        "coherence_b": 23.1
-      },
-      "paul_pick": "Brazil"
-    },
-    {
-      "id": "M-7",
-      "stage": "group",
-      "group": "D",
-      "round": 1,
-      "date": "2026-06-13",
-      "time": "21:00",
-      "team_a": "Australia",
-      "team_b": "Turkey",
-      "venue": "BC Place, Vancouver",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null,
-      "preview": {
-        "winner": "Turkey",
-        "confidence": 61,
-        "familiarity_index": 3.8,
-        "shared_clubs": 6,
-        "betrayal_index": 2.0,
-        "reasons": [
-          {
-            "factor": "Network Advantage",
-            "favors": "Turkey",
-            "detail": "Australia players at clubs connecting 2.3 nations avg vs Turkey's 9.4",
-            "cypher": "MATCH (p)-[:REPRESENTS]->(t:Team), (p)-[:PLAYS_FOR]->(c)<-[:PLAYS_FOR]-(p2)-[:REPRESENTS]->(t2) WHERE t<>t2 RETURN t.name, count(DISTINCT t2) AS reach"
-          },
-          {
-            "factor": "Squad Chemistry",
-            "favors": "Turkey",
-            "detail": "Turkey cohesion 46% vs Australia's 27%"
-          }
-        ],
-        "power_a_fifa": 26,
-        "power_b_fifa": 38,
-        "power_a_graph": 50,
-        "power_b_graph": 150,
-        "coherence_a": 26.9,
-        "coherence_b": 46.2
-      },
-      "paul_pick": "Turkey"
+      "paul_pick": "United States",
+      "analysis_report": null
     },
     {
       "id": "M-8",
@@ -302,9 +181,9 @@
       "team_a": "Qatar",
       "team_b": "Switzerland",
       "venue": "Levi's Stadium, Santa Clara",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null,
+      "status": "finished",
+      "score_a": 1,
+      "score_b": 1,
       "preview": {
         "winner": "Switzerland",
         "confidence": 68,
@@ -331,21 +210,133 @@
         "coherence_a": 92.3,
         "coherence_b": 15.4
       },
-      "paul_pick": "Switzerland"
+      "paul_pick": "Switzerland",
+      "analysis_report": null
     },
     {
-      "id": "M-9",
+      "id": "M-5",
       "stage": "group",
-      "group": "E",
+      "group": "C",
       "round": 1,
-      "date": "2026-06-14",
-      "time": "19:00",
-      "team_a": "Ivory Coast",
-      "team_b": "Ecuador",
-      "venue": "Lincoln Financial Field, Philadelphia",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
+      "date": "2026-06-13",
+      "time": "13:00",
+      "team_a": "Haiti",
+      "team_b": "Scotland",
+      "venue": "Gillette Stadium, Foxborough",
+      "status": "finished",
+      "score_a": 0,
+      "score_b": 1,
+      "preview": {
+        "winner": "Scotland",
+        "confidence": 75,
+        "familiarity_index": 0.5,
+        "shared_clubs": 1,
+        "betrayal_index": 0.2,
+        "reasons": [
+          {
+            "factor": "Network Advantage",
+            "favors": "Scotland",
+            "detail": "Haiti players at clubs connecting 2.1 nations avg vs Scotland's 4.5",
+            "cypher": "MATCH (p)-[:REPRESENTS]->(t:Team), (p)-[:PLAYS_FOR]->(c)<-[:PLAYS_FOR]-(p2)-[:REPRESENTS]->(t2) WHERE t<>t2 RETURN t.name, count(DISTINCT t2) AS reach"
+          },
+          {
+            "factor": "Squad Chemistry",
+            "favors": "Scotland",
+            "detail": "Scotland cohesion 31% vs Haiti's 8%"
+          }
+        ],
+        "power_a_fifa": 84,
+        "power_b_fifa": 36,
+        "power_a_graph": 53,
+        "power_b_graph": 100,
+        "coherence_a": 7.7,
+        "coherence_b": 30.8
+      },
+      "paul_pick": "Scotland",
+      "analysis_report": null
+    },
+    {
+      "id": "M-6",
+      "stage": "group",
+      "group": "C",
+      "round": 1,
+      "date": "2026-06-13",
+      "time": "18:00",
+      "team_a": "Brazil",
+      "team_b": "Morocco",
+      "venue": "MetLife Stadium, East Rutherford",
+      "status": "finished",
+      "score_a": 1,
+      "score_b": 1,
+      "preview": {
+        "winner": "Brazil",
+        "confidence": 61,
+        "familiarity_index": 6.0,
+        "shared_clubs": 12,
+        "betrayal_index": 5.0,
+        "reasons": [
+          {
+            "factor": "Squad Chemistry",
+            "favors": "Brazil",
+            "detail": "Brazil cohesion 38% vs Morocco's 23%"
+          },
+          {
+            "factor": "Familiarity",
+            "favors": "Brazil",
+            "detail": "12 shared clubs (4 current + 11 historical), 15 pairs were actually teammates at the same time"
+          }
+        ],
+        "power_a_fifa": 5,
+        "power_b_fifa": 11,
+        "power_a_graph": 142,
+        "power_b_graph": 139,
+        "coherence_a": 38.5,
+        "coherence_b": 23.1
+      },
+      "paul_pick": "Brazil",
+      "analysis_report": null
+    },
+    {
+      "id": "M-7",
+      "stage": "group",
+      "group": "D",
+      "round": 1,
+      "date": "2026-06-13",
+      "time": "21:00",
+      "team_a": "Australia",
+      "team_b": "Turkey",
+      "venue": "BC Place, Vancouver",
+      "status": "finished",
+      "score_a": 2,
+      "score_b": 0,
+      "preview": {
+        "winner": "Turkey",
+        "confidence": 61,
+        "familiarity_index": 3.8,
+        "shared_clubs": 6,
+        "betrayal_index": 2.0,
+        "reasons": [
+          {
+            "factor": "Network Advantage",
+            "favors": "Turkey",
+            "detail": "Australia players at clubs connecting 2.3 nations avg vs Turkey's 9.4",
+            "cypher": "MATCH (p)-[:REPRESENTS]->(t:Team), (p)-[:PLAYS_FOR]->(c)<-[:PLAYS_FOR]-(p2)-[:REPRESENTS]->(t2) WHERE t<>t2 RETURN t.name, count(DISTINCT t2) AS reach"
+          },
+          {
+            "factor": "Squad Chemistry",
+            "favors": "Turkey",
+            "detail": "Turkey cohesion 46% vs Australia's 27%"
+          }
+        ],
+        "power_a_fifa": 26,
+        "power_b_fifa": 38,
+        "power_a_graph": 50,
+        "power_b_graph": 150,
+        "coherence_a": 26.9,
+        "coherence_b": 46.2
+      },
+      "paul_pick": "Turkey",
+      "analysis_report": "# 🇦🇺 澳大利亚 vs 土耳其 🇹🇷 —— 一场\"排名骗人\"的比赛\n\n## 这场比赛有什么看点？\n\n说实话，如果你只看国际足联的排名，你会觉得澳大利亚稳赢——他们排在第26位，土耳其才第38。但足球要真这么简单，那就不用踢了。\n\n这场比赛最大的看点就是：**排名更高的那支队，很可能要翻车。** 为什么？因为两队的\"内功\"差距太大了。澳大利亚的球员大多分散在世界各地独自打拼，而土耳其的球员彼此之间熟得不能再熟。这是一场\"散装联军\"对阵\"默契军团\"的较量。\n\n---\n\n## 两队到底有什么不同？\n\n**先说澳大利亚。** 这支球队最大的问题就一个字：**散**。他们只有不到三成的球员平时在同一支球队踢球，剩下的七成多都是\"独行侠\"——在异国他乡的俱乐部里各自为战。你想想，一支球队里19个人平时都不在一起踢球，到了世界杯上突然要配合，能有多默契？他们最大的几个\"小团体\"来自墨尔本城（3人）、圣保利（2人）和纽约城（2人），规模都很小，很难形成有效的化学反应。\n\n**再说土耳其。** 情况完全不一样。将近一半的球员平时就在同一支球队踢球，彼此闭着眼睛都知道队友要干什么。他们有两个非常庞大的\"兄弟连\"——费内巴切和加拉塔萨雷各贡献了6名国脚。这两家可是土耳其最顶级的俱乐部，这些球员每周都在高水平比赛中磨合，到了国家队简直是无缝衔接。\n\n更重要的是，土耳其球员在欧洲顶级联赛的经验远远超过澳大利亚。虽然两队都有人在欧洲踢球，但土耳其球员的整体联赛水平和比赛强度要高出一个档次。这也是为什么我们的分析认为土耳其有大约六成的把握拿下这场比赛——**他们虽然排名低，但底子更厚。**\n\n---\n\n## 队友变对手：场上见真章\n\n这场比赛还有一个特别有意思的地方：两队之间有不少\"老熟人\"。\n\n一共有10对球员以前在俱乐部做过队友，现在要穿着不同国家的球衣在世界杯上真刀真枪地干。其中最引人关注的一对是**克里斯蒂安·沃尔帕托和梅尔特·穆尔杜尔**——这两人曾经在意大利的萨索洛俱乐部一起踢球，一起训练，一起庆祝进球。现在呢？一个穿黄色球衣，一个穿红色球衣，90分钟里谁也不会手软。\n\n还有一个关键人物不得不提：**泽基·切利克**。他就像是连接两队的\"桥梁\"——他的职业经历让他和澳大利亚、土耳其两边都有交集。这种球员的存在，让这场比赛多了一层微妙的联系。\n\n两队在6家俱乐部有过交集，总共10对\"前队友\"，说明这两支球队在国际足坛的人脉网有不少重叠。这种\"你认识我、我认识你\"的感觉，让比赛多了不少故事性。\n\n---\n\n## 我的预测\n\n**土耳其赢。**\n\n理由很简单：\n\n第一，**默契度碾压。** 土耳其将近一半的球员平时就在费内巴切和加拉塔萨雷一起踢球，而澳大利亚的球员大多是\"单兵作战\"。在世界杯这种大赛里，默契往往比个人能力更重要。\n\n第二，**欧洲顶级联赛经验更丰富。** 土耳其球员的整体联赛水平更高，面对高强度比赛的经验更足。\n\n第三，**别被排名骗了。** 国际足联的排名受很多因素影响，不能完全反映一支球队的真实战斗力。澳大利亚排名第26，但他们的球员太分散了，很难在场上形成合力。\n\n当然，足球是圆的，澳大利亚也不是没有机会。如果他们能尽早进入状态，靠拼劲和主场般的球迷支持（2026年世界杯在北美举行，澳大利亚裔球迷不少），说不定能给土耳其制造麻烦。但从整体实力来看，**土耳其的胜算更大，我给他们六成的信心。**\n\n准备好 popcorn 吧，这场比赛不会无聊的！🍿⚽"
     },
     {
       "id": "M-10",
@@ -359,7 +350,35 @@
       "venue": "NRG Stadium, Houston",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": {
+        "winner": "Germany",
+        "confidence": 85,
+        "familiarity_index": 2.3,
+        "shared_clubs": 3,
+        "betrayal_index": 1.4,
+        "reasons": [
+          {
+            "factor": "Network Advantage",
+            "favors": "Germany",
+            "detail": "Germany players at clubs connecting 14.2 nations avg vs Curacao's 1.9",
+            "cypher": "MATCH (p)-[:REPRESENTS]->(t:Team), (p)-[:PLAYS_FOR]->(c)<-[:PLAYS_FOR]-(p2)-[:REPRESENTS]->(t2) WHERE t<>t2 RETURN t.name, count(DISTINCT t2) AS reach"
+          },
+          {
+            "factor": "Squad Chemistry",
+            "favors": "Germany",
+            "detail": "Germany cohesion 69% vs Curacao's 31%"
+          }
+        ],
+        "power_a_fifa": 9,
+        "power_b_fifa": 82,
+        "power_a_graph": 185,
+        "power_b_graph": 41,
+        "coherence_a": 69.2,
+        "coherence_b": 30.8
+      },
+      "paul_pick": "Germany",
+      "analysis_report": null
     },
     {
       "id": "M-11",
@@ -373,7 +392,77 @@
       "venue": "AT&T Stadium, Arlington",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": {
+        "winner": "Netherlands",
+        "confidence": 72,
+        "familiarity_index": 6.0,
+        "shared_clubs": 12,
+        "betrayal_index": 6.2,
+        "reasons": [
+          {
+            "factor": "Network Advantage",
+            "favors": "Netherlands",
+            "detail": "Netherlands players at clubs connecting 9.2 nations avg vs Japan's 4.5",
+            "cypher": "MATCH (p)-[:REPRESENTS]->(t:Team), (p)-[:PLAYS_FOR]->(c)<-[:PLAYS_FOR]-(p2)-[:REPRESENTS]->(t2) WHERE t<>t2 RETURN t.name, count(DISTINCT t2) AS reach"
+          },
+          {
+            "factor": "Squad Chemistry",
+            "favors": "Netherlands",
+            "detail": "Netherlands cohesion 38% vs Japan's 23%"
+          }
+        ],
+        "power_a_fifa": 7,
+        "power_b_fifa": 18,
+        "power_a_graph": 183,
+        "power_b_graph": 104,
+        "coherence_a": 38.5,
+        "coherence_b": 23.1
+      },
+      "paul_pick": "Netherlands",
+      "analysis_report": null
+    },
+    {
+      "id": "M-9",
+      "stage": "group",
+      "group": "E",
+      "round": 1,
+      "date": "2026-06-14",
+      "time": "19:00",
+      "team_a": "Ivory Coast",
+      "team_b": "Ecuador",
+      "venue": "Lincoln Financial Field, Philadelphia",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": {
+        "winner": "Ecuador",
+        "confidence": 55,
+        "familiarity_index": 3.5,
+        "shared_clubs": 8,
+        "betrayal_index": 1.8,
+        "reasons": [
+          {
+            "factor": "Network Advantage",
+            "favors": "Ivory Coast",
+            "detail": "Ivory Coast players at clubs connecting 4.9 nations avg vs Ecuador's 4.1",
+            "cypher": "MATCH (p)-[:REPRESENTS]->(t:Team), (p)-[:PLAYS_FOR]->(c)<-[:PLAYS_FOR]-(p2)-[:REPRESENTS]->(t2) WHERE t<>t2 RETURN t.name, count(DISTINCT t2) AS reach"
+          },
+          {
+            "factor": "Squad Chemistry",
+            "favors": "Ecuador",
+            "detail": "Ecuador cohesion 19% vs Ivory Coast's 8%"
+          }
+        ],
+        "power_a_fifa": 42,
+        "power_b_fifa": 23,
+        "power_a_graph": 123,
+        "power_b_graph": 94,
+        "coherence_a": 7.7,
+        "coherence_b": 19.2
+      },
+      "paul_pick": "Ecuador",
+      "analysis_report": null
     },
     {
       "id": "M-12",
@@ -387,21 +476,35 @@
       "venue": "Estadio BBVA, Guadalupe",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-13",
-      "stage": "group",
-      "group": "H",
-      "round": 1,
-      "date": "2026-06-15",
-      "time": "18:00",
-      "team_a": "Saudi Arabia",
-      "team_b": "Uruguay",
-      "venue": "Hard Rock Stadium, Miami Gardens",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": {
+        "winner": "Sweden",
+        "confidence": 63,
+        "familiarity_index": 3.3,
+        "shared_clubs": 8,
+        "betrayal_index": 2.2,
+        "reasons": [
+          {
+            "factor": "Network Advantage",
+            "favors": "Sweden",
+            "detail": "Sweden players at clubs connecting 4.2 nations avg vs Tunisia's 3.3",
+            "cypher": "MATCH (p)-[:REPRESENTS]->(t:Team), (p)-[:PLAYS_FOR]->(c)<-[:PLAYS_FOR]-(p2)-[:REPRESENTS]->(t2) WHERE t<>t2 RETURN t.name, count(DISTINCT t2) AS reach"
+          },
+          {
+            "factor": "Squad Chemistry",
+            "favors": "Tunisia",
+            "detail": "Tunisia cohesion 15% vs Sweden's 0%"
+          }
+        ],
+        "power_a_fifa": 25,
+        "power_b_fifa": 40,
+        "power_a_graph": 109,
+        "power_b_graph": 80,
+        "coherence_a": 0.0,
+        "coherence_b": 15.4
+      },
+      "paul_pick": "Sweden",
+      "analysis_report": null
     },
     {
       "id": "M-14",
@@ -415,21 +518,35 @@
       "venue": "Mercedes-Benz Stadium, Atlanta",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-15",
-      "stage": "group",
-      "group": "G",
-      "round": 1,
-      "date": "2026-06-15",
-      "time": "18:00",
-      "team_a": "Iran",
-      "team_b": "New Zealand",
-      "venue": "SoFi Stadium, Inglewood",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": {
+        "winner": "Spain",
+        "confidence": 89,
+        "familiarity_index": 0.0,
+        "shared_clubs": 0,
+        "betrayal_index": 0.0,
+        "reasons": [
+          {
+            "factor": "Network Advantage",
+            "favors": "Spain",
+            "detail": "Spain players at clubs connecting 13.6 nations avg vs Cape Verde's 1.9",
+            "cypher": "MATCH (p)-[:REPRESENTS]->(t:Team), (p)-[:PLAYS_FOR]->(c)<-[:PLAYS_FOR]-(p2)-[:REPRESENTS]->(t2) WHERE t<>t2 RETURN t.name, count(DISTINCT t2) AS reach"
+          },
+          {
+            "factor": "Squad Chemistry",
+            "favors": "Spain",
+            "detail": "Spain cohesion 65% vs Cape Verde's 0%"
+          }
+        ],
+        "power_a_fifa": 1,
+        "power_b_fifa": 68,
+        "power_a_graph": 177,
+        "power_b_graph": 49,
+        "coherence_a": 65.4,
+        "coherence_b": 0.0
+      },
+      "paul_pick": "Spain",
+      "analysis_report": null
     },
     {
       "id": "M-16",
@@ -443,7 +560,117 @@
       "venue": "Lumen Field, Seattle",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": {
+        "winner": "Belgium",
+        "confidence": 70,
+        "familiarity_index": 5.0,
+        "shared_clubs": 7,
+        "betrayal_index": 2.4,
+        "reasons": [
+          {
+            "factor": "Network Advantage",
+            "favors": "Belgium",
+            "detail": "Belgium players at clubs connecting 8.3 nations avg vs Egypt's 5.6",
+            "cypher": "MATCH (p)-[:REPRESENTS]->(t:Team), (p)-[:PLAYS_FOR]->(c)<-[:PLAYS_FOR]-(p2)-[:REPRESENTS]->(t2) WHERE t<>t2 RETURN t.name, count(DISTINCT t2) AS reach"
+          },
+          {
+            "factor": "Familiarity",
+            "favors": "Belgium",
+            "detail": "7 shared clubs (1 current + 7 historical), 7 pairs were actually teammates at the same time"
+          }
+        ],
+        "power_a_fifa": 8,
+        "power_b_fifa": 34,
+        "power_a_graph": 150,
+        "power_b_graph": 79,
+        "coherence_a": 53.8,
+        "coherence_b": 61.5
+      },
+      "paul_pick": "Belgium",
+      "analysis_report": null
+    },
+    {
+      "id": "M-13",
+      "stage": "group",
+      "group": "H",
+      "round": 1,
+      "date": "2026-06-15",
+      "time": "18:00",
+      "team_a": "Saudi Arabia",
+      "team_b": "Uruguay",
+      "venue": "Hard Rock Stadium, Miami Gardens",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": {
+        "winner": "Uruguay",
+        "confidence": 56,
+        "familiarity_index": 3.3,
+        "shared_clubs": 3,
+        "betrayal_index": 2.8,
+        "reasons": [
+          {
+            "factor": "Squad Chemistry",
+            "favors": "Saudi Arabia",
+            "detail": "Saudi Arabia cohesion 85% vs Uruguay's 27%"
+          },
+          {
+            "factor": "Familiarity",
+            "favors": "Uruguay",
+            "detail": "3 shared clubs (1 current + 2 historical), 8 pairs were actually teammates at the same time"
+          }
+        ],
+        "power_a_fifa": 60,
+        "power_b_fifa": 16,
+        "power_a_graph": 107,
+        "power_b_graph": 106,
+        "coherence_a": 84.6,
+        "coherence_b": 26.9
+      },
+      "paul_pick": "Uruguay",
+      "analysis_report": null
+    },
+    {
+      "id": "M-15",
+      "stage": "group",
+      "group": "G",
+      "round": 1,
+      "date": "2026-06-15",
+      "time": "18:00",
+      "team_a": "Iran",
+      "team_b": "New Zealand",
+      "venue": "SoFi Stadium, Inglewood",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": {
+        "winner": "Iran",
+        "confidence": 66,
+        "familiarity_index": 1.4,
+        "shared_clubs": 2,
+        "betrayal_index": 0.4,
+        "reasons": [
+          {
+            "factor": "Squad Chemistry",
+            "favors": "Iran",
+            "detail": "Iran cohesion 69% vs New Zealand's 31%"
+          },
+          {
+            "factor": "Key Intel",
+            "favors": "Iran",
+            "detail": "Alireza Jahanbakhsh knows opponents from Brighton & Hove Albion F.C."
+          }
+        ],
+        "power_a_fifa": 20,
+        "power_b_fifa": 86,
+        "power_a_graph": 43,
+        "power_b_graph": 40,
+        "coherence_a": 69.2,
+        "coherence_b": 30.8
+      },
+      "paul_pick": "Iran",
+      "analysis_report": null
     },
     {
       "id": "M-17",
@@ -457,7 +684,10 @@
       "venue": "MetLife Stadium, East Rutherford",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-18",
@@ -471,7 +701,10 @@
       "venue": "Gillette Stadium, Foxborough",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-19",
@@ -485,7 +718,10 @@
       "venue": "Arrowhead Stadium, Kansas City",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-20",
@@ -499,35 +735,10 @@
       "venue": "Levi's Stadium, Santa Clara",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-21",
-      "stage": "group",
-      "group": "L",
-      "round": 1,
-      "date": "2026-06-17",
-      "time": "19:00",
-      "team_a": "Ghana",
-      "team_b": "Panama",
-      "venue": "BMO Field, Toronto",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-22",
-      "stage": "group",
-      "group": "L",
-      "round": 1,
-      "date": "2026-06-17",
-      "time": "15:00",
-      "team_a": "England",
-      "team_b": "Croatia",
-      "venue": "AT&T Stadium, Arlington",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-23",
@@ -541,7 +752,44 @@
       "venue": "NRG Stadium, Houston",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-22",
+      "stage": "group",
+      "group": "L",
+      "round": 1,
+      "date": "2026-06-17",
+      "time": "15:00",
+      "team_a": "England",
+      "team_b": "Croatia",
+      "venue": "AT&T Stadium, Arlington",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-21",
+      "stage": "group",
+      "group": "L",
+      "round": 1,
+      "date": "2026-06-17",
+      "time": "19:00",
+      "team_a": "Ghana",
+      "team_b": "Panama",
+      "venue": "BMO Field, Toronto",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-24",
@@ -555,7 +803,10 @@
       "venue": "Estadio Azteca, Mexico City",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-25",
@@ -569,7 +820,10 @@
       "venue": "Mercedes-Benz Stadium, Atlanta",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-26",
@@ -583,7 +837,10 @@
       "venue": "SoFi Stadium, Inglewood",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-27",
@@ -597,7 +854,10 @@
       "venue": "BC Place, Vancouver",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-28",
@@ -611,49 +871,10 @@
       "venue": "Estadio Akron, Zapopan",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-29",
-      "stage": "group",
-      "group": "C",
-      "round": 2,
-      "date": "2026-06-19",
-      "time": "20:30",
-      "team_a": "Brazil",
-      "team_b": "Haiti",
-      "venue": "Lincoln Financial Field, Philadelphia",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-30",
-      "stage": "group",
-      "group": "C",
-      "round": 2,
-      "date": "2026-06-19",
-      "time": "18:00",
-      "team_a": "Scotland",
-      "team_b": "Morocco",
-      "venue": "Gillette Stadium, Foxborough",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-31",
-      "stage": "group",
-      "group": "D",
-      "round": 2,
-      "date": "2026-06-19",
-      "time": "20:00",
-      "team_a": "Turkey",
-      "team_b": "Paraguay",
-      "venue": "Levi's Stadium, Santa Clara",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-32",
@@ -667,35 +888,61 @@
       "venue": "Lumen Field, Seattle",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
-      "id": "M-33",
+      "id": "M-30",
       "stage": "group",
-      "group": "E",
+      "group": "C",
       "round": 2,
-      "date": "2026-06-20",
-      "time": "16:00",
-      "team_a": "Germany",
-      "team_b": "Ivory Coast",
-      "venue": "BMO Field, Toronto",
+      "date": "2026-06-19",
+      "time": "18:00",
+      "team_a": "Scotland",
+      "team_b": "Morocco",
+      "venue": "Gillette Stadium, Foxborough",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
-      "id": "M-34",
+      "id": "M-31",
       "stage": "group",
-      "group": "E",
+      "group": "D",
       "round": 2,
-      "date": "2026-06-20",
-      "time": "19:00",
-      "team_a": "Ecuador",
-      "team_b": "Curacao",
-      "venue": "Arrowhead Stadium, Kansas City",
+      "date": "2026-06-19",
+      "time": "20:00",
+      "team_a": "Turkey",
+      "team_b": "Paraguay",
+      "venue": "Levi's Stadium, Santa Clara",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-29",
+      "stage": "group",
+      "group": "C",
+      "round": 2,
+      "date": "2026-06-19",
+      "time": "20:30",
+      "team_a": "Brazil",
+      "team_b": "Haiti",
+      "venue": "Lincoln Financial Field, Philadelphia",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-35",
@@ -709,7 +956,44 @@
       "venue": "NRG Stadium, Houston",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-33",
+      "stage": "group",
+      "group": "E",
+      "round": 2,
+      "date": "2026-06-20",
+      "time": "16:00",
+      "team_a": "Germany",
+      "team_b": "Ivory Coast",
+      "venue": "BMO Field, Toronto",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-34",
+      "stage": "group",
+      "group": "E",
+      "round": 2,
+      "date": "2026-06-20",
+      "time": "19:00",
+      "team_a": "Ecuador",
+      "team_b": "Curacao",
+      "venue": "Arrowhead Stadium, Kansas City",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-36",
@@ -723,21 +1007,10 @@
       "venue": "Estadio BBVA, Guadalupe",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-37",
-      "stage": "group",
-      "group": "H",
-      "round": 2,
-      "date": "2026-06-21",
-      "time": "18:00",
-      "team_a": "Uruguay",
-      "team_b": "Cape Verde",
-      "venue": "Hard Rock Stadium, Miami Gardens",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-38",
@@ -751,7 +1024,10 @@
       "venue": "Mercedes-Benz Stadium, Atlanta",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-39",
@@ -765,7 +1041,27 @@
       "venue": "SoFi Stadium, Inglewood",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-37",
+      "stage": "group",
+      "group": "H",
+      "round": 2,
+      "date": "2026-06-21",
+      "time": "18:00",
+      "team_a": "Uruguay",
+      "team_b": "Cape Verde",
+      "venue": "Hard Rock Stadium, Miami Gardens",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-40",
@@ -779,35 +1075,10 @@
       "venue": "BC Place, Vancouver",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-41",
-      "stage": "group",
-      "group": "I",
-      "round": 2,
-      "date": "2026-06-22",
-      "time": "20:00",
-      "team_a": "Norway",
-      "team_b": "Senegal",
-      "venue": "MetLife Stadium, East Rutherford",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-42",
-      "stage": "group",
-      "group": "I",
-      "round": 2,
-      "date": "2026-06-22",
-      "time": "17:00",
-      "team_a": "France",
-      "team_b": "Iraq",
-      "venue": "Lincoln Financial Field, Philadelphia",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-43",
@@ -821,7 +1092,44 @@
       "venue": "AT&T Stadium, Arlington",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-42",
+      "stage": "group",
+      "group": "I",
+      "round": 2,
+      "date": "2026-06-22",
+      "time": "17:00",
+      "team_a": "France",
+      "team_b": "Iraq",
+      "venue": "Lincoln Financial Field, Philadelphia",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-41",
+      "stage": "group",
+      "group": "I",
+      "round": 2,
+      "date": "2026-06-22",
+      "time": "20:00",
+      "team_a": "Norway",
+      "team_b": "Senegal",
+      "venue": "MetLife Stadium, East Rutherford",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-44",
@@ -835,35 +1143,10 @@
       "venue": "Levi's Stadium, Santa Clara",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-45",
-      "stage": "group",
-      "group": "L",
-      "round": 2,
-      "date": "2026-06-23",
-      "time": "16:00",
-      "team_a": "England",
-      "team_b": "Ghana",
-      "venue": "Gillette Stadium, Foxborough",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-46",
-      "stage": "group",
-      "group": "L",
-      "round": 2,
-      "date": "2026-06-23",
-      "time": "19:00",
-      "team_a": "Panama",
-      "team_b": "Croatia",
-      "venue": "BMO Field, Toronto",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-47",
@@ -877,7 +1160,44 @@
       "venue": "NRG Stadium, Houston",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-45",
+      "stage": "group",
+      "group": "L",
+      "round": 2,
+      "date": "2026-06-23",
+      "time": "16:00",
+      "team_a": "England",
+      "team_b": "Ghana",
+      "venue": "Gillette Stadium, Foxborough",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-46",
+      "stage": "group",
+      "group": "L",
+      "round": 2,
+      "date": "2026-06-23",
+      "time": "19:00",
+      "team_a": "Panama",
+      "team_b": "Croatia",
+      "venue": "BMO Field, Toronto",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-48",
@@ -891,35 +1211,10 @@
       "venue": "Estadio Akron, Zapopan",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-49",
-      "stage": "group",
-      "group": "C",
-      "round": 3,
-      "date": "2026-06-24",
-      "time": "18:00",
-      "team_a": "Scotland",
-      "team_b": "Brazil",
-      "venue": "Hard Rock Stadium, Miami Gardens",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-50",
-      "stage": "group",
-      "group": "C",
-      "round": 3,
-      "date": "2026-06-24",
-      "time": "18:00",
-      "team_a": "Morocco",
-      "team_b": "Haiti",
-      "venue": "Mercedes-Benz Stadium, Atlanta",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-51",
@@ -933,7 +1228,10 @@
       "venue": "BC Place, Vancouver",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-52",
@@ -947,7 +1245,44 @@
       "venue": "Lumen Field, Seattle",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-49",
+      "stage": "group",
+      "group": "C",
+      "round": 3,
+      "date": "2026-06-24",
+      "time": "18:00",
+      "team_a": "Scotland",
+      "team_b": "Brazil",
+      "venue": "Hard Rock Stadium, Miami Gardens",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-50",
+      "stage": "group",
+      "group": "C",
+      "round": 3,
+      "date": "2026-06-24",
+      "time": "18:00",
+      "team_a": "Morocco",
+      "team_b": "Haiti",
+      "venue": "Mercedes-Benz Stadium, Atlanta",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-53",
@@ -961,7 +1296,10 @@
       "venue": "Estadio Azteca, Mexico City",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-54",
@@ -975,7 +1313,10 @@
       "venue": "Estadio BBVA, Guadalupe",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-55",
@@ -989,7 +1330,10 @@
       "venue": "Lincoln Financial Field, Philadelphia",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-56",
@@ -1003,7 +1347,10 @@
       "venue": "MetLife Stadium, East Rutherford",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-57",
@@ -1017,7 +1364,10 @@
       "venue": "AT&T Stadium, Arlington",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-58",
@@ -1031,7 +1381,10 @@
       "venue": "Arrowhead Stadium, Kansas City",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-59",
@@ -1045,7 +1398,10 @@
       "venue": "SoFi Stadium, Inglewood",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-60",
@@ -1059,7 +1415,10 @@
       "venue": "Levi's Stadium, Santa Clara",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-61",
@@ -1073,7 +1432,10 @@
       "venue": "Gillette Stadium, Foxborough",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-62",
@@ -1087,49 +1449,10 @@
       "venue": "BMO Field, Toronto",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-63",
-      "stage": "group",
-      "group": "G",
-      "round": 3,
-      "date": "2026-06-26",
-      "time": "20:00",
-      "team_a": "Egypt",
-      "team_b": "Iran",
-      "venue": "Lumen Field, Seattle",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-64",
-      "stage": "group",
-      "group": "G",
-      "round": 3,
-      "date": "2026-06-26",
-      "time": "20:00",
-      "team_a": "New Zealand",
-      "team_b": "Belgium",
-      "venue": "BC Place, Vancouver",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-65",
-      "stage": "group",
-      "group": "H",
-      "round": 3,
-      "date": "2026-06-26",
-      "time": "19:00",
-      "team_a": "Cape Verde",
-      "team_b": "Saudi Arabia",
-      "venue": "NRG Stadium, Houston",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-66",
@@ -1143,7 +1466,61 @@
       "venue": "Estadio Akron, Zapopan",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-65",
+      "stage": "group",
+      "group": "H",
+      "round": 3,
+      "date": "2026-06-26",
+      "time": "19:00",
+      "team_a": "Cape Verde",
+      "team_b": "Saudi Arabia",
+      "venue": "NRG Stadium, Houston",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-63",
+      "stage": "group",
+      "group": "G",
+      "round": 3,
+      "date": "2026-06-26",
+      "time": "20:00",
+      "team_a": "Egypt",
+      "team_b": "Iran",
+      "venue": "Lumen Field, Seattle",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-64",
+      "stage": "group",
+      "group": "G",
+      "round": 3,
+      "date": "2026-06-26",
+      "time": "20:00",
+      "team_a": "New Zealand",
+      "team_b": "Belgium",
+      "venue": "BC Place, Vancouver",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-67",
@@ -1157,7 +1534,10 @@
       "venue": "MetLife Stadium, East Rutherford",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-68",
@@ -1171,35 +1551,10 @@
       "venue": "Lincoln Financial Field, Philadelphia",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-69",
-      "stage": "group",
-      "group": "J",
-      "round": 3,
-      "date": "2026-06-27",
-      "time": "21:00",
-      "team_a": "Algeria",
-      "team_b": "Austria",
-      "venue": "Arrowhead Stadium, Kansas City",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
-    },
-    {
-      "id": "M-70",
-      "stage": "group",
-      "group": "J",
-      "round": 3,
-      "date": "2026-06-27",
-      "time": "21:00",
-      "team_a": "Jordan",
-      "team_b": "Argentina",
-      "venue": "AT&T Stadium, Arlington",
-      "status": "upcoming",
-      "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-71",
@@ -1213,7 +1568,10 @@
       "venue": "Hard Rock Stadium, Miami Gardens",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     },
     {
       "id": "M-72",
@@ -1227,7 +1585,44 @@
       "venue": "Mercedes-Benz Stadium, Atlanta",
       "status": "upcoming",
       "score_a": null,
-      "score_b": null
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-69",
+      "stage": "group",
+      "group": "J",
+      "round": 3,
+      "date": "2026-06-27",
+      "time": "21:00",
+      "team_a": "Algeria",
+      "team_b": "Austria",
+      "venue": "Arrowhead Stadium, Kansas City",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
+    },
+    {
+      "id": "M-70",
+      "stage": "group",
+      "group": "J",
+      "round": 3,
+      "date": "2026-06-27",
+      "time": "21:00",
+      "team_a": "Jordan",
+      "team_b": "Argentina",
+      "venue": "AT&T Stadium, Arlington",
+      "status": "upcoming",
+      "score_a": null,
+      "score_b": null,
+      "preview": null,
+      "paul_pick": null,
+      "analysis_report": null
     }
   ]
 }
