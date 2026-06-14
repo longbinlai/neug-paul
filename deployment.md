@@ -94,10 +94,14 @@ pip install --upgrade pip
 pip install neug
 ```
 
-### 4. Load Graph Data
+### 4. Load Graph Data and Match Schedule
 
 ```bash
+# Load graph data (players, teams, clubs, relationships)
 python3 scripts/load_data.py
+
+# Load match schedule and scores
+python3 scripts/load_matches.py
 ```
 
 ### 5. Test Application
@@ -291,6 +295,9 @@ DASHSCOPE_MODEL=qwen-plus
 # Server Configuration
 WC2026_HOST=127.0.0.1
 WC2026_PORT=8000
+
+# Timezone (default: UTC+8 China, adjust for your region)
+SCHEDULE_TZ_OFFSET=8
 ```
 
 **⚠️ Security**: 
@@ -541,8 +548,9 @@ git pull origin main
 # Update dependencies
 pip install -r requirements.txt
 
-# Reload graph data if needed
+# Reload graph data and schedule if needed
 python3 scripts/load_data.py
+python3 scripts/load_matches.py
 
 # Exit and restart
 exit
